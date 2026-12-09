@@ -1,0 +1,17 @@
+{
+ "backend": "llama-server",
+ "requests": 96,
+ "wall_s": 50.36,
+ "decisions_per_s": 1.91,
+ "aggregate_gen_tok_s": 77.7,
+ "aggregate_prompt_tok_s": 612.6,
+ "avg_gen_tokens": 40.7,
+ "valid_rate": 1.0,
+ "sample": [
+  "{\n \"action\": \"give\",\n \"target\": 460,\n \"resource\": \"water\",\n \"amount\": 1,\n \"reason\": \"Need water for thirst\"\n}",
+  "{\n \"action\": \"idle\",\n \"reason\": \"Needs are low (hunger 97), inventory has food 3 and wood 5, suitable for resting\"\n}",
+  "{\n \"action\": \"gather\",\n \"resource\": \"food\",\n \"reason\": \"hunger 46, need 100\"\n}"
+ ],
+ "slots": 16,
+ "label": "server kv-unified"
+}

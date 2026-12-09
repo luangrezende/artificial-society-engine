@@ -1,0 +1,13 @@
+{
+  "question": "PEND-015 final, GENESIS 40 days: individual learning with lessons that cross lives (vicarious death learning, parent teaching, heritable trust in learning) against frozen networks.",
+  "base": "experiments/11a-genesis-brain-learning.json",
+  "days": 40,
+  "seeds": [1, 60],
+  "reference": "frozen",
+  "variants": {
+    "frozen": {"brain.learning": false},
+    "individual": {"brain.vicarious": 0.0, "brain.teaching": 0.0},
+    "social": {},
+    "instinct": {"brain.enabled": false}
+  }
+}

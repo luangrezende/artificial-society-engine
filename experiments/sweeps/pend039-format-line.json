@@ -1,0 +1,12 @@
+{
+  "question": "PEND-039: without 'Reply with a single JSON object.' in the decision system prompt (the schema still enforces the shape), do Pure LLM decisions keep their validity, parse rate and shape? Control = the same prompt with the line (cognition.prompt_format_line). Same exe for both arms (build/pend039), runs interleaved by seed so GPU load does not differ between arms.",
+  "base": "experiments/05a-mode-pure-llm.json",
+  "days": 1,
+  "seeds": [1, 5],
+  "reference": "format_line",
+  "out": "runs/sweeps/pend039-format-line",
+  "variants": {
+    "format_line": {"cognition.prompt_format_line": true},
+    "plain": {}
+  }
+}

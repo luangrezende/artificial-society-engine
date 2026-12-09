@@ -1,0 +1,215 @@
+{
+  "kind": "pend029-ab",
+  "question": "Does capping fixed places at half the place memory and giving each person the wells nearest home let villagers of a big village remember resources, and at what cost?",
+  "before": "shared src with PEND-028 only (memory full of the first wells in building order)",
+  "after": "kFixedPlaceCap = kPlaceCap / 2 in observe_place; initialize gives home, plaza, storehouse and the nine wells nearest home",
+  "state_hash_unchanged": {
+    "05c": "2d7a2acec24e768e",
+    "11a": "152af5f1fcd0aeb9",
+    "05c --population 900": "42ce6179f2d53414"
+  },
+  "state_hash_changed": {
+    "05c --population 2000 --days 2": {
+      "before": "92338a5d2407ab39",
+      "after": "a21ed31328bd361f"
+    }
+  },
+  "survival": {
+    "command": "ase run --config experiments/05c-mode-baseline.json --days 6 --population 3000 --seed N --quiet",
+    "n_seeds": 5,
+    "per_seed": {
+      "before": [
+        {
+          "alive": 809,
+          "deaths": 2192,
+          "births": 1,
+          "discoveries": 15,
+          "actions_failed": 94750,
+          "actions_completed": 342586
+        },
+        {
+          "alive": 863,
+          "deaths": 2141,
+          "births": 4,
+          "discoveries": 37,
+          "actions_failed": 99855,
+          "actions_completed": 335432
+        },
+        {
+          "alive": 826,
+          "deaths": 2174,
+          "births": 0,
+          "discoveries": 0,
+          "actions_failed": 94198,
+          "actions_completed": 340510
+        },
+        {
+          "alive": 786,
+          "deaths": 2215,
+          "births": 1,
+          "discoveries": 13,
+          "actions_failed": 89739,
+          "actions_completed": 343573
+        },
+        {
+          "alive": 776,
+          "deaths": 2224,
+          "births": 0,
+          "discoveries": 0,
+          "actions_failed": 96525,
+          "actions_completed": 338845
+        }
+      ],
+      "after": [
+        {
+          "alive": 1511,
+          "deaths": 1491,
+          "births": 2,
+          "discoveries": 378926,
+          "actions_failed": 56676,
+          "actions_completed": 378509
+        },
+        {
+          "alive": 1549,
+          "deaths": 1458,
+          "births": 7,
+          "discoveries": 357841,
+          "actions_failed": 61524,
+          "actions_completed": 375118
+        },
+        {
+          "alive": 1540,
+          "deaths": 1463,
+          "births": 3,
+          "discoveries": 389713,
+          "actions_failed": 58265,
+          "actions_completed": 382053
+        },
+        {
+          "alive": 1551,
+          "deaths": 1458,
+          "births": 9,
+          "discoveries": 458936,
+          "actions_failed": 43904,
+          "actions_completed": 400242
+        },
+        {
+          "alive": 1437,
+          "deaths": 1566,
+          "births": 3,
+          "discoveries": 328119,
+          "actions_failed": 73804,
+          "actions_completed": 350601
+        }
+      ]
+    },
+    "state_hash": {
+      "before-s1": "d318031c300c4763",
+      "before-s2": "e35166043959c18b",
+      "before-s3": "be64dee300ed979f",
+      "before-s4": "31eb0a738525b293",
+      "before-s5": "4b8e67cde8af6e88",
+      "after-s1": "9462e5850b180f2d",
+      "after-s2": "a46cd340b795ee69",
+      "after-s3": "cd2fa0b65902d00c",
+      "after-s4": "3f3d50ac228bd1b0",
+      "after-s5": "c2458d82b7777759"
+    },
+    "paired_mean_sd": {
+      "alive": "+705.6 +- 38.7 (812.0 -> 1517.6)",
+      "deaths": "-702.0 +- 36.8",
+      "discoveries": "13 -> 382707",
+      "actions_failed": "-36178.8 +- 8405.9"
+    }
+  },
+  "bench_scale_100k": {
+    "before": [
+      {
+        "agents": 100000,
+        "init_ms": 1361.8481,
+        "tick_ms": 2318.3178000000003,
+        "subsystem_ms": {
+          "actions": 1734.9138916666668,
+          "cognition": 510.95162499999986,
+          "economy": 1.7304083333333333,
+          "memory": 0.0,
+          "needs": 3.7488499999999996,
+          "perception": 64.88436666666666,
+          "persistence": 0.0
+        }
+      }
+    ],
+    "after": [
+      {
+        "agents": 100000,
+        "init_ms": 1533.7016,
+        "tick_ms": 1693.6894750000001,
+        "subsystem_ms": {
+          "actions": 1090.9335833333334,
+          "cognition": 522.8577833333333,
+          "economy": 1.4683083333333335,
+          "memory": 0.0,
+          "needs": 3.7323916666666666,
+          "perception": 72.8439,
+          "persistence": 0.0
+        }
+      }
+    ],
+    "note": "two interleaved rounds; first round before 2841.6 ms / after 1539.3 ms, second 2318.3 / 1693.7 ms; other sessions ran ase at the same time"
+  },
+  "bench_scale_1m": {
+    "before": {
+      "agents": 1000000,
+      "init_ms": 11069.143,
+      "tick_ms": 77904.84408333333,
+      "subsystem_ms": {
+        "actions": 66575.71376666667,
+        "cognition": 9008.412266666668,
+        "economy": 6.925333333333334,
+        "memory": 0.0,
+        "needs": 45.743316666666665,
+        "perception": 2248.9740166666666,
+        "persistence": 0.0
+      }
+    },
+    "after": {
+      "agents": 1000000,
+      "init_ms": 14555.5999,
+      "tick_ms": 29684.79045,
+      "subsystem_ms": {
+        "actions": 24487.338083333332,
+        "cognition": 4491.35745,
+        "economy": 5.045733333333334,
+        "memory": 0.0,
+        "needs": 44.09608333333333,
+        "perception": 637.1983333333334,
+        "persistence": 0.0
+      }
+    }
+  },
+  "astar_1m_after_instrumented": {
+    "note": "per action type over 6 ticks after initialise, instrumented copy of the shared src; budget = min(40000, 96*(d+8)) expansions; an exhausted search returns the straight line",
+    "explore": {
+      "calls": 397786,
+      "expanded": 105186613,
+      "exhausted": 0,
+      "mean_dist": 15.0
+    },
+    "gather": {
+      "calls": 13338,
+      "expanded": 146102589,
+      "exhausted": 7026,
+      "mean_dist": 115.7
+    },
+    "take": {
+      "calls": 10916,
+      "expanded": 417427151,
+      "exhausted": 10860,
+      "mean_dist": 554.5
+    }
+  },
+  "tests": [
+    "Memory.FixedPlacesLeaveHalfTheMemoryForResources",
+    "Simulation.InABigVillagePeopleKnowTheWellsNearestHomeAndStillLearnResources"
+  ]
+}

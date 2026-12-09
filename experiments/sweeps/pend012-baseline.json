@@ -1,0 +1,13 @@
+{
+  "question": "PEND-012 baseline: does individual learning change survival in GENESIS, against frozen networks and instincts alone?",
+  "base": "experiments/11a-genesis-brain-learning.json",
+  "days": 40,
+  "seeds": [1, 60],
+  "reference": "frozen",
+  "variants": {
+    "learning": {},
+    "frozen": {"brain.learning": false},
+    "influence0": {"brain.influence": 0.0},
+    "instinct": {"brain.enabled": false}
+  }
+}

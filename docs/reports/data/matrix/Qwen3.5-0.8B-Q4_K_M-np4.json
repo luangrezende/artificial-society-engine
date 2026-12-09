@@ -1,0 +1,43 @@
+﻿{
+    "backend":  "llama-server",
+    "model":  "Qwen3.5-0.8B-Q4_K_M",
+    "schema":  "dynamic",
+    "requests":  96,
+    "concurrency":  4,
+    "errors":  0,
+    "wall_s":  21.11,
+    "decisions_per_s":  4.55,
+    "latency_ms":  {
+                       "p50":  844,
+                       "p95":  1222,
+                       "p99":  1270
+                   },
+    "aggregate_gen_tok_s":  181.6,
+    "aggregate_prompt_tok_s":  1460.2,
+    "per_seq_gen_tok_s":  55.3,
+    "avg_prompt_tokens":  321,
+    "avg_gen_tokens":  39.9,
+    "valid_rate":  1.0,
+    "validation":  {
+                       "ok":  96
+                   },
+    "actions":  {
+                    "gather":  24,
+                    "move_to":  21,
+                    "give":  17,
+                    "eat":  14,
+                    "share_info":  12,
+                    "drink":  3,
+                    "idle":  3,
+                    "talk":  1,
+                    "leave_group":  1
+                },
+    "sample":  [
+                   "{\"action\": \"share_info\", \"target\": 619, \"reason\": \"Carla is sharing information with Joao about the berry bushes, but they are too \"}",
+                   "{\n  \"action\": \"gather\",\n  \"resource\": \"water\",\n  \"reason\": \"Lack of water (needs 73) and hunger (46) require gathering.\"\n}",
+                   "{\n  \"action\": \"give\",\n  \"target\": 226,\n  \"resource\": \"water\",\n  \"amount\": 1,\n  \"reason\": \"friend needed water\"\n}"
+               ],
+    "device_vram_used_mb_before_load":  3888,
+    "device_vram_used_mb_after_load":  4999,
+    "server_build":  "version: 1.1.1-dev (build 12977, commit 1579b0254)"
+}

@@ -1,0 +1,12 @@
+{
+  "question": "PEND-015 selection: in the established village over 120 days (generations), does heritable trust in learning drift, and does the survival cost of learning shrink?",
+  "base": "experiments/11d-village-brain-learning.json",
+  "days": 120,
+  "seeds": [1, 40],
+  "reference": "frozen",
+  "variants": {
+    "frozen": {"brain.learning": false},
+    "individual": {"brain.vicarious": 0.0, "brain.teaching": 0.0},
+    "social": {}
+  }
+}

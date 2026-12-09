@@ -1,0 +1,42 @@
+{
+  "backend": "llama-server",
+  "model": "gemma-4-E2B-it-Q4_K_M",
+  "schema": "dynamic",
+  "requests": 96,
+  "concurrency": 16,
+  "errors": 0,
+  "wall_s": 30.06,
+  "decisions_per_s": 3.19,
+  "latency_ms": {
+    "p50": 4736,
+    "p95": 5572,
+    "p99": 10212
+  },
+  "aggregate_gen_tok_s": 128.6,
+  "aggregate_prompt_tok_s": 1028.0,
+  "per_seq_gen_tok_s": 9.6,
+  "avg_prompt_tokens": 322,
+  "avg_gen_tokens": 40.3,
+  "valid_rate": 1.0,
+  "validation": {
+    "ok": 96
+  },
+  "actions": {
+    "gather": 55,
+    "move_to": 18,
+    "explore": 15,
+    "propose_trade": 4,
+    "drink": 3,
+    "eat": 1
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.197,
+    "infeasible_rate": 0.0
+  },
+  "sample": [
+    "{\n  \"action\": \"explore\",\n  \"reason\": \"Look for food or water.\"\n}",
+    "{\n  \"action\": \"explore\",\n  \"reason\": \"Look for food or water.\"\n}",
+    "{\n  \"action\": \"explore\",\n  \"reason\": \"Look for food or water to address needs.\"\n}"
+  ]
+}

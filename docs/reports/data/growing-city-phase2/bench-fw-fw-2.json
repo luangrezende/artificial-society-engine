@@ -1,0 +1,57 @@
+{
+  "features": "baseline cognition, needs, perception, actions, economy, memory; no LLM; no event log",
+  "git": "unknown",
+  "kind": "scale",
+  "rows": [
+    {
+      "agents": 10,
+      "conservation_ok": true,
+      "decisions_per_tick": 1.5138888888888888,
+      "init_ms": 0.3599,
+      "per_agent_us": 9.510694444444443,
+      "rss_delta_mb": 25.93359375,
+      "sim_days_per_hour": 262861.98285555735,
+      "subsystem_ms": {
+        "actions": 0.007871527777777776,
+        "cognition": 0.08405486111111102,
+        "economy": 0.0004583333333333334,
+        "memory": 0.0,
+        "needs": 0.0002958333333333337,
+        "perception": 0.0018340277777777786,
+        "persistence": 0.0
+      },
+      "tick_ms": 0.09510694444444444,
+      "ticks": 144,
+      "world": 64
+    },
+    {
+      "agents": 300,
+      "conservation_ok": true,
+      "decisions_per_tick": 51.076388888888886,
+      "init_ms": 3.1315,
+      "per_agent_us": 6.620770833333332,
+      "rss_delta_mb": 3.02734375,
+      "sim_days_per_hour": 12586.651227041162,
+      "subsystem_ms": {
+        "actions": 0.5233409722222222,
+        "cognition": 1.3856986111111127,
+        "economy": 0.0017277777777777773,
+        "memory": 0.0,
+        "needs": 0.007651388888888882,
+        "perception": 0.06287152777777778,
+        "persistence": 0.0
+      },
+      "tick_ms": 1.98623125,
+      "ticks": 144,
+      "world": 121
+    }
+  ],
+  "system": {
+    "cpu": "AMD Ryzen 7 7800X3D 8-Core Processor",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "logical_cores": 16,
+    "os": "Windows",
+    "ram_gb": 31.15833282470703,
+    "vram_total_mb": 24564.0
+  }
+}

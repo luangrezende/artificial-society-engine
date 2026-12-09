@@ -1,0 +1,26 @@
+{
+  "name": "18a-control",
+  "description": "Control: the 17a town of 10,000 with arrivals and departures on and the market regime. Instincts only.",
+  "seed": 1,
+  "population": 10000,
+  "world": {
+    "size": 600,
+    "initial_resources": "normal",
+    "scenario": "modern_village"
+  },
+  "personality": "diverse",
+  "communication": {
+    "mode": "free"
+  },
+  "cognition": {
+    "mode": "baseline"
+  },
+  "modern": {
+    "start_money": 10000,
+    "regime": "market"
+  },
+  "simulation": {
+    "duration_days": 200,
+    "autosave_every_days": 0
+  }
+}

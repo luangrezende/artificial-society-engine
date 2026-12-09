@@ -1,0 +1,15 @@
+{
+  "question": "PEND-015 bias at the source: does one output per action type on shared hidden features (state-dependent action values) remove the survival cost of learning against frozen networks?",
+  "base": "experiments/11a-genesis-brain-learning.json",
+  "days": 40,
+  "seeds": [1, 60],
+  "reference": "frozen",
+  "variants": {
+    "frozen": {"brain.learning": false},
+    "frozen_heads": {"brain.learning": false, "brain.action_heads": true},
+    "social": {},
+    "social_heads": {"brain.action_heads": true},
+    "social_heads_inf05": {"brain.action_heads": true, "brain.influence": 0.5},
+    "survival_heads": {"brain.action_heads": true, "brain.survival_reward_only": true}
+  }
+}

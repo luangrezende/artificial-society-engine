@@ -1,0 +1,46 @@
+{
+  "question": "PEND-016, established village: which part of the frozen-network policy beats instinct-only: softmax sampling at the genome's temperature, the absence of strategy statistics, the absence of uniform noise, or the frozen random network term?",
+  "base": "experiments/11d-village-brain-learning.json",
+  "days": 40,
+  "seeds": [
+    1,
+    40
+  ],
+  "reference": "instinct",
+  "variants": {
+    "instinct": {
+      "brain.enabled": false
+    },
+    "inst_no_strategy": {
+      "brain.enabled": false,
+      "cognition.utility.strategy_weight": 0.0
+    },
+    "inst_no_noise": {
+      "brain.enabled": false,
+      "cognition.utility.noise": 0.0
+    },
+    "inst_plain": {
+      "brain.enabled": false,
+      "cognition.utility.strategy_weight": 0.0,
+      "cognition.utility.noise": 0.0
+    },
+    "inst_softmax": {
+      "brain.enabled": false,
+      "cognition.utility.sampling": "softmax",
+      "cognition.utility.strategy_weight": 0.0,
+      "cognition.utility.noise": 0.0
+    },
+    "inst_softmax_strategy": {
+      "brain.enabled": false,
+      "cognition.utility.sampling": "softmax",
+      "cognition.utility.noise": 0.0
+    },
+    "frozen_influence0": {
+      "brain.learning": false,
+      "brain.influence": 0.0
+    },
+    "frozen": {
+      "brain.learning": false
+    }
+  }
+}

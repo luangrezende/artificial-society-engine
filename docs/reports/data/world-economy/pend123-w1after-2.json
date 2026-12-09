@@ -1,0 +1,36 @@
+{
+  "features": "baseline cognition, needs, perception, actions, economy, memory; no LLM; no event log",
+  "git": "unknown",
+  "kind": "scale",
+  "rows": [
+    {
+      "agents": 300,
+      "conservation_ok": true,
+      "decisions_per_tick": 49.791666666666664,
+      "init_ms": 3.5616,
+      "per_agent_us": 5.965199074074074,
+      "rss_delta_mb": 28.73046875,
+      "sim_days_per_hour": 13969.916560792808,
+      "subsystem_ms": {
+        "actions": 0.6123819444444446,
+        "cognition": 1.0950437500000028,
+        "economy": 0.0020916666666666666,
+        "memory": 0.0,
+        "needs": 0.008318749999999993,
+        "perception": 0.06642361111111111,
+        "persistence": 0.0
+      },
+      "tick_ms": 1.7895597222222221,
+      "ticks": 144,
+      "world": 121
+    }
+  ],
+  "system": {
+    "cpu": "AMD Ryzen 7 7800X3D 8-Core Processor",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "logical_cores": 16,
+    "os": "Windows",
+    "ram_gb": 31.15833282470703,
+    "vram_total_mb": 24564.0
+  }
+}

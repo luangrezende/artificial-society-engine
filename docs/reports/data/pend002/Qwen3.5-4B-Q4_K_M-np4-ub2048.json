@@ -1,0 +1,43 @@
+{
+  "backend": "llama-server",
+  "model": "Qwen3.5-4B-Q4_K_M",
+  "schema": "dynamic",
+  "requests": 96,
+  "concurrency": 4,
+  "errors": 0,
+  "wall_s": 61.5,
+  "decisions_per_s": 1.56,
+  "latency_ms": {
+    "p50": 2610,
+    "p95": 3472,
+    "p99": 3624
+  },
+  "aggregate_gen_tok_s": 50.4,
+  "aggregate_prompt_tok_s": 501.3,
+  "per_seq_gen_tok_s": 16.7,
+  "avg_prompt_tokens": 321,
+  "avg_gen_tokens": 32.3,
+  "valid_rate": 1.0,
+  "validation": {
+    "ok": 96
+  },
+  "actions": {
+    "drink": 43,
+    "rest": 19,
+    "gather": 14,
+    "accept_trade": 8,
+    "move_to": 6,
+    "eat": 4,
+    "talk": 2
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.461,
+    "infeasible_rate": 0.105
+  },
+  "sample": [
+    "{\"action\": \"drink\", \"reason\": \"high thirst\"}",
+    "{\n  \"action\": \"move_to\",\n  \"place\": \"storehouse\",\n  \"reason\": \"Hungry and need food\"\n}",
+    "{\n  \"action\": \"rest\",\n  \"reason\": \"High fatigue (64) and loneliness (77); resting may help recover energy before a \"}"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "18g-pay-band",
+  "description": "Only S4: wages paid in town within 3x the lowest base wage. Instincts only.",
+  "seed": 1,
+  "population": 10000,
+  "world": {
+    "size": 600,
+    "initial_resources": "normal",
+    "scenario": "modern_village"
+  },
+  "personality": "diverse",
+  "communication": {
+    "mode": "free"
+  },
+  "cognition": {
+    "mode": "baseline"
+  },
+  "modern": {
+    "start_money": 10000,
+    "pay_band": 3.0
+  },
+  "simulation": {
+    "duration_days": 200,
+    "autosave_every_days": 0
+  }
+}

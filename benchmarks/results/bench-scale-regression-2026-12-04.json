@@ -1,0 +1,165 @@
+{
+  "features": "baseline cognition, needs, perception, actions, economy, memory; no LLM; no event log",
+  "git": "unknown",
+  "kind": "scale",
+  "rows": [
+    {
+      "agents": 1000,
+      "conservation_ok": true,
+      "decisions_per_tick": 187.5625,
+      "init_ms": 10.2315,
+      "per_agent_us": 10.472474305555556,
+      "rss_delta_mb": 34.83203125,
+      "sim_days_per_hour": 2387.210440491386,
+      "subsystem_ms": {
+        "actions": 5.142746527777778,
+        "cognition": 4.905668749999997,
+        "economy": 0.009446527777777776,
+        "memory": 0.0,
+        "needs": 0.03201944444444444,
+        "perception": 0.3658604166666666,
+        "persistence": 0.0
+      },
+      "tick_ms": 10.472474305555556,
+      "ticks": 144,
+      "world": 221
+    },
+    {
+      "agents": 10000,
+      "conservation_ok": true,
+      "decisions_per_tick": 1961.3333333333333,
+      "init_ms": 234.2064,
+      "per_agent_us": 23.136599166666667,
+      "rss_delta_mb": 53.2734375,
+      "sim_days_per_hour": 108.05390982447399,
+      "subsystem_ms": {
+        "actions": 53.20511944444446,
+        "cognition": 171.91781111111118,
+        "economy": 0.12293333333333334,
+        "memory": 0.0,
+        "needs": 0.3558416666666667,
+        "perception": 5.597024999999999,
+        "persistence": 0.0
+      },
+      "tick_ms": 231.36599166666667,
+      "ticks": 36,
+      "world": 700
+    }
+  ],
+  "system": {
+    "cpu": "AMD Ryzen 7 7800X3D 8-Core Processor",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "logical_cores": 16,
+    "os": "Windows",
+    "ram_gb": 31.15833282470703,
+    "vram_total_mb": 24564.0
+  },
+  "note": "Taken 2026-12-04 ~20:25 to compare per-subsystem tick cost with bench-scale.json (10:58). Same build as bench-observatory; may overlap the start of another session's CPU sweep (PEND-015).",
+  "ab": {
+    "method": "Scratch copy of src with env-var switches, ase bench-scale, baseline mode, quiet machine, two runs each (ms).",
+    "variants_10000": {
+      "base": [
+        256.7,
+        249.6
+      ],
+      "no_chronicle": [
+        235.3,
+        230.3
+      ],
+      "no_decision_trace": [
+        233.3,
+        237.4
+      ],
+      "no_outcome_text": [
+        234.2,
+        228.2
+      ],
+      "all_three": [
+        228.9,
+        226.6
+      ]
+    },
+    "full_population_scans_in_observe": {
+      "what": "observe() counts children, residents() and grown_at_home by scanning every person, once per decision",
+      "with": {
+        "10000": {
+          "tick": [
+            227.2,
+            217.5
+          ],
+          "cognition": [
+            172.4,
+            164.6
+          ],
+          "actions": [
+            49.1,
+            47.5
+          ]
+        },
+        "50000": {
+          "tick": [
+            3121.0,
+            3069.9
+          ],
+          "cognition": [
+            2757.7,
+            2711.2
+          ],
+          "actions": [
+            329.2,
+            324.9
+          ]
+        }
+      },
+      "without": {
+        "10000": {
+          "tick": [
+            155.8,
+            149.7
+          ],
+          "cognition": [
+            97.5,
+            94.0
+          ],
+          "actions": [
+            52.1,
+            50.2
+          ]
+        },
+        "50000": {
+          "tick": [
+            1074.4,
+            1068.7
+          ],
+          "cognition": [
+            713.3,
+            707.3
+          ],
+          "actions": [
+            327.8,
+            327.1
+          ]
+        }
+      }
+    },
+    "profile": "xperf sampling of a release build with PDB at 10000: top self time ase::observe, its std::sort of nearby agents, residents, then World::step_cost / find_path / heap in actions; chronicle, traces and outcome text not in the top 40."
+  },
+  "after_fix": {
+    "file": "bench-scale-observe-fix-2026-12-04.json",
+    "tick_ms": {
+      "10000": 90.8,
+      "50000": 601.3,
+      "100000": 1087.2
+    },
+    "cognition_ms": {
+      "10000": 37.5,
+      "50000": 221.4,
+      "100000": 447.6
+    },
+    "actions_ms": {
+      "10000": 48.0,
+      "50000": 346.1,
+      "100000": 575.3
+    }
+  }
+}

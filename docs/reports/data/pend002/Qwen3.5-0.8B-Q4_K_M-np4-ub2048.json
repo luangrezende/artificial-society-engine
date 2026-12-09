@@ -1,0 +1,45 @@
+{
+  "backend": "llama-server",
+  "model": "Qwen3.5-0.8B-Q4_K_M",
+  "schema": "dynamic",
+  "requests": 96,
+  "concurrency": 4,
+  "errors": 0,
+  "wall_s": 51.0,
+  "decisions_per_s": 1.88,
+  "latency_ms": {
+    "p50": 2105,
+    "p95": 2806,
+    "p99": 3856
+  },
+  "aggregate_gen_tok_s": 78.6,
+  "aggregate_prompt_tok_s": 604.5,
+  "per_seq_gen_tok_s": 24.8,
+  "avg_prompt_tokens": 321,
+  "avg_gen_tokens": 41.8,
+  "valid_rate": 1.0,
+  "validation": {
+    "ok": 96
+  },
+  "actions": {
+    "gather": 23,
+    "move_to": 21,
+    "eat": 15,
+    "give": 15,
+    "idle": 8,
+    "share_info": 7,
+    "drink": 5,
+    "explore": 1,
+    "leave_group": 1
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.211,
+    "infeasible_rate": 0.066
+  },
+  "sample": [
+    "{\n  \"action\": \"move_to\",\n  \"place\": \"storehouse\",\n  \"reason\": \"To gather food and water for hunger needs.\"\n}",
+    "{\n  \"action\": \"eat\",\n  \"reason\": \"Need food (hunger 97) and water (thirst 43) for survival today.\"\n}",
+    "{\n  \"action\": \"gather\",\n  \"resource\": \"food\",\n  \"reason\": \"Hunger is 81, food is 2; gathering can increase food supply and increase hunger.\"\n}"
+  ]
+}

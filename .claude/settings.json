@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(**/.env)",
+      "Read(**/secrets/**)",
+      "Read(**/*.pem)",
+      "Read(**/*.pfx)",
+      "Read(**/id_rsa*)",
+      "Bash(git push --force*)",
+      "Bash(git push -f*)"
+    ],
+    "ask": [
+      "Bash(git push*)"
+    ]
+  },
+  "enabledPlugins": {
+    "frontend-design@claude-plugins-official": false,
+    "engineering-hub@ai-engine-tools": false,
+    "csharp-lsp@claude-plugins-official": false,
+    "ai-engineering@ai-engine-tools": true,
+    "local-ai@ai-engine-tools": true,
+    "native-systems@ai-engine-tools": true,
+    "research-methods@ai-engine-tools": true,
+    "simulation-science@ai-engine-tools": true
+  }
+}

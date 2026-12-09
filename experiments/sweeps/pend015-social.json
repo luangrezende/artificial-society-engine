@@ -1,0 +1,15 @@
+{
+  "question": "PEND-015: do lessons that cross lives (learning from the death of someone one knew, children moving toward their parents' valuation) remove the survival cost of individual learning against frozen networks?",
+  "base": "experiments/11a-genesis-brain-learning.json",
+  "days": 40,
+  "seeds": [1, 60],
+  "reference": "frozen",
+  "variants": {
+    "frozen": {"brain.learning": false},
+    "individual": {"brain.vicarious": 0.0, "brain.teaching": 0.0},
+    "social": {},
+    "vicarious_only": {"brain.teaching": 0.0},
+    "teaching_only": {"brain.vicarious": 0.0},
+    "social_vic3": {"brain.vicarious": 3.0}
+  }
+}

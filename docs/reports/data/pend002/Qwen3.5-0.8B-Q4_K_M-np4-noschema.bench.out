@@ -1,0 +1,54 @@
+{
+  "backend": "llama-server",
+  "model": "Qwen3.5-0.8B-Q4_K_M",
+  "schema": "none",
+  "requests": 96,
+  "concurrency": 4,
+  "errors": 0,
+  "wall_s": 55.17,
+  "decisions_per_s": 1.74,
+  "latency_ms": {
+    "p50": 1923,
+    "p95": 3094,
+    "p99": 6616
+  },
+  "aggregate_gen_tok_s": 108.3,
+  "aggregate_prompt_tok_s": 558.8,
+  "per_seq_gen_tok_s": 37.6,
+  "avg_prompt_tokens": 321,
+  "avg_gen_tokens": 62.3,
+  "valid_rate": 0.583,
+  "validation": {
+    "target": 16,
+    "ok": 56,
+    "json": 18,
+    "action": 4,
+    "place": 2
+  },
+  "actions": {
+    "eat": 21,
+    "<unparseable>": 18,
+    "move_to": 14,
+    "gather": 13,
+    "share_info": 9,
+    "give": 7,
+    "idle": 5,
+    "drink": 3,
+    "walk": 1,
+    "sleep": 1,
+    "approach": 1,
+    "offer_trade": 1,
+    "offer": 1,
+    "accept_trade": 1
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.184,
+    "infeasible_rate": 0.053
+  },
+  "sample": [
+    "{\"action\": \"share_info\", \"target\": \"Ana\", \"place\": \"home\", \"resource\": \"water\", \"amount\": \"1\", \"reason\": \"To share water with Bruno as per memory\"}",
+    "{\n  \"action\": \"give\",\n  \"target\": \"#82 Carla\",\n  \"place\": \"berry_bushes\",\n  \"resource\": \"food\",\n  \"amount\": 1,\n  \"reason\": \"Need food for the day\"\n}",
+    "{\n  \"action\": \"move_to\",\n  \"target\": \"#460 Ana (friend)\",\n  \"place\": \"home\",\n  \"resource\": \"food 0\",\n  \"amount\": 0,\n  \"reason\": \"No food available at home, need to gather first.\"\n}"
+  ]
+}

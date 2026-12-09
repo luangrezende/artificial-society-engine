@@ -1,0 +1,22 @@
+{
+  "name": "16a-modern-baseline",
+  "description": "Modern village (21st century), 10 people, instincts only: economy, politics, culture and technology without the LLM.",
+  "seed": 42,
+  "population": 10,
+  "world": {
+    "size": 64,
+    "initial_resources": "normal",
+    "scenario": "modern_village"
+  },
+  "personality": "diverse",
+  "communication": {
+    "mode": "free"
+  },
+  "cognition": {
+    "mode": "baseline"
+  },
+  "simulation": {
+    "duration_days": 12,
+    "autosave_every_days": 0
+  }
+}

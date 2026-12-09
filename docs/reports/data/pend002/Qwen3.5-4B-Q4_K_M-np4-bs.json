@@ -1,0 +1,44 @@
+{
+  "backend": "llama-server",
+  "model": "Qwen3.5-4B-Q4_K_M",
+  "schema": "dynamic",
+  "requests": 96,
+  "concurrency": 4,
+  "errors": 0,
+  "wall_s": 69.49,
+  "decisions_per_s": 1.38,
+  "latency_ms": {
+    "p50": 2706,
+    "p95": 4060,
+    "p99": 7196
+  },
+  "aggregate_gen_tok_s": 47.4,
+  "aggregate_prompt_tok_s": 443.6,
+  "per_seq_gen_tok_s": 15.5,
+  "avg_prompt_tokens": 321,
+  "avg_gen_tokens": 34.3,
+  "valid_rate": 1.0,
+  "validation": {
+    "ok": 96
+  },
+  "actions": {
+    "drink": 50,
+    "rest": 13,
+    "move_to": 10,
+    "gather": 9,
+    "accept_trade": 6,
+    "propose_trade": 5,
+    "talk": 2,
+    "eat": 1
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.408,
+    "infeasible_rate": 0.132
+  },
+  "sample": [
+    "{\"action\": \"drink\", \"reason\": \"thirst 29\"}",
+    "{\"action\": \"drink\", \"reason\": \"thirst 73 is critical, no water in inventory.\"}",
+    "{\n  \"action\": \"drink\",\n  \"reason\": \"High thirst level (14) and low water inventory (1)\"\n}"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "question": "PEND-015 follow-up: with the body weighing more, the shared-output network amplifies a context-free 'drink pays' bias. Do per-action heads, which can learn when an action pays, or a weaker learned influence turn the heavier body into survival?",
+  "base": "experiments/11a-genesis-brain-learning.json",
+  "days": 40,
+  "seeds": [1, 60],
+  "reference": "frozen",
+  "variants": {
+    "frozen": {"brain.learning": false},
+    "heads_b0": {"brain.action_heads": true},
+    "heads_b2": {"brain.action_heads": true, "motivation.body_weight": 2.0},
+    "heads_b8": {"brain.action_heads": true, "motivation.body_weight": 8.0},
+    "social_b4_inf01": {"motivation.body_weight": 4.0, "brain.influence": 0.1},
+    "social_b0_inf01": {"brain.influence": 0.1}
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "backend": "ollama",
+  "model": "gemma4:e4b",
+  "schema": "dynamic",
+  "requests": 48,
+  "concurrency": 2,
+  "errors": 0,
+  "wall_s": 10.64,
+  "decisions_per_s": 4.51,
+  "latency_ms": {
+    "p50": 420,
+    "p95": 635,
+    "p99": 1216
+  },
+  "aggregate_gen_tok_s": 169.9,
+  "aggregate_prompt_tok_s": 1456.1,
+  "per_seq_gen_tok_s": 126.2,
+  "avg_prompt_tokens": 323,
+  "avg_gen_tokens": 37.6,
+  "valid_rate": 0.708,
+  "validation": {
+    "ok": 34,
+    "place": 14
+  },
+  "sample": [
+    "{\n  \"action\": \"move_to\",\n  \"reason\": \"Need to find food and reduce loneliness.\",\n  \"place\": \"storehouse\"\n}",
+    "{\n  \"action\": \"move_to\",\n  \"reason\": \"Ana is very hungry and lonely, and the storehouse is the closest place she can't\",\n  \"place\": \"storehouse\"\n}",
+    "{\n  \"action\": \"move_to\",\n  \"reason\": \"Critical hunger and no water, need resources.\"\n}"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "backend": "llama-server",
+  "model": "Qwen3.5-4B-Q4_K_M",
+  "schema": "dynamic",
+  "requests": 96,
+  "concurrency": 16,
+  "errors": 0,
+  "wall_s": 58.68,
+  "decisions_per_s": 1.64,
+  "latency_ms": {
+    "p50": 8975,
+    "p95": 12829,
+    "p99": 14164
+  },
+  "aggregate_gen_tok_s": 54.2,
+  "aggregate_prompt_tok_s": 525.3,
+  "per_seq_gen_tok_s": 4.7,
+  "avg_prompt_tokens": 321,
+  "avg_gen_tokens": 33.1,
+  "valid_rate": 1.0,
+  "validation": {
+    "ok": 96
+  },
+  "actions": {
+    "drink": 42,
+    "rest": 16,
+    "gather": 14,
+    "accept_trade": 8,
+    "move_to": 7,
+    "eat": 5,
+    "talk": 2,
+    "propose_trade": 2
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.408,
+    "infeasible_rate": 0.158
+  },
+  "sample": [
+    "{\"action\": \"drink\", \"reason\": \"thirst 43\"}",
+    "{\"action\": \"rest\", \"reason\": \"fatigue is high\"}",
+    "{\"action\": \"gather\", \"resource\": \"food\", \"reason\": \"Hungry and berry bushes nearby\"}"
+  ]
+}

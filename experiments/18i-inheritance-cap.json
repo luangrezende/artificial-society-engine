@@ -1,0 +1,26 @@
+{
+  "name": "18i-inheritance-cap",
+  "description": "Only S6a: estates above 50,000 go to the town. Instincts only.",
+  "seed": 1,
+  "population": 10000,
+  "world": {
+    "size": 600,
+    "initial_resources": "normal",
+    "scenario": "modern_village"
+  },
+  "personality": "diverse",
+  "communication": {
+    "mode": "free"
+  },
+  "cognition": {
+    "mode": "baseline"
+  },
+  "modern": {
+    "start_money": 10000,
+    "inheritance_cap": 50000
+  },
+  "simulation": {
+    "duration_days": 200,
+    "autosave_every_days": 0
+  }
+}

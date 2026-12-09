@@ -1,0 +1,18 @@
+{
+  "question": "PEND-016 on the control experiment 05c (Baseline, 30 people, config horizon): old instinct choice (best score, strategy 0.2, noise 1) against the new default (softmax at the genome's temperature, no strategy, no noise), same binary.",
+  "base": "experiments/05c-mode-baseline.json",
+  "days": 0,
+  "seeds": [
+    1,
+    30
+  ],
+  "reference": "old_choice",
+  "variants": {
+    "old_choice": {
+      "cognition.utility.sampling": "best",
+      "cognition.utility.strategy_weight": 0.2,
+      "cognition.utility.noise": 1.0
+    },
+    "new_choice": {}
+  }
+}

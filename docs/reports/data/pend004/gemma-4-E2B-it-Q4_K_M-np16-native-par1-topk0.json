@@ -1,0 +1,22 @@
+{
+ "backend": "native",
+ "requests": 96,
+ "wall_s": 19.75,
+ "decisions_per_s": 4.86,
+ "aggregate_gen_tok_s": 128.6,
+ "aggregate_prompt_tok_s": 1560.8,
+ "avg_gen_tokens": 26.5,
+ "valid_rate": 1.0,
+ "sample": [
+  "{\n\"action\": \"explore\",\n\"reason\": \"trying to find some food or water in the area.\"\n}",
+  "{\"action\": \"eat\", \"reason\": \"hunger 97\"}",
+  "{\n\"action\": \"gather\",\n\"resource\": \"wood\",\n\"reason\": \"need wood for building\"\n}"
+ ],
+ "slots": 16,
+ "parallel_sampling": true,
+ "grammar_on_top_k": false,
+ "steps": 220,
+ "decode_ms": 4429.4,
+ "sample_ms": 15229.8,
+ "label": "native parallel_sampling=1 grammar_on_top_k=0"
+}

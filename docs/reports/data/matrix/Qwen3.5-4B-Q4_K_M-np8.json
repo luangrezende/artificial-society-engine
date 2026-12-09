@@ -1,0 +1,48 @@
+﻿{
+    "backend":  "llama-server",
+    "model":  "Qwen3.5-4B-Q4_K_M",
+    "schema":  "dynamic",
+    "requests":  96,
+    "concurrency":  8,
+    "errors":  0,
+    "wall_s":  25.87,
+    "decisions_per_s":  3.71,
+    "latency_ms":  {
+                       "p50":  2120,
+                       "p95":  2904,
+                       "p99":  3085
+                   },
+    "aggregate_gen_tok_s":  122.5,
+    "aggregate_prompt_tok_s":  1191.5,
+    "per_seq_gen_tok_s":  18.9,
+    "avg_prompt_tokens":  321,
+    "avg_gen_tokens":  33.0,
+    "valid_rate":  1.0,
+    "validation":  {
+                       "ok":  96
+                   },
+    "actions":  {
+                    "drink":  43,
+                    "move_to":  16,
+                    "rest":  13,
+                    "gather":  11,
+                    "accept_trade":  6,
+                    "talk":  2,
+                    "eat":  2,
+                    "propose_trade":  2,
+                    "sleep":  1
+                },
+    "pressing_need":  {
+                          "judged":  76,
+                          "coherent_rate":  0.421,
+                          "infeasible_rate":  0.158
+                      },
+    "sample":  [
+                   "{\"action\": \"drink\", \"reason\": \"high thirst\"}",
+                   "{\"action\": \"gather\", \"resource\": \"food\", \"reason\": \"need food\"}",
+                   "{\"action\": \"drink\", \"reason\": \"Thirst is high (76)\"}"
+               ],
+    "device_vram_used_mb_before_load":  5399,
+    "device_vram_used_mb_after_load":  9361,
+    "server_build":  "version: 1.1.1-dev (build 12977, commit 1579b0254)"
+}

@@ -1,0 +1,1209 @@
+{
+  "criterion": "gini_mean_10_59 higher in 16g than in 16h in each of 5 seeds: commerce concentrates money; lower in each: commerce spreads money; otherwise not established",
+  "per_seed": {
+    "commerce-1": {
+      "gini_mean_10_59": 0.7403537487983703,
+      "gini_days": 50,
+      "top10_share_end": 0.6347409817645544,
+      "money_total_day59": 582879,
+      "median_money_day59": 459,
+      "imports": 725062,
+      "alive": 367,
+      "births": 246,
+      "deaths": 127,
+      "departures": 7,
+      "conservation_ok": true,
+      "money_ok": true,
+      "goods_ok": true,
+      "state_hash": "cea84546bc3051ab",
+      "tick_ms_mean": 5.889332210648168,
+      "lot_extensions_owed_end": 0,
+      "lot_refusals_recent_end": 0,
+      "street_extended_events": 0,
+      "home_lot_refusals": 0,
+      "kinds": {
+        "bakery": {
+          "opened": 3,
+          "closed": 2,
+          "open_at_end": 1,
+          "first_opening_day": 3,
+          "days_open_of_closed": [
+            33,
+            33
+          ],
+          "sales_units": 3119
+        },
+        "restaurant": {
+          "opened": 8,
+          "closed": 5,
+          "open_at_end": 3,
+          "first_opening_day": 4,
+          "days_open_of_closed": [
+            37,
+            2,
+            10,
+            12,
+            10
+          ],
+          "sales_units": 2158
+        },
+        "shop": {
+          "opened": 9,
+          "closed": 5,
+          "open_at_end": 4,
+          "first_opening_day": 6,
+          "days_open_of_closed": [
+            19,
+            45,
+            2,
+            38,
+            25
+          ],
+          "sales_units": 4098
+        }
+      },
+      "openers": {
+        "n": 20,
+        "ambition_mean": 0.587,
+        "extraversion_mean": 0.528
+      },
+      "adults_end": {
+        "n": 273,
+        "ambition_mean": 0.5173626368244489,
+        "extraversion_mean": 0.5125274720223068
+      },
+      "closed_without_owner": 12,
+      "closed_total": 12,
+      "goods": {
+        "bread": {
+          "carried": 39,
+          "consumed": 3074,
+          "imported": 0,
+          "made": 3255,
+          "on_shelves": 0,
+          "sold": 3119,
+          "written_off": 142
+        },
+        "clothes": {
+          "carried": 0,
+          "consumed": 2431,
+          "imported": 2675,
+          "made": 0,
+          "on_shelves": 148,
+          "sold": 2431,
+          "written_off": 96
+        },
+        "household": {
+          "carried": 0,
+          "consumed": 1667,
+          "imported": 1836,
+          "made": 0,
+          "on_shelves": 92,
+          "sold": 1667,
+          "written_off": 77
+        },
+        "meal": {
+          "carried": 0,
+          "consumed": 2158,
+          "imported": 0,
+          "made": 2287,
+          "on_shelves": 0,
+          "sold": 2158,
+          "written_off": 129
+        }
+      },
+      "stock_above_target": [
+        {
+          "kind": "shop",
+          "good": "household",
+          "stock": 32,
+          "target": 26
+        }
+      ],
+      "open_businesses_end": 8,
+      "open_restaurants_end": [
+        {
+          "sold": 529,
+          "days_open": 17,
+          "served_yesterday": 40,
+          "workers": 2,
+          "cash": 4434
+        },
+        {
+          "sold": 121,
+          "days_open": 8,
+          "served_yesterday": 40,
+          "workers": 2,
+          "cash": 1871
+        },
+        {
+          "sold": 0,
+          "days_open": 1,
+          "served_yesterday": 0,
+          "workers": 2,
+          "cash": 1500
+        }
+      ],
+      "restaurants_that_sold_nothing": 1,
+      "meal_days_with_a_sale": 49,
+      "meals_sold_per_day_mean": 44.04081632653061,
+      "commerce_lot_refusals": 0
+    },
+    "commerce-2": {
+      "gini_mean_10_59": 0.710111494064331,
+      "gini_days": 50,
+      "top10_share_end": 0.6359412728813424,
+      "money_total_day59": 738775,
+      "median_money_day59": 478,
+      "imports": 983304,
+      "alive": 463,
+      "births": 299,
+      "deaths": 124,
+      "departures": 0,
+      "conservation_ok": true,
+      "money_ok": true,
+      "goods_ok": true,
+      "state_hash": "ed7fc4a606c36c08",
+      "tick_ms_mean": 12.444282986111144,
+      "lot_extensions_owed_end": 1,
+      "lot_refusals_recent_end": 0,
+      "street_extended_events": 1,
+      "home_lot_refusals": 0,
+      "kinds": {
+        "bakery": {
+          "opened": 3,
+          "closed": 1,
+          "open_at_end": 2,
+          "first_opening_day": 14,
+          "days_open_of_closed": [
+            36
+          ],
+          "sales_units": 3822
+        },
+        "restaurant": {
+          "opened": 12,
+          "closed": 9,
+          "open_at_end": 3,
+          "first_opening_day": 3,
+          "days_open_of_closed": [
+            18,
+            4,
+            8,
+            1,
+            5,
+            20,
+            5,
+            10,
+            3
+          ],
+          "sales_units": 3010
+        },
+        "shop": {
+          "opened": 11,
+          "closed": 7,
+          "open_at_end": 4,
+          "first_opening_day": 5,
+          "days_open_of_closed": [
+            21,
+            31,
+            34,
+            27,
+            12,
+            13,
+            7
+          ],
+          "sales_units": 5235
+        }
+      },
+      "openers": {
+        "n": 26,
+        "ambition_mean": 0.551923076923077,
+        "extraversion_mean": 0.5696153846153846
+      },
+      "adults_end": {
+        "n": 367,
+        "ambition_mean": 0.5181743846216547,
+        "extraversion_mean": 0.4812806528010875
+      },
+      "closed_without_owner": 16,
+      "closed_total": 17,
+      "goods": {
+        "bread": {
+          "carried": 84,
+          "consumed": 3733,
+          "imported": 0,
+          "made": 3932,
+          "on_shelves": 110,
+          "sold": 3822,
+          "written_off": 5
+        },
+        "clothes": {
+          "carried": 0,
+          "consumed": 3175,
+          "imported": 3823,
+          "made": 0,
+          "on_shelves": 183,
+          "sold": 3175,
+          "written_off": 465
+        },
+        "household": {
+          "carried": 0,
+          "consumed": 2060,
+          "imported": 2432,
+          "made": 0,
+          "on_shelves": 120,
+          "sold": 2060,
+          "written_off": 252
+        },
+        "meal": {
+          "carried": 0,
+          "consumed": 3010,
+          "imported": 0,
+          "made": 3267,
+          "on_shelves": 110,
+          "sold": 3010,
+          "written_off": 147
+        }
+      },
+      "stock_above_target": [
+        {
+          "kind": "restaurant",
+          "good": "meal",
+          "stock": 30,
+          "target": 6
+        },
+        {
+          "kind": "shop",
+          "good": "household",
+          "stock": 23,
+          "target": 22
+        }
+      ],
+      "open_businesses_end": 9,
+      "open_restaurants_end": [
+        {
+          "sold": 891,
+          "days_open": 32,
+          "served_yesterday": 40,
+          "workers": 2,
+          "cash": 3604
+        },
+        {
+          "sold": 202,
+          "days_open": 14,
+          "served_yesterday": 0,
+          "workers": 2,
+          "cash": 1974
+        },
+        {
+          "sold": 61,
+          "days_open": 4,
+          "served_yesterday": 40,
+          "workers": 2,
+          "cash": 920
+        }
+      ],
+      "restaurants_that_sold_nothing": 2,
+      "meal_days_with_a_sale": 49,
+      "meals_sold_per_day_mean": 61.42857142857143,
+      "commerce_lot_refusals": 0
+    },
+    "commerce-3": {
+      "gini_mean_10_59": 0.7698295152187348,
+      "gini_days": 50,
+      "top10_share_end": 0.6363994568511918,
+      "money_total_day59": 321557,
+      "median_money_day59": 188,
+      "imports": 480220,
+      "alive": 245,
+      "births": 196,
+      "deaths": 111,
+      "departures": 62,
+      "conservation_ok": true,
+      "money_ok": true,
+      "goods_ok": true,
+      "state_hash": "9e4b387499f872cb",
+      "tick_ms_mean": 4.736675173611092,
+      "lot_extensions_owed_end": 0,
+      "lot_refusals_recent_end": 0,
+      "street_extended_events": 2,
+      "home_lot_refusals": 0,
+      "kinds": {
+        "bakery": {
+          "opened": 4,
+          "closed": 2,
+          "open_at_end": 2,
+          "first_opening_day": 6,
+          "days_open_of_closed": [
+            13,
+            17
+          ],
+          "sales_units": 2327
+        },
+        "restaurant": {
+          "opened": 7,
+          "closed": 6,
+          "open_at_end": 1,
+          "first_opening_day": 6,
+          "days_open_of_closed": [
+            1,
+            42,
+            27,
+            18,
+            3,
+            4
+          ],
+          "sales_units": 1772
+        },
+        "shop": {
+          "opened": 7,
+          "closed": 4,
+          "open_at_end": 3,
+          "first_opening_day": 5,
+          "days_open_of_closed": [
+            41,
+            31,
+            40,
+            33
+          ],
+          "sales_units": 2654
+        }
+      },
+      "openers": {
+        "n": 18,
+        "ambition_mean": 0.5844444444444444,
+        "extraversion_mean": 0.4922222222222222
+      },
+      "adults_end": {
+        "n": 187,
+        "ambition_mean": 0.525026736631591,
+        "extraversion_mean": 0.51224598793542
+      },
+      "closed_without_owner": 12,
+      "closed_total": 12,
+      "goods": {
+        "bread": {
+          "carried": 26,
+          "consumed": 2296,
+          "imported": 0,
+          "made": 2437,
+          "on_shelves": 67,
+          "sold": 2327,
+          "written_off": 48
+        },
+        "clothes": {
+          "carried": 0,
+          "consumed": 1525,
+          "imported": 1655,
+          "made": 0,
+          "on_shelves": 54,
+          "sold": 1525,
+          "written_off": 76
+        },
+        "household": {
+          "carried": 0,
+          "consumed": 1129,
+          "imported": 1231,
+          "made": 0,
+          "on_shelves": 53,
+          "sold": 1129,
+          "written_off": 49
+        },
+        "meal": {
+          "carried": 0,
+          "consumed": 1772,
+          "imported": 0,
+          "made": 1858,
+          "on_shelves": 0,
+          "sold": 1772,
+          "written_off": 86
+        }
+      },
+      "stock_above_target": [],
+      "open_businesses_end": 6,
+      "open_restaurants_end": [
+        {
+          "sold": 450,
+          "days_open": 12,
+          "served_yesterday": 55,
+          "workers": 2,
+          "cash": 2775
+        }
+      ],
+      "restaurants_that_sold_nothing": 1,
+      "meal_days_with_a_sale": 48,
+      "meals_sold_per_day_mean": 36.916666666666664,
+      "commerce_lot_refusals": 0
+    },
+    "commerce-4": {
+      "gini_mean_10_59": 0.7186627006530761,
+      "gini_days": 50,
+      "top10_share_end": 0.7085951876118253,
+      "money_total_day59": 624606,
+      "median_money_day59": 392,
+      "imports": 784089,
+      "alive": 355,
+      "births": 228,
+      "deaths": 121,
+      "departures": 2,
+      "conservation_ok": true,
+      "money_ok": true,
+      "goods_ok": true,
+      "state_hash": "b907fdcdf78fd586",
+      "tick_ms_mean": 5.8499342939814625,
+      "lot_extensions_owed_end": 0,
+      "lot_refusals_recent_end": 0,
+      "street_extended_events": 2,
+      "home_lot_refusals": 0,
+      "kinds": {
+        "bakery": {
+          "opened": 3,
+          "closed": 1,
+          "open_at_end": 2,
+          "first_opening_day": 18,
+          "days_open_of_closed": [
+            16
+          ],
+          "sales_units": 2398
+        },
+        "restaurant": {
+          "opened": 6,
+          "closed": 3,
+          "open_at_end": 3,
+          "first_opening_day": 6,
+          "days_open_of_closed": [
+            43,
+            11,
+            10
+          ],
+          "sales_units": 2295
+        },
+        "shop": {
+          "opened": 13,
+          "closed": 8,
+          "open_at_end": 5,
+          "first_opening_day": 8,
+          "days_open_of_closed": [
+            13,
+            13,
+            6,
+            25,
+            21,
+            15,
+            4,
+            3
+          ],
+          "sales_units": 4634
+        }
+      },
+      "openers": {
+        "n": 22,
+        "ambition_mean": 0.595,
+        "extraversion_mean": 0.545
+      },
+      "adults_end": {
+        "n": 273,
+        "ambition_mean": 0.5438095227620758,
+        "extraversion_mean": 0.4930402937416847
+      },
+      "closed_without_owner": 11,
+      "closed_total": 12,
+      "goods": {
+        "bread": {
+          "carried": 37,
+          "consumed": 2355,
+          "imported": 0,
+          "made": 2524,
+          "on_shelves": 86,
+          "sold": 2398,
+          "written_off": 46
+        },
+        "clothes": {
+          "carried": 0,
+          "consumed": 2756,
+          "imported": 3214,
+          "made": 0,
+          "on_shelves": 162,
+          "sold": 2756,
+          "written_off": 296
+        },
+        "household": {
+          "carried": 0,
+          "consumed": 1878,
+          "imported": 2190,
+          "made": 0,
+          "on_shelves": 97,
+          "sold": 1878,
+          "written_off": 215
+        },
+        "meal": {
+          "carried": 0,
+          "consumed": 2295,
+          "imported": 0,
+          "made": 2419,
+          "on_shelves": 86,
+          "sold": 2295,
+          "written_off": 38
+        }
+      },
+      "stock_above_target": [
+        {
+          "kind": "restaurant",
+          "good": "meal",
+          "stock": 40,
+          "target": 6
+        },
+        {
+          "kind": "restaurant",
+          "good": "meal",
+          "stock": 45,
+          "target": 6
+        }
+      ],
+      "open_businesses_end": 10,
+      "open_restaurants_end": [
+        {
+          "sold": 311,
+          "days_open": 30,
+          "served_yesterday": 0,
+          "workers": 2,
+          "cash": 2399
+        },
+        {
+          "sold": 210,
+          "days_open": 28,
+          "served_yesterday": 23,
+          "workers": 2,
+          "cash": 567
+        },
+        {
+          "sold": 180,
+          "days_open": 14,
+          "served_yesterday": 0,
+          "workers": 2,
+          "cash": 1496
+        }
+      ],
+      "restaurants_that_sold_nothing": 1,
+      "meal_days_with_a_sale": 51,
+      "meals_sold_per_day_mean": 45,
+      "commerce_lot_refusals": 0
+    },
+    "commerce-5": {
+      "gini_mean_10_59": 0.7163230359554291,
+      "gini_days": 50,
+      "top10_share_end": 0.6809666261283008,
+      "money_total_day59": 644017,
+      "median_money_day59": 523,
+      "imports": 714734,
+      "alive": 367,
+      "births": 236,
+      "deaths": 119,
+      "departures": 1,
+      "conservation_ok": true,
+      "money_ok": true,
+      "goods_ok": true,
+      "state_hash": "1c80cd3b07204791",
+      "tick_ms_mean": 8.84744547453706,
+      "lot_extensions_owed_end": 0,
+      "lot_refusals_recent_end": 0,
+      "street_extended_events": 1,
+      "home_lot_refusals": 0,
+      "kinds": {
+        "bakery": {
+          "opened": 4,
+          "closed": 3,
+          "open_at_end": 1,
+          "first_opening_day": 2,
+          "days_open_of_closed": [
+            49,
+            26,
+            6
+          ],
+          "sales_units": 3779
+        },
+        "restaurant": {
+          "opened": 7,
+          "closed": 3,
+          "open_at_end": 4,
+          "first_opening_day": 3,
+          "days_open_of_closed": [
+            30,
+            19,
+            10
+          ],
+          "sales_units": 2469
+        },
+        "shop": {
+          "opened": 8,
+          "closed": 6,
+          "open_at_end": 2,
+          "first_opening_day": 8,
+          "days_open_of_closed": [
+            21,
+            36,
+            26,
+            10,
+            6,
+            2
+          ],
+          "sales_units": 4260
+        }
+      },
+      "openers": {
+        "n": 19,
+        "ambition_mean": 0.6336842105263157,
+        "extraversion_mean": 0.49736842105263157
+      },
+      "adults_end": {
+        "n": 277,
+        "ambition_mean": 0.4902527072140779,
+        "extraversion_mean": 0.4866786993609654
+      },
+      "closed_without_owner": 12,
+      "closed_total": 12,
+      "goods": {
+        "bread": {
+          "carried": 65,
+          "consumed": 3705,
+          "imported": 0,
+          "made": 4122,
+          "on_shelves": 58,
+          "sold": 3779,
+          "written_off": 294
+        },
+        "clothes": {
+          "carried": 0,
+          "consumed": 2559,
+          "imported": 2947,
+          "made": 0,
+          "on_shelves": 164,
+          "sold": 2559,
+          "written_off": 224
+        },
+        "household": {
+          "carried": 0,
+          "consumed": 1701,
+          "imported": 1953,
+          "made": 0,
+          "on_shelves": 105,
+          "sold": 1701,
+          "written_off": 147
+        },
+        "meal": {
+          "carried": 0,
+          "consumed": 2469,
+          "imported": 0,
+          "made": 2562,
+          "on_shelves": 76,
+          "sold": 2469,
+          "written_off": 17
+        }
+      },
+      "stock_above_target": [
+        {
+          "kind": "restaurant",
+          "good": "meal",
+          "stock": 21,
+          "target": 8
+        }
+      ],
+      "open_businesses_end": 7,
+      "open_restaurants_end": [
+        {
+          "sold": 544,
+          "days_open": 32,
+          "served_yesterday": 17,
+          "workers": 2,
+          "cash": 3986
+        },
+        {
+          "sold": 204,
+          "days_open": 24,
+          "served_yesterday": 31,
+          "workers": 2,
+          "cash": 1635
+        },
+        {
+          "sold": 95,
+          "days_open": 12,
+          "served_yesterday": 4,
+          "workers": 2,
+          "cash": 893
+        },
+        {
+          "sold": 0,
+          "days_open": 4,
+          "served_yesterday": 0,
+          "workers": 2,
+          "cash": 1344
+        }
+      ],
+      "restaurants_that_sold_nothing": 1,
+      "meal_days_with_a_sale": 52,
+      "meals_sold_per_day_mean": 47.48076923076923,
+      "commerce_lot_refusals": 0
+    },
+    "control-1": {
+      "gini_mean_10_59": 0.64328089594841,
+      "gini_days": 50,
+      "top10_share_end": 0.5357555510437624,
+      "money_total_day59": 1065077,
+      "median_money_day59": 1326,
+      "imports": 532803,
+      "alive": 407,
+      "births": 272,
+      "deaths": 129,
+      "departures": 0,
+      "conservation_ok": true,
+      "money_ok": true,
+      "goods_ok": true,
+      "state_hash": "fe91b5289caeac01",
+      "tick_ms_mean": 5.75479662037036,
+      "lot_extensions_owed_end": 0,
+      "lot_refusals_recent_end": 0,
+      "street_extended_events": 1,
+      "home_lot_refusals": 0
+    },
+    "control-2": {
+      "gini_mean_10_59": 0.6631718850135804,
+      "gini_days": 50,
+      "top10_share_end": 0.5678385100122166,
+      "money_total_day59": 1277557,
+      "median_money_day59": 1377,
+      "imports": 601378,
+      "alive": 505,
+      "births": 329,
+      "deaths": 126,
+      "departures": 0,
+      "conservation_ok": true,
+      "money_ok": true,
+      "goods_ok": true,
+      "state_hash": "93d3eee59cdca4dd",
+      "tick_ms_mean": 11.67820526620369,
+      "lot_extensions_owed_end": 0,
+      "lot_refusals_recent_end": 0,
+      "street_extended_events": 2,
+      "home_lot_refusals": 0
+    },
+    "control-3": {
+      "gini_mean_10_59": 0.666380649805069,
+      "gini_days": 50,
+      "top10_share_end": 0.5769923005804878,
+      "money_total_day59": 1020159,
+      "median_money_day59": 1382,
+      "imports": 482133,
+      "alive": 449,
+      "births": 299,
+      "deaths": 122,
+      "departures": 2,
+      "conservation_ok": true,
+      "money_ok": true,
+      "goods_ok": true,
+      "state_hash": "96ead226d9d65bf0",
+      "tick_ms_mean": 6.339156342592588,
+      "lot_extensions_owed_end": 0,
+      "lot_refusals_recent_end": 0,
+      "street_extended_events": 2,
+      "home_lot_refusals": 0
+    },
+    "control-4": {
+      "gini_mean_10_59": 0.6624610555171967,
+      "gini_days": 50,
+      "top10_share_end": 0.6155595094974754,
+      "money_total_day59": 1025738,
+      "median_money_day59": 1343,
+      "imports": 420478,
+      "alive": 350,
+      "births": 228,
+      "deaths": 121,
+      "departures": 0,
+      "conservation_ok": true,
+      "money_ok": true,
+      "goods_ok": true,
+      "state_hash": "30c4eaaba7c5bcac",
+      "tick_ms_mean": 4.464677534722214,
+      "lot_extensions_owed_end": 1,
+      "lot_refusals_recent_end": 0,
+      "street_extended_events": 1,
+      "home_lot_refusals": 0
+    },
+    "control-5": {
+      "gini_mean_10_59": 0.7516407215595245,
+      "gini_days": 50,
+      "top10_share_end": 0.6833044088577437,
+      "money_total_day59": 717748,
+      "median_money_day59": 514,
+      "imports": 341335,
+      "alive": 318,
+      "births": 206,
+      "deaths": 108,
+      "departures": 11,
+      "conservation_ok": true,
+      "money_ok": true,
+      "goods_ok": true,
+      "state_hash": "88914ced9f691704",
+      "tick_ms_mean": 4.481431701388872,
+      "lot_extensions_owed_end": 0,
+      "lot_refusals_recent_end": 0,
+      "street_extended_events": 0,
+      "home_lot_refusals": 0
+    }
+  },
+  "gini_sign_per_seed_16g_vs_16h": {
+    "1": "higher",
+    "2": "higher",
+    "3": "higher",
+    "4": "higher",
+    "5": "lower"
+  },
+  "seeds_higher": 4,
+  "seeds_lower": 1,
+  "verdict": "not established",
+  "mean_sd_n5": {
+    "commerce": {
+      "gini_mean_10_59": {
+        "mean": 0.7310560989379883,
+        "sd": 0.024490610661110843,
+        "n": 5
+      },
+      "top10_share_end": {
+        "mean": 0.6593287050474429,
+        "sd": 0.03381073969677816,
+        "n": 5
+      },
+      "money_total_day59": {
+        "mean": 582366.8,
+        "sd": 156580.99847107887,
+        "n": 5
+      },
+      "median_money_day59": {
+        "mean": 408,
+        "sd": 131.70231584903888,
+        "n": 5
+      },
+      "imports": {
+        "mean": 737481.8,
+        "sd": 179900.0643974315,
+        "n": 5
+      },
+      "alive": {
+        "mean": 359.4,
+        "sd": 77.3873374655053,
+        "n": 5
+      },
+      "births": {
+        "mean": 241,
+        "sd": 37.44329045369811,
+        "n": 5
+      },
+      "deaths": {
+        "mean": 120.4,
+        "sd": 6.06630035524124,
+        "n": 5
+      },
+      "departures": {
+        "mean": 14.4,
+        "sd": 26.745093007877166,
+        "n": 5
+      },
+      "tick_ms_mean": {
+        "mean": 7.553534027777785,
+        "sd": 3.13050098829721,
+        "n": 5
+      },
+      "street_extended_events": {
+        "mean": 1.2,
+        "sd": 0.8366600265340756,
+        "n": 5
+      },
+      "home_lot_refusals": {
+        "mean": 0,
+        "sd": 0.0,
+        "n": 5
+      },
+      "lot_extensions_owed_end": {
+        "mean": 0.2,
+        "sd": 0.4472135954999579,
+        "n": 5
+      }
+    },
+    "control": {
+      "gini_mean_10_59": {
+        "mean": 0.6773870415687561,
+        "sd": 0.04249363057095429,
+        "n": 5
+      },
+      "top10_share_end": {
+        "mean": 0.5958900559983372,
+        "sd": 0.0565427483523742,
+        "n": 5
+      },
+      "money_total_day59": {
+        "mean": 1021255.8,
+        "sd": 199842.9886428343,
+        "n": 5
+      },
+      "median_money_day59": {
+        "mean": 1188.4,
+        "sd": 377.72384092085053,
+        "n": 5
+      },
+      "imports": {
+        "mean": 475625.4,
+        "sd": 100250.29983147183,
+        "n": 5
+      },
+      "alive": {
+        "mean": 405.8,
+        "sd": 75.05131577793956,
+        "n": 5
+      },
+      "births": {
+        "mean": 266.8,
+        "sd": 50.33587190066345,
+        "n": 5
+      },
+      "deaths": {
+        "mean": 121.2,
+        "sd": 8.043631020876083,
+        "n": 5
+      },
+      "departures": {
+        "mean": 2.6,
+        "sd": 4.774934554525329,
+        "n": 5
+      },
+      "tick_ms_mean": {
+        "mean": 6.543653493055545,
+        "sd": 2.9833972210645108,
+        "n": 5
+      },
+      "street_extended_events": {
+        "mean": 1.2,
+        "sd": 0.8366600265340756,
+        "n": 5
+      },
+      "home_lot_refusals": {
+        "mean": 0,
+        "sd": 0.0,
+        "n": 5
+      },
+      "lot_extensions_owed_end": {
+        "mean": 0.2,
+        "sd": 0.4472135954999579,
+        "n": 5
+      }
+    }
+  },
+  "all_conservation_ok": true,
+  "commerce_arm": {
+    "opened_per_kind": {
+      "bakery": {
+        "mean": 3.4,
+        "sd": 0.5477225575051661,
+        "n": 5
+      },
+      "restaurant": {
+        "mean": 8,
+        "sd": 2.345207879911715,
+        "n": 5
+      },
+      "shop": {
+        "mean": 9.6,
+        "sd": 2.4083189157584592,
+        "n": 5
+      }
+    },
+    "closed_per_kind": {
+      "bakery": {
+        "mean": 1.8,
+        "sd": 0.8366600265340756,
+        "n": 5
+      },
+      "restaurant": {
+        "mean": 5.2,
+        "sd": 2.4899799195977463,
+        "n": 5
+      },
+      "shop": {
+        "mean": 6,
+        "sd": 1.5811388300841898,
+        "n": 5
+      }
+    },
+    "days_open_of_closed_pooled": {
+      "bakery": [
+        6,
+        13,
+        16,
+        17,
+        26,
+        33,
+        33,
+        36,
+        49
+      ],
+      "restaurant": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        4,
+        5,
+        5,
+        8,
+        10,
+        10,
+        10,
+        10,
+        10,
+        11,
+        12,
+        18,
+        18,
+        19,
+        20,
+        27,
+        30,
+        37,
+        42,
+        43
+      ],
+      "shop": [
+        2,
+        2,
+        3,
+        4,
+        6,
+        6,
+        7,
+        10,
+        12,
+        13,
+        13,
+        13,
+        15,
+        19,
+        21,
+        21,
+        21,
+        25,
+        25,
+        26,
+        27,
+        31,
+        31,
+        33,
+        34,
+        36,
+        38,
+        40,
+        41,
+        45
+      ]
+    },
+    "first_opening_day": {
+      "bakery": [
+        3,
+        14,
+        6,
+        18,
+        2
+      ],
+      "restaurant": [
+        4,
+        3,
+        6,
+        6,
+        3
+      ],
+      "shop": [
+        6,
+        5,
+        5,
+        8,
+        8
+      ]
+    },
+    "openers_ambition": {
+      "mean": 0.5904103463787674,
+      "sd": 0.029249720499055266,
+      "n": 5
+    },
+    "adults_ambition": {
+      "mean": 0.5189251976107697,
+      "sd": 0.01924561923245449,
+      "n": 5
+    },
+    "openers_extraversion": {
+      "mean": 0.5264412055780477,
+      "sd": 0.03250782232002691,
+      "n": 5
+    },
+    "adults_extraversion": {
+      "mean": 0.49715462117229287,
+      "sd": 0.014514900911557403,
+      "n": 5
+    },
+    "openers_n": [
+      20,
+      26,
+      18,
+      22,
+      19
+    ],
+    "commerce_lot_refusals": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "restaurants_that_sold_nothing": [
+      1,
+      2,
+      1,
+      1,
+      1
+    ],
+    "closed_without_owner": [
+      [
+        12,
+        12
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        12,
+        12
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        12,
+        12
+      ]
+    ],
+    "stock_above_target_count": [
+      1,
+      2,
+      0,
+      2,
+      1
+    ],
+    "open_businesses_end": [
+      8,
+      9,
+      6,
+      10,
+      7
+    ]
+  }
+}

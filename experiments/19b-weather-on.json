@@ -1,0 +1,25 @@
+{
+  "name": "19b-weather-on",
+  "description": "Weather as world state (PEND-145): sky every six hours from the seed and the season; rain and snow slow walking, cold stops regrowth, people in the open tire, lose heart, are hurt below freezing and can catch a chill.",
+  "seed": 42,
+  "population": 36,
+  "world": {
+    "size": 48,
+    "initial_resources": "normal",
+    "scenario": "modern_village"
+  },
+  "personality": "diverse",
+  "communication": {
+    "mode": "free"
+  },
+  "cognition": {
+    "mode": "baseline"
+  },
+  "weather": {
+    "enabled": true
+  },
+  "simulation": {
+    "duration_days": 60,
+    "autosave_every_days": 0
+  }
+}

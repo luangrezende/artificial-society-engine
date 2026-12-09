@@ -1,0 +1,79 @@
+{
+  "features": "baseline cognition, needs, perception, actions, economy, memory; no LLM; no event log",
+  "git": "unknown",
+  "kind": "scale",
+  "rows": [
+    {
+      "agents": 10000,
+      "conservation_ok": true,
+      "decisions_per_tick": 1961.3333333333333,
+      "init_ms": 297.1701,
+      "per_agent_us": 9.079783333333335,
+      "rss_delta_mb": 80.91015625,
+      "sim_days_per_hour": 275.336966557572,
+      "subsystem_ms": {
+        "actions": 47.95533611111111,
+        "cognition": 37.457883333333335,
+        "economy": 0.06561944444444444,
+        "memory": 0.0,
+        "needs": 0.2985222222222223,
+        "perception": 4.867713888888889,
+        "persistence": 0.0
+      },
+      "tick_ms": 90.79783333333334,
+      "ticks": 36,
+      "world": 700
+    },
+    {
+      "agents": 50000,
+      "conservation_ok": true,
+      "decisions_per_tick": 9763.194444444445,
+      "init_ms": 4136.8679,
+      "per_agent_us": 12.026933999999999,
+      "rss_delta_mb": 265.828125,
+      "sim_days_per_hour": 41.573355270761446,
+      "subsystem_ms": {
+        "actions": 346.0583833333333,
+        "cognition": 221.36404444444437,
+        "economy": 0.317875,
+        "memory": 0.0,
+        "needs": 1.6768722222222219,
+        "perception": 31.080180555555565,
+        "persistence": 0.0
+      },
+      "tick_ms": 601.3466999999999,
+      "ticks": 36,
+      "world": 1565
+    },
+    {
+      "agents": 100000,
+      "conservation_ok": true,
+      "decisions_per_tick": 20920.583333333332,
+      "init_ms": 16088.7591,
+      "per_agent_us": 10.87189,
+      "rss_delta_mb": 397.375,
+      "sim_days_per_hour": 22.995081811902068,
+      "subsystem_ms": {
+        "actions": 575.2700583333334,
+        "cognition": 447.58824999999996,
+        "economy": 0.9346083333333333,
+        "memory": 0.0,
+        "needs": 3.2957583333333336,
+        "perception": 58.31493333333333,
+        "persistence": 0.0
+      },
+      "tick_ms": 1087.189,
+      "ticks": 12,
+      "world": 2213
+    }
+  ],
+  "system": {
+    "cpu": "AMD Ryzen 7 7800X3D 8-Core Processor",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "logical_cores": 16,
+    "os": "Windows",
+    "ram_gb": 31.15833282470703,
+    "vram_total_mb": 24564.0
+  },
+  "note": "After ObservationBatch in observe() (PEND-027): per-batch household counts and unfinished-site list instead of full scans per decision. state_hash unchanged on 05c, 11a and 05c with 2000 people. One other session's ase run (one process) was active."
+}

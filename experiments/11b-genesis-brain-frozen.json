@@ -1,0 +1,27 @@
+{
+  "name": "11b-genesis-brain-frozen",
+  "description": "Control: same networks, frozen at their initial weights (no neural learning).",
+  "seed": 42,
+  "population": 10,
+  "world": {
+    "size": 64,
+    "initial_resources": "normal",
+    "scenario": "genesis"
+  },
+  "personality": "diverse",
+  "communication": {
+    "mode": "free"
+  },
+  "cognition": {
+    "mode": "baseline",
+    "persistent_memory": true
+  },
+  "brain": {
+    "enabled": true,
+    "learning": false
+  },
+  "simulation": {
+    "duration_days": 20,
+    "autosave_every_days": 5
+  }
+}

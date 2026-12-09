@@ -1,0 +1,47 @@
+{
+  "backend": "llama-server",
+  "model": "Qwen3.5-0.8B-Q4_K_M",
+  "schema": "dynamic",
+  "requests": 96,
+  "concurrency": 16,
+  "errors": 0,
+  "wall_s": 38.95,
+  "decisions_per_s": 2.46,
+  "latency_ms": {
+    "p50": 6125,
+    "p95": 9164,
+    "p99": 10447
+  },
+  "aggregate_gen_tok_s": 97.0,
+  "aggregate_prompt_tok_s": 791.4,
+  "per_seq_gen_tok_s": 7.7,
+  "avg_prompt_tokens": 321,
+  "avg_gen_tokens": 39.4,
+  "valid_rate": 1.0,
+  "validation": {
+    "ok": 96
+  },
+  "actions": {
+    "gather": 25,
+    "eat": 19,
+    "move_to": 19,
+    "give": 11,
+    "share_info": 9,
+    "idle": 8,
+    "drink": 1,
+    "accept_trade": 1,
+    "talk": 1,
+    "sleep": 1,
+    "form_group": 1
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.171,
+    "infeasible_rate": 0.079
+  },
+  "sample": [
+    "{\n  \"action\": \"eat\",\n  \"reason\": \"Hunger is 97% (critical threshold)\"\n}",
+    "{\n  \"action\": \"eat\",\n  \"reason\": \"Need food for hunger (10/10)\"\n}",
+    "{\n  \"action\": \"idle\",\n  \"reason\": \"Waiting for Bruno to share water or for food to arrive, considering current low\u9965\"\n}"
+  ]
+}

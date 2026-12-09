@@ -1,0 +1,41 @@
+﻿{
+    "backend":  "llama-server",
+    "model":  "Qwen3.5-2B-Q4_K_M",
+    "schema":  "dynamic",
+    "requests":  96,
+    "concurrency":  16,
+    "errors":  0,
+    "wall_s":  29.09,
+    "decisions_per_s":  3.3,
+    "latency_ms":  {
+                       "p50":  4611,
+                       "p95":  5744,
+                       "p99":  6079
+                   },
+    "aggregate_gen_tok_s":  145.7,
+    "aggregate_prompt_tok_s":  1059.9,
+    "per_seq_gen_tok_s":  10.6,
+    "avg_prompt_tokens":  321,
+    "avg_gen_tokens":  44.1,
+    "valid_rate":  1.0,
+    "validation":  {
+                       "ok":  96
+                   },
+    "actions":  {
+                    "gather":  67,
+                    "eat":  11,
+                    "move_to":  5,
+                    "talk":  4,
+                    "share_info":  4,
+                    "drink":  4,
+                    "accept_trade":  1
+                },
+    "sample":  [
+                   "{\n  \"action\": \"gather\",\n  \"resource\": \"wood\",\n  \"reason\": \"Prepare for building a shelter to rest and reduce fatigue.\"\n}",
+                   "{\n  \"action\": \"gather\",\n  \"resource\": \"food\",\n  \"reason\": \"Hunger 81 needs food to recover energy and morale before dealing with loneliness\"\n}",
+                   "{\n  \"action\": \"gather\",\n  \"resource\": \"food\",\n  \"reason\": \"Hungry, need to replenish stock before trading or resting.\"\n}"
+               ],
+    "device_vram_used_mb_before_load":  4894,
+    "device_vram_used_mb_after_load":  7256,
+    "server_build":  "version: 1.1.1-dev (build 12977, commit 1579b0254)"
+}

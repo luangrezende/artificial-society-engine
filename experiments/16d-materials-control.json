@@ -1,0 +1,27 @@
+{
+  "name": "16d-materials-control",
+  "description": "Control of 16c: same village and seeds, production buildings off (materials only imported).",
+  "seed": 42,
+  "population": 10,
+  "world": {
+    "size": 64,
+    "initial_resources": "normal",
+    "scenario": "modern_village"
+  },
+  "personality": "diverse",
+  "communication": {
+    "mode": "free"
+  },
+  "cognition": {
+    "mode": "baseline"
+  },
+  "modern": {
+    "production": false,
+    "departure": 0,
+    "partner_arrival": 0
+  },
+  "simulation": {
+    "duration_days": 60,
+    "autosave_every_days": 0
+  }
+}

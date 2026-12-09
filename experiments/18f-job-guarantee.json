@@ -1,0 +1,26 @@
+{
+  "name": "18f-job-guarantee",
+  "description": "Only S3: a public job at the guarantee wage for anyone without one. Instincts only.",
+  "seed": 1,
+  "population": 10000,
+  "world": {
+    "size": 600,
+    "initial_resources": "normal",
+    "scenario": "modern_village"
+  },
+  "personality": "diverse",
+  "communication": {
+    "mode": "free"
+  },
+  "cognition": {
+    "mode": "baseline"
+  },
+  "modern": {
+    "start_money": 10000,
+    "job_guarantee": true
+  },
+  "simulation": {
+    "duration_days": 200,
+    "autosave_every_days": 0
+  }
+}

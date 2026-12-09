@@ -1,0 +1,41 @@
+{
+  "backend": "llama-server",
+  "model": "gemma-4-E2B-it-Q4_K_M",
+  "schema": "dynamic",
+  "requests": 96,
+  "concurrency": 4,
+  "errors": 0,
+  "wall_s": 73.44,
+  "decisions_per_s": 1.31,
+  "latency_ms": {
+    "p50": 2730,
+    "p95": 4488,
+    "p99": 7830
+  },
+  "aggregate_gen_tok_s": 52.4,
+  "aggregate_prompt_tok_s": 420.8,
+  "per_seq_gen_tok_s": 18.3,
+  "avg_prompt_tokens": 322,
+  "avg_gen_tokens": 40.1,
+  "valid_rate": 1.0,
+  "validation": {
+    "ok": 96
+  },
+  "actions": {
+    "gather": 59,
+    "explore": 18,
+    "move_to": 14,
+    "propose_trade": 4,
+    "drink": 1
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.158,
+    "infeasible_rate": 0.0
+  },
+  "sample": [
+    "{\n  \"action\": \"explore\",\n  \"reason\": \"Need water and food.\"\n}",
+    "{\n  \"action\": \"gather\",\n  \"resource\": \"food\",\n  \"reason\": \"hunger is very high (97)\"\n}",
+    "{\n  \"action\": \"gather\",\n  \"resource\": \"wood\",\n  \"reason\": \"Need wood for warmth/fire, low on resources.\"\n}"
+  ]
+}

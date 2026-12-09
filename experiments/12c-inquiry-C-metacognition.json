@@ -1,0 +1,41 @@
+{
+  "seed": 42,
+  "population": 10,
+  "world": {
+    "size": 64,
+    "initial_resources": "normal",
+    "scenario": "genesis"
+  },
+  "personality": "diverse",
+  "communication": {
+    "mode": "free"
+  },
+  "cognition": {
+    "mode": "baseline",
+    "persistent_memory": true
+  },
+  "brain": {
+    "enabled": true,
+    "learning": true
+  },
+  "simulation": {
+    "duration_days": 15,
+    "autosave_every_days": 5
+  },
+  "name": "12c-inquiry-C-metacognition",
+  "description": "Reality Inquiry C: B + metacognition (calibration, unknowns, contradictions) and hypothesis testing.",
+  "psyche": {
+    "enabled": true,
+    "world_model": true,
+    "curiosity": true,
+    "metacognition": true,
+    "self_model": false,
+    "theory_of_mind": false,
+    "hypotheses": true,
+    "imagination": false,
+    "goals": false,
+    "workspace": false,
+    "reflection": false,
+    "aversive_stop_fraction": 0.0
+  }
+}

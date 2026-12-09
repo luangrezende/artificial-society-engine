@@ -1,0 +1,16 @@
+{
+  "question": "PEND-015, owner decision 'the body weighs more': hunger, thirst and death enter lived utility with a fixed weight on top of the eight personal motives. GENESIS 40 days, learning with lessons across lives against frozen networks.",
+  "base": "experiments/11a-genesis-brain-learning.json",
+  "days": 40,
+  "seeds": [1, 60],
+  "reference": "frozen",
+  "variants": {
+    "frozen": {"brain.learning": false},
+    "frozen_b4": {"brain.learning": false, "motivation.body_weight": 4.0},
+    "social_b0": {},
+    "social_b1": {"motivation.body_weight": 1.0},
+    "social_b2": {"motivation.body_weight": 2.0},
+    "social_b4": {"motivation.body_weight": 4.0},
+    "social_b8": {"motivation.body_weight": 8.0}
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "seed": 42,
+  "population": 10,
+  "world": {
+    "size": 64,
+    "initial_resources": "normal",
+    "scenario": "genesis"
+  },
+  "personality": "diverse",
+  "communication": {
+    "mode": "free"
+  },
+  "cognition": {
+    "mode": "baseline",
+    "persistent_memory": true
+  },
+  "brain": {
+    "enabled": true,
+    "learning": true
+  },
+  "simulation": {
+    "duration_days": 15,
+    "autosave_every_days": 5
+  },
+  "name": "12f-inquiry-F-other-model",
+  "description": "PEND-025 A/B: arm F with reflection_prompt=facts",
+  "psyche": {
+    "enabled": true,
+    "world_model": true,
+    "curiosity": true,
+    "metacognition": true,
+    "self_model": true,
+    "theory_of_mind": true,
+    "hypotheses": true,
+    "imagination": true,
+    "goals": true,
+    "workspace": true,
+    "reflection": true,
+    "aversive_stop_fraction": 0.0,
+    "reflections_per_day": 4,
+    "reflection_model": "gemma4:12b",
+    "reflection_prompt": "facts"
+  }
+}

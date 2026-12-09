@@ -1,0 +1,2197 @@
+[
+  {
+    "id": "butlin2023",
+    "title": "Consciousness in Artificial Intelligence: Insights from the Science of Consciousness",
+    "authors": [
+      "Butlin, Patrick",
+      "Long, Robert",
+      "Elmoznino, Eric",
+      "Bengio, Yoshua",
+      "Birch, Jonathan",
+      "et al."
+    ],
+    "authors_total": 19,
+    "year": 2023,
+    "venue": "arXiv preprint",
+    "type": "review (theory-derived indicator framework)",
+    "peer_reviewed": "preprint (arXiv v3); the peer-reviewed successor is butlin2025",
+    "doi_or_id": "arXiv:2308.08708",
+    "url": "https://arxiv.org/abs/2308.08708",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "arXiv API record matches (title, authors, date); Table 1 indicator wording read via ar5iv HTML",
+    "key_contributions": [
+      "Derives 14 indicator properties (RPT-1..AE-2, Table 1) from recurrent processing, global workspace, higher-order, attention schema, predictive processing and agency/embodiment theories.",
+      "Adopts computational functionalism as a working hypothesis, not an established fact.",
+      "Concludes no current AI system is conscious and sees no obvious technical barrier to building systems that satisfy the indicators."
+    ],
+    "limitations": [
+      "Indicators are theory-derived and theory-dependent; satisfying them is not shown to produce consciousness.",
+      "Depends on computational functionalism, which is disputed.",
+      "No scoring rule or threshold; it is a method for forming credences."
+    ],
+    "criticisms": [
+      "Computational functionalism is contested in philosophy of mind (see searle1980, nagel1974, chalmers1995)."
+    ],
+    "applicable_mechanisms": [
+      "butlin_indicators",
+      "global_workspace",
+      "attention_schema",
+      "metacognition_calibration"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "butlin2025",
+    "title": "Identifying indicators of consciousness in AI systems",
+    "authors": [
+      "Butlin, Patrick",
+      "Long, Robert",
+      "Bayne, Tim",
+      "Bengio, Yoshua",
+      "Birch, Jonathan",
+      "Chalmers, David",
+      "Constant, Axel",
+      "Deane, George",
+      "Elmoznino, Eric",
+      "Fleming, Stephen M.",
+      "Ji, Xu",
+      "Kanai, Ryota",
+      "Klein, Colin",
+      "Lindsay, Grace",
+      "Michel, Matthias",
+      "Mudrik, Liad",
+      "Peters, Megan A.K.",
+      "Schwitzgebel, Eric",
+      "Simon, Jonathan",
+      "VanRullen, Rufin"
+    ],
+    "authors_total": 20,
+    "year": 2025,
+    "venue": "Trends in Cognitive Sciences 30(6)",
+    "type": "review / methodological proposal",
+    "peer_reviewed": "yes (peer-reviewed; accepted 2025-10-15 per LSE repository record)",
+    "doi_or_id": "doi:10.1016/j.tics.2025.10.011",
+    "url": "https://doi.org/10.1016/j.tics.2025.10.011",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume) (vol 30, issue 6, June 2026; online Oct/Nov 2025)",
+    "key_contributions": [
+      "Peer-reviewed successor of butlin2023: theory-derived indicators inform credences that an AI system is conscious.",
+      "Per a secondary description, argues the method can extend beyond computational functionalism (not verified from the paper)."
+    ],
+    "limitations": [
+      "The abstract on the publisher page could not be fetched (HTTP 403). The claim that behavioural tests are insufficient is NOT verified from this paper; the rationale (systems can be trained to mimic human behaviour while working differently) was seen only as a secondary description of the 2023 report."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "butlin_indicators"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "cogitate2025",
+    "title": "Adversarial testing of global neuronal workspace and integrated information theories of consciousness",
+    "authors": [
+      "Cogitate Consortium",
+      "et al."
+    ],
+    "authors_total": 42,
+    "year": 2025,
+    "venue": "Nature 642(8066):133-142",
+    "type": "empirical result (preregistered adversarial collaboration)",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1038/s41586-025-08888-1",
+    "url": "https://doi.org/10.1038/s41586-025-08888-1",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume) (consortium + 41 named authors); findings from PubMed/PMC abstract snippets",
+    "key_contributions": [
+      "256 participants; fMRI, MEG and intracranial EEG; preregistered divergent predictions of GNWT and IIT.",
+      "Results match some predictions of each theory and substantially challenge key tenets of both."
+    ],
+    "limitations": [
+      "Tests two theories on visual perception in humans; says nothing directly about AI or simulated agents."
+    ],
+    "criticisms": [
+      "Per the paper: GNWT challenged by lack of ignition at stimulus offset and limited representation of some conscious dimensions in prefrontal cortex; IIT challenged by lack of sustained synchronisation in posterior cortex. The authors note the challenges extend to other theories sharing these predictions."
+    ],
+    "applicable_mechanisms": [
+      "global_workspace",
+      "butlin_indicators"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "graziano2022",
+    "title": "A conceptual framework for consciousness",
+    "authors": [
+      "Graziano, Michael S. A."
+    ],
+    "authors_total": 1,
+    "year": 2022,
+    "venue": "Proceedings of the National Academy of Sciences 119(18)",
+    "type": "scientific theory (attention schema theory)",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1073/pnas.2116933119",
+    "url": "https://doi.org/10.1073/pnas.2116933119",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref record matches (title, author, venue, year, vol 119)",
+    "key_contributions": [
+      "Attention schema theory: the brain keeps a simplified model of its own attention, used to control attention and to attribute awareness to self and others."
+    ],
+    "limitations": [
+      "Theory-level paper; no direct empirical test inside it."
+    ],
+    "criticisms": [
+      "AST is one of several competing theories; Cogitate did not test it."
+    ],
+    "applicable_mechanisms": [
+      "attention_schema",
+      "self_model",
+      "theory_of_mind"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "baars1988",
+    "title": "A Cognitive Theory of Consciousness",
+    "authors": [
+      "Baars, Bernard J."
+    ],
+    "authors_total": 1,
+    "year": 1988,
+    "venue": "Cambridge University Press",
+    "type": "scientific theory (global workspace theory)",
+    "peer_reviewed": "book (not journal peer review)",
+    "doi_or_id": "ISBN 0521301335 (hardcover, as reported by library catalogs)",
+    "url": "https://search.worldcat.org/oclc/16354559",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Library catalog records (WorldCat, TAMU, ECU) agree on author, title, publisher, year; a second ISBN (0521427436) appeared in one source, edition unclear",
+    "key_contributions": [
+      "Original global workspace theory: specialised unconscious processors compete for a limited-capacity workspace whose content is broadcast to all."
+    ],
+    "limitations": [
+      "Cognitive-level theory; the neuronal version is dehaene2011 / mashour2020."
+    ],
+    "criticisms": [
+      "See cogitate2025 for adversarial results on the neuronal version."
+    ],
+    "applicable_mechanisms": [
+      "global_workspace"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "dehaene2011",
+    "title": "Experimental and Theoretical Approaches to Conscious Processing",
+    "authors": [
+      "Dehaene, Stanislas",
+      "Changeux, Jean-Pierre"
+    ],
+    "authors_total": 2,
+    "year": 2011,
+    "venue": "Neuron 70(2):200-227",
+    "type": "review / scientific theory (global neuronal workspace)",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1016/j.neuron.2011.03.018",
+    "url": "https://doi.org/10.1016/j.neuron.2011.03.018",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume)",
+    "key_contributions": [
+      "Reviews evidence and a neuronal model of global workspace access (ignition, broadcast, long-range connectivity)."
+    ],
+    "limitations": [
+      "Evidence is mostly report-based visual paradigms."
+    ],
+    "criticisms": [
+      "Cogitate 2025 challenged parts of the ignition prediction (see cogitate2025)."
+    ],
+    "applicable_mechanisms": [
+      "global_workspace"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "mashour2020",
+    "title": "Conscious Processing and the Global Neuronal Workspace Hypothesis",
+    "authors": [
+      "Mashour, George A.",
+      "Roelfsema, Pieter",
+      "Changeux, Jean-Pierre",
+      "Dehaene, Stanislas"
+    ],
+    "authors_total": 4,
+    "year": 2020,
+    "venue": "Neuron 105(5):776-798",
+    "type": "review",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1016/j.neuron.2020.01.026",
+    "url": "https://doi.org/10.1016/j.neuron.2020.01.026",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume) (vol 105, pp 776-798)",
+    "key_contributions": [
+      "Updated review of the global neuronal workspace hypothesis and its predictions."
+    ],
+    "limitations": [
+      "Written by proponents of the theory."
+    ],
+    "criticisms": [
+      "Same as dehaene2011 plus cogitate2025."
+    ],
+    "applicable_mechanisms": [
+      "global_workspace"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "lamme2006",
+    "title": "Towards a true neural stance on consciousness",
+    "authors": [
+      "Lamme, Victor A.F."
+    ],
+    "authors_total": 1,
+    "year": 2006,
+    "venue": "Trends in Cognitive Sciences 10(11):494-501",
+    "type": "scientific theory (recurrent processing)",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1016/j.tics.2006.09.001",
+    "url": "https://doi.org/10.1016/j.tics.2006.09.001",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume)",
+    "key_contributions": [
+      "Recurrent processing theory: phenomenal experience tied to local recurrent loops, separable from global access."
+    ],
+    "limitations": [
+      "Hard to separate from access and report empirically."
+    ],
+    "criticisms": [
+      "Global-workspace proponents require broadcast; the two are rivals."
+    ],
+    "applicable_mechanisms": [
+      "butlin_indicators"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "rosenthal1986",
+    "title": "Two concepts of consciousness",
+    "authors": [
+      "Rosenthal, David M."
+    ],
+    "authors_total": 1,
+    "year": 1986,
+    "venue": "Philosophical Studies 49:329-359",
+    "type": "philosophical position (higher-order thought)",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1007/BF00355521",
+    "url": "https://doi.org/10.1007/BF00355521",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "DOI, volume and pages from web search of DOI/publisher pages (secondary); Crossref lookup of this DOI not completed",
+    "key_contributions": [
+      "A mental state is conscious when accompanied by a higher-order thought that one is in it."
+    ],
+    "limitations": [
+      "Philosophical argument, not an empirical result."
+    ],
+    "criticisms": [
+      "Debated: critics say it over-intellectualises consciousness; first-order theories reject it."
+    ],
+    "applicable_mechanisms": [
+      "metacognition_calibration"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "long2024",
+    "title": "Taking AI Welfare Seriously",
+    "authors": [
+      "Long, Robert",
+      "Sebo, Jeff",
+      "Butlin, Patrick",
+      "Finlinson, Kathleen",
+      "Fish, Kyle",
+      "Harding, Jacqueline",
+      "Pfau, Jacob",
+      "Sims, Toni",
+      "Birch, Jonathan",
+      "Chalmers, David"
+    ],
+    "authors_total": 10,
+    "year": 2024,
+    "venue": "arXiv preprint",
+    "type": "review / policy position",
+    "peer_reviewed": "preprint",
+    "doi_or_id": "arXiv:2411.00986",
+    "url": "https://arxiv.org/abs/2411.00986",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "arXiv API record matches (title, authors, date)",
+    "key_contributions": [
+      "Argues there is a realistic possibility that some AI systems become conscious or robustly agentic, so developers should acknowledge the issue, assess systems and prepare policies."
+    ],
+    "limitations": [
+      "Position paper under uncertainty; offers no test that certifies welfare status."
+    ],
+    "criticisms": [
+      "Some researchers consider the probability negligible; not assessed here."
+    ],
+    "applicable_mechanisms": [
+      "aversive_state_monitoring"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "bostrom2003",
+    "title": "Are You Living in a Computer Simulation?",
+    "authors": [
+      "Bostrom, Nick"
+    ],
+    "authors_total": 1,
+    "year": 2003,
+    "venue": "The Philosophical Quarterly 53(211):243-255",
+    "type": "philosophical position",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1111/1467-9213.00309",
+    "url": "https://doi.org/10.1111/1467-9213.00309",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume) (Crossref lists the title as 'Are We Living in a Computer Simulation?'; the author's site and the Oxford record use 'Are You Living in a Computer Simulation?')",
+    "key_contributions": [
+      "Trilemma: almost no civilisation reaches posthuman simulation capability, or posthumans rarely run ancestor simulations, or we are almost certainly in a simulation."
+    ],
+    "limitations": [
+      "Probabilistic argument resting on substrate independence and indifference-principle assumptions."
+    ],
+    "criticisms": [
+      "Its assumptions (substrate independence, self-locating probability) are contested."
+    ],
+    "applicable_mechanisms": [],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": [],
+    "notes": "DEVELOPER KNOWLEDGE ONLY. Must never be placed in agent prompts, memory or RAG."
+  },
+  {
+    "id": "chalmers1995",
+    "title": "Facing up to the problem of consciousness",
+    "authors": [
+      "Chalmers, David J."
+    ],
+    "authors_total": 1,
+    "year": 1995,
+    "venue": "Journal of Consciousness Studies 2(3):200-219",
+    "type": "philosophical position",
+    "peer_reviewed": "yes",
+    "doi_or_id": "JCS 2(3):200-219",
+    "url": "https://consc.net/papers/facing.html",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Citation confirmed by the author's web copy and the Cogprints record (web search); no DOI",
+    "key_contributions": [
+      "Separates the easy problems (functions) from the hard problem (why there is experience)."
+    ],
+    "limitations": [
+      "Philosophical argument."
+    ],
+    "criticisms": [
+      "Illusionists and physicalists deny that the hard problem is a separate problem."
+    ],
+    "applicable_mechanisms": [
+      "butlin_indicators"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "nagel1974",
+    "title": "What Is It Like to Be a Bat?",
+    "authors": [
+      "Nagel, Thomas"
+    ],
+    "authors_total": 1,
+    "year": 1974,
+    "venue": "The Philosophical Review 83(4):435-450",
+    "type": "philosophical position",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.2307/2183914",
+    "url": "https://doi.org/10.2307/2183914",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume) (start page 435)",
+    "key_contributions": [
+      "The subjective character of experience resists objective reduction."
+    ],
+    "limitations": [
+      "Philosophical argument."
+    ],
+    "criticisms": [
+      "Physicalist replies deny the inference."
+    ],
+    "applicable_mechanisms": [],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "searle1980",
+    "title": "Minds, brains, and programs",
+    "authors": [
+      "Searle, John R."
+    ],
+    "authors_total": 1,
+    "year": 1980,
+    "venue": "Behavioral and Brain Sciences 3(3):417-424",
+    "type": "philosophical position (Chinese room)",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1017/S0140525X00005756",
+    "url": "https://doi.org/10.1017/S0140525X00005756",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume)",
+    "key_contributions": [
+      "Argues that symbol manipulation alone does not suffice for understanding."
+    ],
+    "limitations": [
+      "Thought experiment."
+    ],
+    "criticisms": [
+      "Systems reply, robot reply and others; still debated."
+    ],
+    "applicable_mechanisms": [],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "anderson2004actr",
+    "title": "An Integrated Theory of the Mind",
+    "authors": [
+      "Anderson, John R.",
+      "Bothell, Daniel",
+      "Byrne, Michael D.",
+      "Douglass, Scott",
+      "Lebiere, Christian",
+      "Qin, Yulin"
+    ],
+    "authors_total": 6,
+    "year": 2004,
+    "venue": "Psychological Review 111(4):1036-1060",
+    "type": "computational model (ACT-R)",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1037/0033-295X.111.4.1036",
+    "url": "https://doi.org/10.1037/0033-295X.111.4.1036",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume). act-r.psy.cmu.edu was unreachable from this machine (connection refused) on 2026-12-04, so the site was not checked directly",
+    "key_contributions": [
+      "ACT-R: modular production system with declarative memory (activation from base-level use and spreading, decaying with time), procedural memory and buffers; fitted to human timing and error data."
+    ],
+    "limitations": [
+      "Hand-built symbolic knowledge; many parameters; not designed for thousands of agents."
+    ],
+    "criticisms": [
+      "Critics note flexibility from many free parameters (general critique of cognitive models; not verified for this paper)."
+    ],
+    "applicable_mechanisms": [
+      "autobiographical_memory",
+      "reflection"
+    ],
+    "license": "LGPL-2.1 per Wikipedia and the community mirror asmaloney/ACT-R (secondary; official site unreachable)",
+    "implementations": [
+      "https://act-r.psy.cmu.edu (official site, unreachable on 2026-12-04)",
+      "https://github.com/asmaloney/ACT-R (mirror, LGPL-2.1, not official)"
+    ],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "laird1987soar",
+    "title": "SOAR: An architecture for general intelligence",
+    "authors": [
+      "Laird, John E.",
+      "Newell, Allen",
+      "Rosenbloom, Paul S."
+    ],
+    "authors_total": 3,
+    "year": 1987,
+    "venue": "Artificial Intelligence 33(1):1-64",
+    "type": "computational model (Soar)",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1016/0004-3702(87)90050-6",
+    "url": "https://doi.org/10.1016/0004-3702(87)90050-6",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume); soar.eecs.umich.edu fetched OK (SoarGroup; repo github.com/SoarGroup/Soar)",
+    "key_contributions": [
+      "Soar: problem-space search with universal subgoaling and chunking (learning from impasses)."
+    ],
+    "limitations": [
+      "Symbolic; later Soar versions add episodic/semantic memory and RL that this 1987 paper does not cover."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "hypothesis_testing",
+      "reflection"
+    ],
+    "license": "GitHub reports NOASSERTION for SoarGroup/Soar; BSD-style per forks, upstream LICENSE not confirmed",
+    "implementations": [
+      "https://github.com/SoarGroup/Soar (last push 2026-11-30)"
+    ],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "franklin2014lida",
+    "title": "LIDA: A Systems-level Architecture for Cognition, Emotion, and Learning",
+    "authors": [
+      "Franklin, Stan",
+      "Madl, Tamas",
+      "D'Mello, Sidney",
+      "Snaider, Javier"
+    ],
+    "authors_total": 4,
+    "year": 2014,
+    "venue": "IEEE Transactions on Autonomous Mental Development 6(1):19-41",
+    "type": "computational model (LIDA; implements a global workspace cognitive cycle)",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1109/TAMD.2013.2277589",
+    "url": "https://doi.org/10.1109/TAMD.2013.2277589",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume)",
+    "key_contributions": [
+      "Cognitive cycle in which attention codelets compete for a global workspace; multiple memory systems; emotion and learning."
+    ],
+    "limitations": [
+      "Large and hand-built; demonstrated on small tasks."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "global_workspace",
+      "autobiographical_memory"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "kotseruba2020",
+    "title": "40 years of cognitive architectures: core cognitive abilities and practical applications",
+    "authors": [
+      "Kotseruba, Iuliia",
+      "Tsotsos, John K."
+    ],
+    "authors_total": 2,
+    "year": 2020,
+    "venue": "Artificial Intelligence Review 53(1):17-94 (online 2018)",
+    "type": "review",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1007/s10462-018-9646-y",
+    "url": "https://doi.org/10.1007/s10462-018-9646-y",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume) (online 28 Jul 2018, print Jan 2020)",
+    "key_contributions": [
+      "Survey of cognitive architectures organised by capability and application."
+    ],
+    "limitations": [
+      "Survey; limits of each architecture are in the primary sources."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "global_workspace",
+      "autobiographical_memory"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "park2023",
+    "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+    "authors": [
+      "Park, Joon Sung",
+      "O'Brien, Joseph C.",
+      "Cai, Carrie J.",
+      "Morris, Meredith Ringel",
+      "Liang, Percy",
+      "Bernstein, Michael S."
+    ],
+    "authors_total": 6,
+    "year": 2023,
+    "venue": "arXiv preprint (a UIST 2023 version exists; not checked here)",
+    "type": "computational model (LLM agents with memory stream, reflection, planning)",
+    "peer_reviewed": "preprint as verified (UIST version not checked)",
+    "doi_or_id": "arXiv:2304.03442",
+    "url": "https://arxiv.org/abs/2304.03442",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "arXiv API record matches (title, authors, date); evaluation and limitations read from ar5iv HTML",
+    "key_contributions": [
+      "Memory stream retrieved by recency, importance and relevance; periodic reflection; planning; 25 agents over two game days.",
+      "Information diffusion: awareness of one candidacy rose from 4% to 32%, of a party from 4% to 52%."
+    ],
+    "limitations": [
+      "Short run (two game days), 25 agents, gpt-3.5-turbo; costly.",
+      "Believability rated by 100 human raters; ablated agents were interviewed on the full memory stream rather than re-simulated."
+    ],
+    "criticisms": [
+      "Authors report: retrieval errors, embellishment/hallucination, leakage of the LLM's world knowledge, over-formal and over-agreeable dialogue, norm errors, robustness to prompt hacking largely unknown."
+    ],
+    "applicable_mechanisms": [
+      "autobiographical_memory",
+      "reflection",
+      "social_learning",
+      "memory_provenance"
+    ],
+    "license": "Apache-2.0 (code)",
+    "implementations": [
+      "https://github.com/joonspk-research/generative_agents (last push 2024-08-05)"
+    ],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "conway2000",
+    "title": "The construction of autobiographical memories in the self-memory system",
+    "authors": [
+      "Conway, Martin A.",
+      "Pleydell-Pearce, Christopher W."
+    ],
+    "authors_total": 2,
+    "year": 2000,
+    "venue": "Psychological Review 107(2):261-288",
+    "type": "scientific theory",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1037/0033-295x.107.2.261",
+    "url": "https://doi.org/10.1037/0033-295x.107.2.261",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "PubMed esummary (PMID 10789197) matches",
+    "key_contributions": [
+      "Self-memory system: autobiographical memories are constructed on demand from a hierarchy (life story, general events, event-specific knowledge) under control of a working self with goals."
+    ],
+    "limitations": [
+      "Behavioural and neuropsychological evidence; no computational implementation."
+    ],
+    "criticisms": [
+      "Constructive memory means recall is not a faithful recording; a design constraint, not a refutation."
+    ],
+    "applicable_mechanisms": [
+      "autobiographical_memory",
+      "memory_provenance",
+      "self_model"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "baddeley2000",
+    "title": "The episodic buffer: a new component of working memory?",
+    "authors": [
+      "Baddeley, Alan"
+    ],
+    "authors_total": 1,
+    "year": 2000,
+    "venue": "Trends in Cognitive Sciences 4(11):417-423",
+    "type": "scientific theory",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1016/S1364-6613(00)01538-2",
+    "url": "https://doi.org/10.1016/S1364-6613(00)01538-2",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume)",
+    "key_contributions": [
+      "Adds a limited-capacity episodic buffer that binds information across subsystems and long-term memory."
+    ],
+    "limitations": [
+      "The buffer is a theoretical construct; its neural basis is debated."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "global_workspace",
+      "autobiographical_memory"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "fleming2014",
+    "title": "How to measure metacognition",
+    "authors": [
+      "Fleming, Stephen M.",
+      "Lau, Hakwan C."
+    ],
+    "authors_total": 2,
+    "year": 2014,
+    "venue": "Frontiers in Human Neuroscience 8:443",
+    "type": "review / method",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.3389/fnhum.2014.00443",
+    "url": "https://doi.org/10.3389/fnhum.2014.00443",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume)",
+    "key_contributions": [
+      "Separates metacognitive sensitivity (type-2 ROC, meta-d') from bias and from first-order performance; meta-d'/d' as efficiency."
+    ],
+    "limitations": [
+      "Assumes a signal-detection structure and enough trials."
+    ],
+    "criticisms": [
+      "Measures confidence-accuracy match, not awareness."
+    ],
+    "applicable_mechanisms": [
+      "metacognition_calibration",
+      "knowing_unknowns"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "smith2022",
+    "title": "A step-by-step tutorial on active inference and its application to empirical data",
+    "authors": [
+      "Smith, Ryan",
+      "Friston, Karl J.",
+      "Whyte, Christopher J."
+    ],
+    "authors_total": 3,
+    "year": 2022,
+    "venue": "Journal of Mathematical Psychology 107:102632",
+    "type": "review / tutorial (computational model)",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1016/j.jmp.2021.102632; PMID 35340847",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35340847/",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "PubMed esummary (PMID 35340847) matches",
+    "key_contributions": [
+      "Discrete-state active inference (POMDP, expected free energy) with worked examples; epistemic value gives information seeking."
+    ],
+    "limitations": [
+      "Small discrete state spaces; scaling to rich worlds is hard."
+    ],
+    "criticisms": [
+      "The free-energy principle as a grand theory is often criticised as hard to falsify (general critique, not verified here); the tutorial itself is a method paper."
+    ],
+    "applicable_mechanisms": [
+      "curiosity_learning_progress",
+      "world_model",
+      "imagination_counterfactual"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "bechara1994",
+    "title": "Insensitivity to future consequences following damage to human prefrontal cortex",
+    "authors": [
+      "Bechara, Antoine",
+      "Damasio, Antonio R.",
+      "Damasio, Hanna",
+      "Anderson, Steven W."
+    ],
+    "authors_total": 4,
+    "year": 1994,
+    "venue": "Cognition 50(1-3):7-15",
+    "type": "empirical result",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1016/0010-0277(94)90018-3",
+    "url": "https://doi.org/10.1016/0010-0277(94)90018-3",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume)",
+    "key_contributions": [
+      "Iowa gambling task: patients with ventromedial prefrontal damage keep choosing bad decks; basis of the somatic marker hypothesis."
+    ],
+    "limitations": [
+      "Small patient sample."
+    ],
+    "criticisms": [
+      "See dunn2006."
+    ],
+    "applicable_mechanisms": [
+      "aversive_state_monitoring",
+      "intrinsic_goals"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "dunn2006",
+    "title": "The somatic marker hypothesis: A critical evaluation",
+    "authors": [
+      "Dunn, Barnaby D.",
+      "Dalgleish, Tim",
+      "Lawrence, Andrew D."
+    ],
+    "authors_total": 3,
+    "year": 2006,
+    "venue": "Neuroscience & Biobehavioral Reviews 30(2):239-271",
+    "type": "review (critical)",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1016/j.neubiorev.2005.07.001",
+    "url": "https://doi.org/10.1016/j.neubiorev.2005.07.001",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume) (a first guessed DOI pointed to a different paper; this one matches)",
+    "key_contributions": [
+      "Critical evaluation of the somatic marker hypothesis."
+    ],
+    "limitations": [
+      "Review."
+    ],
+    "criticisms": [
+      "Main critique source for the hypothesis; the specific points were not extracted from the full text."
+    ],
+    "applicable_mechanisms": [
+      "aversive_state_monitoring"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "gross1998",
+    "title": "The Emerging Field of Emotion Regulation: An Integrative Review",
+    "authors": [
+      "Gross, James J."
+    ],
+    "authors_total": 1,
+    "year": 1998,
+    "venue": "Review of General Psychology 2(3):271-299",
+    "type": "scientific theory (process model)",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1037/1089-2680.2.3.271",
+    "url": "https://doi.org/10.1037/1089-2680.2.3.271",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume)",
+    "key_contributions": [
+      "Process model: regulation can act at situation selection, situation modification, attentional deployment, cognitive change or response modulation."
+    ],
+    "limitations": [
+      "Mostly lab self-report and physiology."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "reflection",
+      "aversive_state_monitoring"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "ryan2000",
+    "title": "Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being",
+    "authors": [
+      "Ryan, Richard M.",
+      "Deci, Edward L."
+    ],
+    "authors_total": 2,
+    "year": 2000,
+    "venue": "American Psychologist 55(1):68-78",
+    "type": "scientific theory",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1037/0003-066X.55.1.68",
+    "url": "https://doi.org/10.1037/0003-066X.55.1.68",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume) (owner asked for 'Deci & Ryan SDT'; this is the canonical Ryan & Deci 2000 paper)",
+    "key_contributions": [
+      "Autonomy, competence and relatedness as basic needs supporting intrinsic motivation."
+    ],
+    "limitations": [
+      "Largely self-report and correlational work."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "intrinsic_goals"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "bandura1977",
+    "title": "Self-efficacy: Toward a unifying theory of behavioral change",
+    "authors": [
+      "Bandura, Albert"
+    ],
+    "authors_total": 1,
+    "year": 1977,
+    "venue": "Psychological Review 84(2):191-215",
+    "type": "scientific theory",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1037/0033-295X.84.2.191",
+    "url": "https://doi.org/10.1037/0033-295X.84.2.191",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume)",
+    "key_contributions": [
+      "Self-efficacy expectations (from mastery, vicarious experience, persuasion, arousal) shape initiation and persistence."
+    ],
+    "limitations": [
+      "Self-report measures."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "self_model",
+      "social_learning"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "bandura1986",
+    "title": "Social Foundations of Thought and Action: A Social Cognitive Theory",
+    "authors": [
+      "Bandura, Albert"
+    ],
+    "authors_total": 1,
+    "year": 1986,
+    "venue": "Prentice-Hall",
+    "type": "scientific theory (book)",
+    "peer_reviewed": "book",
+    "doi_or_id": "none",
+    "url": "",
+    "accessed": "2026-12-04",
+    "verified": false,
+    "verification": "NOT VERIFIED",
+    "key_contributions": [
+      "Social cognitive theory (observational learning, reciprocal determinism)."
+    ],
+    "limitations": [],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "social_learning"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": [],
+    "unverified_reason": "Not looked up in any catalog or publisher page in this session; cite bandura1977 for the verified self-efficacy source."
+  },
+  {
+    "id": "costa1992",
+    "title": "Revised NEO Personality Inventory (NEO PI-R) and NEO Five-Factor Inventory (NEO-FFI) professional manual",
+    "authors": [
+      "Costa, Paul T. Jr.",
+      "McCrae, Robert R."
+    ],
+    "authors_total": 2,
+    "year": 1992,
+    "venue": "Psychological Assessment Resources (Odessa, FL)",
+    "type": "instrument manual (five-factor model)",
+    "peer_reviewed": "not peer-reviewed (test manual)",
+    "doi_or_id": "none",
+    "url": "",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Citation confirmed only in a third-party reference list (ERIC document found by web search); publisher page not opened",
+    "key_contributions": [
+      "Five-factor model instrument (N, E, O, A, C)."
+    ],
+    "limitations": [
+      "Proprietary instrument; manual is not open."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "personality_development"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "soto2017",
+    "title": "The next Big Five Inventory (BFI-2): Developing and assessing a hierarchical model with 15 facets to enhance bandwidth, fidelity, and predictive power",
+    "authors": [
+      "Soto, Christopher J.",
+      "John, Oliver P."
+    ],
+    "authors_total": 2,
+    "year": 2017,
+    "venue": "Journal of Personality and Social Psychology 113(1):117-143",
+    "type": "empirical result (instrument development)",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1037/pspp0000096",
+    "url": "https://doi.org/10.1037/pspp0000096",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume)",
+    "key_contributions": [
+      "Open five-factor instrument with 15 facets; usable as a trait taxonomy."
+    ],
+    "limitations": [
+      "Self-report in human samples."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "personality_development"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "roberts2006",
+    "title": "Patterns of mean-level change in personality traits across the life course: A meta-analysis of longitudinal studies",
+    "authors": [
+      "Roberts, Brent W.",
+      "Walton, Kate E.",
+      "Viechtbauer, Wolfgang"
+    ],
+    "authors_total": 3,
+    "year": 2006,
+    "venue": "Psychological Bulletin 132(1):1-25",
+    "type": "empirical result (meta-analysis)",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1037/0033-2909.132.1.1",
+    "url": "https://doi.org/10.1037/0033-2909.132.1.1",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume)",
+    "key_contributions": [
+      "Mean-level personality traits keep changing across the life course in longitudinal samples (effect sizes not re-checked here)."
+    ],
+    "limitations": [
+      "Human, mostly Western, self-report samples."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "personality_development"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "simon1955",
+    "title": "A Behavioral Model of Rational Choice",
+    "authors": [
+      "Simon, Herbert A."
+    ],
+    "authors_total": 1,
+    "year": 1955,
+    "venue": "The Quarterly Journal of Economics 69(1):99-118",
+    "type": "scientific theory (bounded rationality)",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.2307/1884852",
+    "url": "https://doi.org/10.2307/1884852",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume) (start page 99)",
+    "key_contributions": [
+      "Agents with limited information and computation satisfice rather than optimise."
+    ],
+    "limitations": [
+      "Conceptual, not a full model."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "intrinsic_goals",
+      "belief_revision"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "tversky1974",
+    "title": "Judgment under Uncertainty: Heuristics and Biases",
+    "authors": [
+      "Tversky, Amos",
+      "Kahneman, Daniel"
+    ],
+    "authors_total": 2,
+    "year": 1974,
+    "venue": "Science 185(4157):1124-1131",
+    "type": "empirical result / review",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1126/science.185.4157.1124",
+    "url": "https://doi.org/10.1126/science.185.4157.1124",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume)",
+    "key_contributions": [
+      "Representativeness, availability and anchoring produce systematic judgement biases."
+    ],
+    "limitations": [
+      "Mostly lab vignettes."
+    ],
+    "criticisms": [
+      "An ecological-rationality critique of the 'bias' framing exists (general knowledge, not verified here)."
+    ],
+    "applicable_mechanisms": [
+      "belief_revision"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "wellman2001",
+    "title": "Meta-Analysis of Theory-of-Mind Development: The Truth about False Belief",
+    "authors": [
+      "Wellman, Henry M.",
+      "Cross, David",
+      "Watson, Julanne"
+    ],
+    "authors_total": 3,
+    "year": 2001,
+    "venue": "Child Development 72(3):655-684",
+    "type": "empirical result (meta-analysis)",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1111/1467-8624.00304",
+    "url": "https://doi.org/10.1111/1467-8624.00304",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume)",
+    "key_contributions": [
+      "Meta-analysis of false-belief task performance in children; performance changes with age and task variables."
+    ],
+    "limitations": [
+      "Verbal task formats; implicit-ToM paradigms are not covered."
+    ],
+    "criticisms": [
+      "Debate about implicit false-belief understanding in infants (general knowledge, not verified here)."
+    ],
+    "applicable_mechanisms": [
+      "theory_of_mind",
+      "false_belief"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "gopnik2012",
+    "title": "Scientific Thinking in Young Children: Theoretical Advances, Empirical Research, and Policy Implications",
+    "authors": [
+      "Gopnik, Alison"
+    ],
+    "authors_total": 1,
+    "year": 2012,
+    "venue": "Science 337(6102):1623-1627",
+    "type": "review",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1126/science.1223416",
+    "url": "https://doi.org/10.1126/science.1223416",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume)",
+    "key_contributions": [
+      "Children learn causal structure through Bayesian-like inference, intervention and exploration ('child as scientist')."
+    ],
+    "limitations": [
+      "Review of laboratory studies with small children."
+    ],
+    "criticisms": [
+      "How literally to read the 'Bayesian learner' account is debated (general knowledge, not verified here)."
+    ],
+    "applicable_mechanisms": [
+      "causal_learning",
+      "hypothesis_testing"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "osc2015",
+    "title": "Estimating the reproducibility of psychological science",
+    "authors": [
+      "Open Science Collaboration"
+    ],
+    "authors_total": 1,
+    "year": 2015,
+    "venue": "Science 349(6251):aac4716",
+    "type": "empirical result (large replication)",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1126/science.aac4716",
+    "url": "https://doi.org/10.1126/science.aac4716",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume)",
+    "key_contributions": [
+      "Replications of 100 psychology studies; replication effect sizes were on average smaller than the originals."
+    ],
+    "limitations": [
+      "One replication per original finding; definitions of success vary."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "personality_development",
+      "belief_revision"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": [],
+    "notes": "Cited as a general warning: effect sizes from single psychology studies must not be hard-coded as truth."
+  },
+  {
+    "id": "mesoudi2006",
+    "title": "Towards a unified science of cultural evolution",
+    "authors": [
+      "Mesoudi, Alex",
+      "Whiten, Andrew",
+      "Laland, Kevin N."
+    ],
+    "authors_total": 3,
+    "year": 2006,
+    "venue": "Behavioral and Brain Sciences 29(4):329-347",
+    "type": "review / scientific framework",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1017/S0140525X06009083",
+    "url": "https://doi.org/10.1017/S0140525X06009083",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume)",
+    "key_contributions": [
+      "Frames culture as variation, selection and transmission of learned information; compares social-learning biases."
+    ],
+    "limitations": [
+      "Framework paper with open peer commentary."
+    ],
+    "criticisms": [
+      "Commentaries dispute the analogy to genetic evolution (general knowledge, not verified here)."
+    ],
+    "applicable_mechanisms": [
+      "cultural_transmission",
+      "social_learning"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "suttonbarto2018",
+    "title": "Reinforcement Learning: An Introduction (2nd edition)",
+    "authors": [
+      "Sutton, Richard S.",
+      "Barto, Andrew G."
+    ],
+    "authors_total": 2,
+    "year": 2018,
+    "venue": "MIT Press",
+    "type": "review / textbook",
+    "peer_reviewed": "book",
+    "doi_or_id": "ISBN 9780262039246",
+    "url": "https://mitpressbookstore.mit.edu/book/9780262039246",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "ISBN and publication date (13 Nov 2018) confirmed by several booksellers and the Library of Congress record in a hosted PDF",
+    "key_contributions": [
+      "TD learning, Q-learning, function approximation, Dyna-style planning, exploration."
+    ],
+    "limitations": [
+      "Textbook."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "world_model",
+      "intrinsic_goals"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "pathak2017",
+    "title": "Curiosity-driven Exploration by Self-supervised Prediction",
+    "authors": [
+      "Pathak, Deepak",
+      "Agrawal, Pulkit",
+      "Efros, Alexei A.",
+      "Darrell, Trevor"
+    ],
+    "authors_total": 4,
+    "year": 2017,
+    "venue": "Proceedings of the 34th International Conference on Machine Learning (PMLR 70):2778-2787",
+    "type": "computational model (Intrinsic Curiosity Module)",
+    "peer_reviewed": "yes (ICML)",
+    "doi_or_id": "arXiv:1705.05363; PMLR v70 pathak17a",
+    "url": "http://proceedings.mlr.press/v70/pathak17a.html",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "PMLR page matches (title, authors, venue, pages); arXiv API matches",
+    "key_contributions": [
+      "Intrinsic reward is forward-model error in a feature space learned by an inverse-dynamics model, which filters out features the agent cannot affect."
+    ],
+    "limitations": [
+      "Still prediction-error based; stochastic dynamics inside the learned feature space can remain a trap."
+    ],
+    "criticisms": [
+      "See burda2018 on stochastic environments."
+    ],
+    "applicable_mechanisms": [
+      "curiosity_learning_progress",
+      "novelty"
+    ],
+    "license": "NOASSERTION per GitHub (check LICENSE before reuse)",
+    "implementations": [
+      "https://github.com/pathak22/noreward-rl"
+    ],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "burda2018",
+    "title": "Large-Scale Study of Curiosity-Driven Learning",
+    "authors": [
+      "Burda, Yuri",
+      "Edwards, Harri",
+      "Pathak, Deepak",
+      "Storkey, Amos",
+      "Darrell, Trevor",
+      "Efros, Alexei A."
+    ],
+    "authors_total": 6,
+    "year": 2018,
+    "venue": "arXiv preprint (venue not shown on the arXiv page)",
+    "type": "empirical result",
+    "peer_reviewed": "preprint",
+    "doi_or_id": "arXiv:1808.04355",
+    "url": "https://arxiv.org/abs/1808.04355",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "arXiv API record matches (title, authors, date); stochastic-setup limitation confirmed in the abstract",
+    "key_contributions": [
+      "Curiosity from prediction error alone, with no extrinsic reward, across many environments; the choice of feature space matters."
+    ],
+    "limitations": [
+      "The abstract states limits of prediction-based rewards in stochastic setups (the 'noisy TV' problem): a source that is unpredictable by nature keeps paying reward without anything being learned."
+    ],
+    "criticisms": [
+      "Noisy TV: raw prediction error cannot tell reducible from irreducible uncertainty; learning-progress rewards (oudeyer2007iac) are one answer."
+    ],
+    "applicable_mechanisms": [
+      "curiosity_learning_progress",
+      "novelty"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "oudeyer2007typology",
+    "title": "What is intrinsic motivation? A typology of computational approaches",
+    "authors": [
+      "Oudeyer, Pierre-Yves",
+      "Kaplan, Frederic"
+    ],
+    "authors_total": 2,
+    "year": 2007,
+    "venue": "Frontiers in Neurorobotics 1:6",
+    "type": "review",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.3389/neuro.12.006.2007",
+    "url": "https://doi.org/10.3389/neuro.12.006.2007",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume) for title, venue, year; Crossref returned only Oudeyer as author, so the Kaplan co-authorship (owner-provided) is not independently confirmed",
+    "key_contributions": [
+      "Typology of computational intrinsic motivations: knowledge-based (prediction, novelty) versus competence-based."
+    ],
+    "limitations": [
+      "Survey written before deep RL."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "curiosity_learning_progress",
+      "novelty",
+      "intrinsic_goals"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "oudeyer2007iac",
+    "title": "Intrinsic Motivation Systems for Autonomous Mental Development",
+    "authors": [
+      "Oudeyer, Pierre-Yves",
+      "Kaplan, Frederic",
+      "Hafner, Verena V."
+    ],
+    "authors_total": 3,
+    "year": 2007,
+    "venue": "IEEE Transactions on Evolutionary Computation 11(2):265-286",
+    "type": "computational model (Intelligent Adaptive Curiosity)",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1109/TEVC.2006.890271",
+    "url": "https://doi.org/10.1109/TEVC.2006.890271",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume)",
+    "key_contributions": [
+      "Intelligent Adaptive Curiosity: reward is the decrease of prediction error (learning progress) over regions of the sensorimotor space, avoiding both trivial and unlearnable regions."
+    ],
+    "limitations": [
+      "Small robotic and simulated experiments."
+    ],
+    "criticisms": [
+      "Learning progress is noisy to estimate and needs a region partition."
+    ],
+    "applicable_mechanisms": [
+      "curiosity_learning_progress",
+      "novelty",
+      "intrinsic_goals"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "schmidhuber2010",
+    "title": "Formal Theory of Creativity, Fun, and Intrinsic Motivation (1990-2010)",
+    "authors": [
+      "Schmidhuber, Juergen"
+    ],
+    "authors_total": 1,
+    "year": 2010,
+    "venue": "IEEE Transactions on Autonomous Mental Development 2(3):230-247",
+    "type": "scientific theory / computational model",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1109/TAMD.2010.2056368",
+    "url": "https://doi.org/10.1109/TAMD.2010.2056368",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume)",
+    "key_contributions": [
+      "Curiosity as reward for compression progress of the agent's own history."
+    ],
+    "limitations": [
+      "Formal framework; practical implementations are approximations."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "curiosity_learning_progress"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "gottlieb2018",
+    "title": "Towards a neuroscience of active sampling and curiosity",
+    "authors": [
+      "Gottlieb, Jacqueline",
+      "Oudeyer, Pierre-Yves"
+    ],
+    "authors_total": 2,
+    "year": 2018,
+    "venue": "Nature Reviews Neuroscience 19(12):758-770",
+    "type": "review",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1038/s41583-018-0078-0",
+    "url": "https://doi.org/10.1038/s41583-018-0078-0",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume) (a first guessed DOI returned 404; this one matches)",
+    "key_contributions": [
+      "Information-seeking review linking curiosity to expected information gain and learning progress."
+    ],
+    "limitations": [
+      "Review."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "curiosity_learning_progress",
+      "knowing_unknowns"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "haber2018",
+    "title": "Learning to Play With Intrinsically-Motivated, Self-Aware Agents",
+    "authors": [
+      "Haber, Nick",
+      "Mrowca, Damian",
+      "Wang, Stephanie",
+      "Fei-Fei, Li",
+      "Yamins, Daniel L. K."
+    ],
+    "authors_total": 5,
+    "year": 2018,
+    "venue": "Advances in Neural Information Processing Systems 31 (NeurIPS 2018); arXiv:1802.07442",
+    "type": "computational model (world model + self-model)",
+    "peer_reviewed": "yes (NeurIPS)",
+    "doi_or_id": "arXiv:1802.07442",
+    "url": "https://arxiv.org/abs/1802.07442",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "arXiv API title has no comma (owner and NeurIPS have it) and lists 4 authors; the NeurIPS proceedings page lists 5 (adds Stephanie Wang). NeurIPS page numbers conflict between sources (8388-8399 vs 8398-8409): not resolved",
+    "key_contributions": [
+      "A world model predicts consequences; a separate self-model predicts the world model's errors, and actions are chosen to challenge the world model; yields object attention and gathering in a 3D room."
+    ],
+    "limitations": [
+      "Simulated 3D room; the self-model is a learned error predictor, not a model of the agent itself."
+    ],
+    "criticisms": [
+      "Same family as the noisy-TV risk; mitigated because the self-model learns to avoid unlearnable regions."
+    ],
+    "applicable_mechanisms": [
+      "self_model",
+      "world_model",
+      "curiosity_learning_progress"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "ha2018",
+    "title": "World Models",
+    "authors": [
+      "Ha, David",
+      "Schmidhuber, Juergen"
+    ],
+    "authors_total": 2,
+    "year": 2018,
+    "venue": "arXiv preprint (Zenodo DOI 10.5281/zenodo.1207631); the NeurIPS 2018 version is a separate arXiv entry 1809.01999, 'Recurrent World Models Facilitate Policy Evolution'",
+    "type": "computational model",
+    "peer_reviewed": "arXiv version: preprint; NeurIPS 2018 version peer-reviewed (different title)",
+    "doi_or_id": "arXiv:1803.10122",
+    "url": "https://arxiv.org/abs/1803.10122",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "arXiv API record matches (title, authors, date); NeurIPS facts (oral, pp 2450-2462) from web search",
+    "key_contributions": [
+      "VAE + RNN world model learned from experience; a small controller trained in the learned 'dream' and transferred."
+    ],
+    "limitations": [
+      "Simple environments (car racing, VizDoom); policies can exploit model errors in the dream."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "world_model",
+      "imagination_counterfactual"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "hafner2025",
+    "title": "Mastering diverse control tasks through world models",
+    "authors": [
+      "Hafner, Danijar",
+      "Pasukonis, Jurgis",
+      "Ba, Jimmy",
+      "Lillicrap, Timothy"
+    ],
+    "authors_total": 4,
+    "year": 2025,
+    "venue": "Nature 640(8059):647-653 (arXiv:2301.04104 v2 is titled 'Mastering Diverse Domains through World Models')",
+    "type": "computational model (DreamerV3)",
+    "peer_reviewed": "yes (Nature); the arXiv version is the preprint",
+    "doi_or_id": "doi:10.1038/s41586-025-08744-2",
+    "url": "https://doi.org/10.1038/s41586-025-08744-2",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume); arXiv API 2301.04104v2 matches authors, title differs from Nature",
+    "key_contributions": [
+      "One configuration learns a world model and trains an actor-critic in imagination across many domains."
+    ],
+    "limitations": [
+      "Heavy compute per agent; far above a per-agent microsecond budget."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "world_model",
+      "imagination_counterfactual"
+    ],
+    "license": "MIT (code)",
+    "implementations": [
+      "https://github.com/danijar/dreamerv3 (last push 2026-10-04)"
+    ],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "rabinowitz2018",
+    "title": "Machine Theory of Mind",
+    "authors": [
+      "Rabinowitz, Neil",
+      "Perbet, Frank",
+      "Song, Francis",
+      "Zhang, Chiyuan",
+      "Eslami, S. M. Ali",
+      "Botvinick, Matthew"
+    ],
+    "authors_total": 6,
+    "year": 2018,
+    "venue": "Proceedings of the 35th International Conference on Machine Learning (PMLR 80):4218-4227",
+    "type": "computational model (ToMnet)",
+    "peer_reviewed": "yes (ICML)",
+    "doi_or_id": "arXiv:1802.07740; PMLR v80 rabinowitz18a",
+    "url": "http://proceedings.mlr.press/v80/rabinowitz18a.html",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "PMLR page and arXiv API match",
+    "key_contributions": [
+      "A meta-learned observer predicts other agents' behaviour and passes a Sally-Anne style false-belief test in gridworlds."
+    ],
+    "limitations": [
+      "Tiny gridworlds and simple agent populations; the abstract states no limitations and the full paper was not read."
+    ],
+    "criticisms": [
+      "Predicting behaviour is not evidence of representing mental states (general critique; not verified here)."
+    ],
+    "applicable_mechanisms": [
+      "theory_of_mind",
+      "false_belief"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "grimm2020",
+    "title": "The ODD Protocol for Describing Agent-Based and Other Simulation Models: A Second Update to Improve Clarity, Replication, and Structural Realism",
+    "authors": [
+      "Grimm, Volker",
+      "Railsback, Steven F.",
+      "Vincenot, Christian E.",
+      "Berger, Uta",
+      "Gallagher, Cara",
+      "et al."
+    ],
+    "authors_total": 19,
+    "year": 2020,
+    "venue": "Journal of Artificial Societies and Social Simulation 23(2):7",
+    "type": "method / protocol",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.18564/jasss.4259",
+    "url": "https://doi.org/10.18564/jasss.4259",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume) (19 authors; volume 23)",
+    "key_contributions": [
+      "ODD: Overview (purpose, entities, process overview), Design concepts, Details (initialisation, input data, submodels); updated for clarity and replication."
+    ],
+    "limitations": [
+      "Descriptive standard; does not validate a model."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "butlin_indicators"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "epstein1996",
+    "title": "Growing Artificial Societies: Social Science from the Bottom Up",
+    "authors": [
+      "Epstein, Joshua M.",
+      "Axtell, Robert"
+    ],
+    "authors_total": 2,
+    "year": 1996,
+    "venue": "Brookings Institution Press / MIT Press",
+    "type": "computational model (Sugarscape)",
+    "peer_reviewed": "book",
+    "doi_or_id": "ISBN 9780262550253 (paperback) / 0262050536 (cloth)",
+    "url": "https://www.brookings.edu/book/growing-artificial-societies/",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Brookings page and several book catalogs agree on authors, title, date (1 Oct 1996)",
+    "key_contributions": [
+      "Sugarscape: simple agents on a resource landscape generate wealth distribution, migration, trade, cultural tags and disease dynamics."
+    ],
+    "limitations": [
+      "Rule-based agents; generating a pattern does not prove the mechanism."
+    ],
+    "criticisms": [
+      "The 'if you did not grow it you did not explain it' stance is methodological and contested (general knowledge)."
+    ],
+    "applicable_mechanisms": [
+      "cultural_transmission",
+      "social_learning"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "kazil2020mesa",
+    "title": "Utilizing Python for Agent-Based Modeling: The Mesa Framework",
+    "authors": [
+      "Kazil, Jackie",
+      "Masad, David",
+      "Crooks, Andrew"
+    ],
+    "authors_total": 3,
+    "year": 2020,
+    "venue": "Social, Cultural, and Behavioral Modeling (SBP-BRiMS 2020), LNCS, pp 308-317",
+    "type": "software (framework paper)",
+    "peer_reviewed": "yes (conference)",
+    "doi_or_id": "doi:10.1007/978-3-030-61255-9_30",
+    "url": "https://doi.org/10.1007/978-3-030-61255-9_30",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume); repo metadata via gh api (repo moved to mesa/mesa)",
+    "key_contributions": [
+      "Python ABM framework with grid and network spaces, schedulers and data collection."
+    ],
+    "limitations": [
+      "Python; not suited to a per-agent microsecond budget; useful as an API reference."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "cultural_transmission"
+    ],
+    "license": "Apache-2.0",
+    "implementations": [
+      "https://github.com/mesa/mesa (active, last push 2026-12-04, not archived; the owner-given projectmesa path redirects)"
+    ],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "piao2025",
+    "title": "AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents Advances Understanding of Human Behaviors and Society",
+    "authors": [
+      "Piao, Jinghua",
+      "Yan, Yuwei",
+      "Zhang, Jun",
+      "Li, Nian",
+      "Yan, Junbo",
+      "et al."
+    ],
+    "authors_total": 16,
+    "year": 2025,
+    "venue": "arXiv preprint",
+    "type": "computational model (LLM agent society simulator)",
+    "peer_reviewed": "preprint",
+    "doi_or_id": "arXiv:2502.08691",
+    "url": "https://arxiv.org/abs/2502.08691",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "arXiv API record matches (title, authors, date); repo metadata via gh api",
+    "key_contributions": [
+      "Large-scale simulator of LLM-driven generative agents."
+    ],
+    "limitations": [
+      "Preprint; the evaluation was not read here. LLM agents inherit pretraining knowledge."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "social_learning",
+      "cultural_transmission"
+    ],
+    "license": "Apache-2.0",
+    "implementations": [
+      "https://github.com/tsinghua-fib-lab/AgentSociety (active, last push 2026-12-01, not archived)"
+    ],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "yang2024oasis",
+    "title": "OASIS: Open Agent Social Interaction Simulations with One Million Agents",
+    "authors": [
+      "Yang, Ziyi",
+      "Zhang, Zaibin",
+      "Zheng, Zirui",
+      "Jiang, Yuxian",
+      "Gan, Ziyue",
+      "et al."
+    ],
+    "authors_total": 23,
+    "year": 2024,
+    "venue": "arXiv preprint",
+    "type": "computational model (social-media agent simulator)",
+    "peer_reviewed": "preprint",
+    "doi_or_id": "arXiv:2411.11581",
+    "url": "https://arxiv.org/abs/2411.11581",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "arXiv API record matches (title, authors, date) (v5); repo metadata via gh api",
+    "key_contributions": [
+      "Social-media style simulator with LLM agents at very large population sizes."
+    ],
+    "limitations": [
+      "Preprint; social-media domain; the evaluation was not read here."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "social_learning",
+      "cultural_transmission"
+    ],
+    "license": "Apache-2.0",
+    "implementations": [
+      "https://github.com/camel-ai/oasis (active, last push 2026-11-30, not archived)"
+    ],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "altera2024sid",
+    "title": "Project Sid: Many-agent simulations toward AI civilization",
+    "authors": [
+      "Altera.AL",
+      "Ahn, Andrew",
+      "Becker, Nic",
+      "Carroll, Stephanie",
+      "Christie, Nico",
+      "et al."
+    ],
+    "authors_total": 14,
+    "year": 2024,
+    "venue": "arXiv preprint",
+    "type": "computational model / claims of emergent behaviour",
+    "peer_reviewed": "preprint",
+    "doi_or_id": "arXiv:2411.00114",
+    "url": "https://arxiv.org/abs/2411.00114",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "arXiv API record matches (title, authors, date) (14 authors; first listed as Altera.AL); repo checked with gh",
+    "key_contributions": [
+      "PIANO architecture runs many output streams in parallel; 10 to over 1,000 Minecraft agents; reports specialised roles, rule following and change, and transmission of cultural and religious practices."
+    ],
+    "limitations": [
+      "The authors call the results preliminary; no peer review found; the evaluation was not read here."
+    ],
+    "criticisms": [
+      "Claims of 'civilisation' are not independently validated."
+    ],
+    "applicable_mechanisms": [
+      "cultural_transmission",
+      "social_learning"
+    ],
+    "license": "none detected by GitHub (no license file: do not reuse code)",
+    "implementations": [
+      "https://github.com/altera-al/project-sid (not archived, last push 2024-11-04)"
+    ],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "lehman2011",
+    "title": "Abandoning Objectives: Evolution Through the Search for Novelty Alone",
+    "authors": [
+      "Lehman, Joel",
+      "Stanley, Kenneth O."
+    ],
+    "authors_total": 2,
+    "year": 2011,
+    "venue": "Evolutionary Computation 19(2):189-223",
+    "type": "computational model (novelty search)",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1162/EVCO_a_00025",
+    "url": "https://doi.org/10.1162/EVCO_a_00025",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume)",
+    "key_contributions": [
+      "Selecting for behavioural novelty instead of an objective can solve deceptive problems."
+    ],
+    "limitations": [
+      "Needs a meaningful behaviour characterisation; novelty can wander into irrelevance."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "novelty"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "mouret2015",
+    "title": "Illuminating search spaces by mapping elites",
+    "authors": [
+      "Mouret, Jean-Baptiste",
+      "Clune, Jeff"
+    ],
+    "authors_total": 2,
+    "year": 2015,
+    "venue": "arXiv preprint",
+    "type": "computational model (MAP-Elites)",
+    "peer_reviewed": "preprint (arXiv only as verified)",
+    "doi_or_id": "arXiv:1504.04909",
+    "url": "https://arxiv.org/abs/1504.04909",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "arXiv API record matches (title, authors, date)",
+    "key_contributions": [
+      "Keeps the best solution found in each cell of a behaviour grid, producing a diverse archive."
+    ],
+    "limitations": [
+      "Needs hand-chosen behaviour dimensions."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "novelty"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": [],
+    "notes": "Official reference code not identified; QDax is a third-party quality-diversity library (MIT)."
+  },
+  {
+    "id": "wang2019poet",
+    "title": "Paired Open-Ended Trailblazer (POET): Endlessly Generating Increasingly Complex and Diverse Learning Environments and Their Solutions",
+    "authors": [
+      "Wang, Rui",
+      "Lehman, Joel",
+      "Clune, Jeff",
+      "Stanley, Kenneth O."
+    ],
+    "authors_total": 4,
+    "year": 2019,
+    "venue": "arXiv:1901.01753; GECCO 2019 version 'POET' pp 142-151",
+    "type": "computational model",
+    "peer_reviewed": "preprint; the GECCO version is peer-reviewed",
+    "doi_or_id": "arXiv:1901.01753; doi:10.1145/3321707.3321799",
+    "url": "https://arxiv.org/abs/1901.01753",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "arXiv API record matches (title, authors, date); GECCO DOI matches Crossref (title shortened to 'POET' there)",
+    "key_contributions": [
+      "Co-evolves environments and agents with a minimal-criterion transfer test between environments."
+    ],
+    "limitations": [
+      "Small 2D walking environments; compute heavy."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "novelty"
+    ],
+    "license": "Apache-2.0",
+    "implementations": [
+      "https://github.com/uber-research/poet (last push 2022-03-23, not archived)"
+    ],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "suarez2019",
+    "title": "Neural MMO: A Massively Multiagent Game Environment for Training and Evaluating Intelligent Agents",
+    "authors": [
+      "Suarez, Joseph",
+      "Du, Yilun",
+      "Isola, Phillip",
+      "Mordatch, Igor"
+    ],
+    "authors_total": 4,
+    "year": 2019,
+    "venue": "arXiv preprint",
+    "type": "computational model (environment)",
+    "peer_reviewed": "preprint",
+    "doi_or_id": "arXiv:1903.00784",
+    "url": "https://arxiv.org/abs/1903.00784",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "arXiv API record matches (title, authors, date)",
+    "key_contributions": [
+      "Persistent large-population game environment with foraging and combat for RL agents."
+    ],
+    "limitations": [
+      "Reward-driven RL agents; observed niches depend on the game's rules."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "novelty",
+      "social_learning"
+    ],
+    "license": "MIT",
+    "implementations": [
+      "https://github.com/NeuralMMO/environment (MIT, last push 2024-08-30)",
+      "https://github.com/openai/neural-mmo (MIT, archived, last push 2023-07-21)"
+    ],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "ofria2004avida",
+    "title": "Avida: A Software Platform for Research in Computational Evolutionary Biology",
+    "authors": [
+      "Ofria, Charles",
+      "Wilke, Claus O."
+    ],
+    "authors_total": 2,
+    "year": 2004,
+    "venue": "Artificial Life 10(2):191-229",
+    "type": "computational model (digital evolution)",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1162/106454604773563612",
+    "url": "https://doi.org/10.1162/106454604773563612",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume)",
+    "key_contributions": [
+      "Self-replicating programs evolve in a virtual CPU world; used for experimental evolution."
+    ],
+    "limitations": [
+      "Digital organisms are abstract programs."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "novelty"
+    ],
+    "license": "no SPDX license detected by GitHub for devosoft/avida; check the repo before reuse",
+    "implementations": [
+      "https://github.com/devosoft/avida (last push 2026-11-26, not archived)"
+    ],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "lenski2003",
+    "title": "The evolutionary origin of complex features",
+    "authors": [
+      "Lenski, Richard E.",
+      "Ofria, Charles",
+      "Pennock, Robert T.",
+      "Adami, Christoph"
+    ],
+    "authors_total": 4,
+    "year": 2003,
+    "venue": "Nature 423(6936):139-144",
+    "type": "empirical result (digital evolution)",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.1038/nature01568",
+    "url": "https://doi.org/10.1038/nature01568",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume)",
+    "key_contributions": [
+      "In Avida, complex features evolved through intermediate steps that were individually neutral or deleterious."
+    ],
+    "limitations": [
+      "Digital organisms; the analogy to biology is limited."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "novelty"
+    ],
+    "license": null,
+    "implementations": [],
+    "engine_modules": [],
+    "experiments": []
+  },
+  {
+    "id": "chan2019lenia",
+    "title": "Lenia: Biology of Artificial Life",
+    "authors": [
+      "Chan, Bert Wang-Chak"
+    ],
+    "authors_total": 1,
+    "year": 2019,
+    "venue": "Complex Systems 28(3):251-286",
+    "type": "computational model (continuous cellular automaton)",
+    "peer_reviewed": "yes",
+    "doi_or_id": "doi:10.25088/ComplexSystems.28.3.251; arXiv:1812.05433",
+    "url": "https://doi.org/10.25088/ComplexSystems.28.3.251",
+    "accessed": "2026-12-04",
+    "verified": true,
+    "verification": "Crossref API record matches (title, authors, venue, year, volume); arXiv journal_ref matches",
+    "key_contributions": [
+      "Continuous cellular automaton with self-organising lifelike patterns."
+    ],
+    "limitations": [
+      "Pattern discovery by exploration; no agents or cognition."
+    ],
+    "criticisms": [],
+    "applicable_mechanisms": [
+      "novelty"
+    ],
+    "license": "MIT",
+    "implementations": [
+      "https://github.com/Chakazul/Lenia (last push 2024-07-19, not archived)"
+    ],
+    "engine_modules": [],
+    "experiments": []
+  }
+]

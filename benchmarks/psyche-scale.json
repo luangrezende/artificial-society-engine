@@ -1,0 +1,40 @@
+{
+  "name": "psyche-scale",
+  "description": "Scale benchmark for the psyche (PEND-024): established village so the population stays near N, learning networks, every non-language psyche mechanism of 12e0.",
+  "seed": 42,
+  "population": 10,
+  "world": {
+    "initial_resources": "normal",
+    "scenario": "established_village"
+  },
+  "personality": "diverse",
+  "communication": {
+    "mode": "free"
+  },
+  "cognition": {
+    "mode": "baseline",
+    "persistent_memory": true
+  },
+  "brain": {
+    "enabled": true,
+    "learning": true
+  },
+  "simulation": {
+    "duration_days": 15,
+    "autosave_every_days": 0
+  },
+  "psyche": {
+    "enabled": true,
+    "world_model": true,
+    "curiosity": true,
+    "metacognition": true,
+    "self_model": true,
+    "theory_of_mind": true,
+    "hypotheses": true,
+    "imagination": true,
+    "goals": true,
+    "workspace": true,
+    "reflection": false,
+    "aversive_stop_fraction": 0.0
+  }
+}

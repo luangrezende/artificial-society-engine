@@ -1,0 +1,27 @@
+{
+  "name": "11d-village-brain-learning",
+  "description": "Control scenario with initial social structure (established village, houses, storehouse, well) and learning networks.",
+  "seed": 42,
+  "population": 10,
+  "world": {
+    "size": 64,
+    "initial_resources": "normal",
+    "scenario": "established_village"
+  },
+  "personality": "diverse",
+  "communication": {
+    "mode": "free"
+  },
+  "cognition": {
+    "mode": "baseline",
+    "persistent_memory": true
+  },
+  "brain": {
+    "enabled": true,
+    "learning": true
+  },
+  "simulation": {
+    "duration_days": 20,
+    "autosave_every_days": 5
+  }
+}

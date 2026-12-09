@@ -1,0 +1,286 @@
+{
+  "control": "19a-weather-off",
+  "treatment": "19b-weather-on",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "measures": {
+    "alive": {
+      "control": {
+        "mean": 113.2,
+        "sd": 36.065218701679875,
+        "n": 5
+      },
+      "treatment": {
+        "mean": 119.2,
+        "sd": 41.1849487070216,
+        "n": 5
+      },
+      "paired_difference": {
+        "mean": 6.0,
+        "ci95": [
+          -7.514302468126127,
+          19.514302468126125
+        ],
+        "n": 5,
+        "established": false
+      }
+    },
+    "deaths": {
+      "control": {
+        "mean": 36.4,
+        "sd": 1.3416407864998738,
+        "n": 5
+      },
+      "treatment": {
+        "mean": 35.6,
+        "sd": 2.3021728866442674,
+        "n": 5
+      },
+      "paired_difference": {
+        "mean": -0.8,
+        "ci95": [
+          -2.4186722460090553,
+          0.8186722460090552
+        ],
+        "n": 5,
+        "established": false
+      }
+    },
+    "births": {
+      "control": {
+        "mean": 76.2,
+        "sd": 22.286767374386084,
+        "n": 5
+      },
+      "treatment": {
+        "mean": 82.2,
+        "sd": 23.477648945326703,
+        "n": 5
+      },
+      "paired_difference": {
+        "mean": 6.0,
+        "ci95": [
+          -2.5562066361209386,
+          14.556206636120939
+        ],
+        "n": 5,
+        "established": false
+      }
+    },
+    "mean_health": {
+      "control": {
+        "mean": 99.99812508991786,
+        "sd": 0.004192426395355772,
+        "n": 5
+      },
+      "treatment": {
+        "mean": 99.96139571139526,
+        "sd": 0.05302299230460311,
+        "n": 5
+      },
+      "paired_difference": {
+        "mean": -0.036729378522602475,
+        "ci95": [
+          -0.10484003146824211,
+          0.03138127442303717
+        ],
+        "n": 5,
+        "established": false
+      }
+    },
+    "mean_happiness": {
+      "control": {
+        "mean": 0.7351181365187276,
+        "sd": 0.017445908586038388,
+        "n": 5
+      },
+      "treatment": {
+        "mean": 0.6884841029063158,
+        "sd": 0.022149778213183622,
+        "n": 5
+      },
+      "paired_difference": {
+        "mean": -0.04663403361241172,
+        "ci95": [
+          -0.07678549643570828,
+          -0.01648257078911515
+        ],
+        "n": 5,
+        "established": true
+      }
+    },
+    "mean_fatigue": {
+      "control": {
+        "mean": 8.12665121868347,
+        "sd": 2.682173194111784,
+        "n": 5
+      },
+      "treatment": {
+        "mean": 9.637079089577181,
+        "sd": 3.501365511412678,
+        "n": 5
+      },
+      "paired_difference": {
+        "mean": 1.5104278708937102,
+        "ci95": [
+          -0.642115043708291,
+          3.6629707854957116
+        ],
+        "n": 5,
+        "established": false
+      }
+    },
+    "illnesses": {
+      "control": {
+        "mean": 2.8,
+        "sd": 1.9235384061671346,
+        "n": 5
+      },
+      "treatment": {
+        "mean": 28.6,
+        "sd": 10.573551910309043,
+        "n": 5
+      },
+      "paired_difference": {
+        "mean": 25.8,
+        "ci95": [
+          12.189104693665449,
+          39.41089530633455
+        ],
+        "n": 5,
+        "established": true
+      }
+    },
+    "illness_deaths": {
+      "control": {
+        "mean": 1.2,
+        "sd": 1.0954451150103321,
+        "n": 5
+      },
+      "treatment": {
+        "mean": 0.8,
+        "sd": 0.8366600265340756,
+        "n": 5
+      },
+      "paired_difference": {
+        "mean": -0.4,
+        "ci95": [
+          -1.815487816973357,
+          1.0154878169733572
+        ],
+        "n": 5,
+        "established": false
+      }
+    },
+    "food_on_land": {
+      "control": {
+        "mean": 204.6,
+        "sd": 57.134052893173966,
+        "n": 5
+      },
+      "treatment": {
+        "mean": 150.4,
+        "sd": 47.70010482168776,
+        "n": 5
+      },
+      "paired_difference": {
+        "mean": -54.2,
+        "ci95": [
+          -92.19572359937365,
+          -16.204276400626355
+        ],
+        "n": 5,
+        "established": true
+      }
+    },
+    "food_stored": {
+      "control": {
+        "mean": 1350.2,
+        "sd": 564.7031963784161,
+        "n": 5
+      },
+      "treatment": {
+        "mean": 1379.6,
+        "sd": 594.2729171012255,
+        "n": 5
+      },
+      "paired_difference": {
+        "mean": 29.4,
+        "ci95": [
+          -152.07610345210742,
+          210.87610345210743
+        ],
+        "n": 5,
+        "established": false
+      }
+    },
+    "chills": {
+      "control": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "n": 5
+      },
+      "treatment": {
+        "mean": 13.4,
+        "sd": 2.9664793948382653,
+        "n": 5
+      },
+      "paired_difference": {
+        "mean": 13.4,
+        "ci95": [
+          9.717219832789365,
+          17.082780167210636
+        ],
+        "n": 5,
+        "established": true
+      }
+    },
+    "rain_spells": {
+      "control": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "n": 5
+      },
+      "treatment": {
+        "mean": 66.6,
+        "sd": 15.533834040570923,
+        "n": 5
+      },
+      "paired_difference": {
+        "mean": 66.6,
+        "ci95": [
+          47.315289637642984,
+          85.884710362357
+        ],
+        "n": 5,
+        "established": true
+      }
+    },
+    "snow_spells": {
+      "control": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "n": 5
+      },
+      "treatment": {
+        "mean": 3.2,
+        "sd": 1.7888543819998317,
+        "n": 5
+      },
+      "paired_difference": {
+        "mean": 3.2,
+        "ci95": [
+          0.9792000000000005,
+          5.4208
+        ],
+        "n": 5,
+        "established": true
+      }
+    }
+  }
+}

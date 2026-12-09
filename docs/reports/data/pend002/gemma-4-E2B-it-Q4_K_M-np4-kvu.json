@@ -1,0 +1,41 @@
+{
+  "backend": "llama-server",
+  "model": "gemma-4-E2B-it-Q4_K_M",
+  "schema": "dynamic",
+  "requests": 96,
+  "concurrency": 4,
+  "errors": 0,
+  "wall_s": 51.8,
+  "decisions_per_s": 1.85,
+  "latency_ms": {
+    "p50": 2037,
+    "p95": 2862,
+    "p99": 3778
+  },
+  "aggregate_gen_tok_s": 74.5,
+  "aggregate_prompt_tok_s": 596.6,
+  "per_seq_gen_tok_s": 23.1,
+  "avg_prompt_tokens": 322,
+  "avg_gen_tokens": 40.2,
+  "valid_rate": 1.0,
+  "validation": {
+    "ok": 96
+  },
+  "actions": {
+    "gather": 63,
+    "explore": 15,
+    "move_to": 13,
+    "propose_trade": 4,
+    "drink": 1
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.132,
+    "infeasible_rate": 0.0
+  },
+  "sample": [
+    "{\n  \"action\": \"gather\",\n  \"resource\": \"food\",\n  \"reason\": \"hunger is critical\"\n}",
+    "{\n  \"action\": \"move_to\",\n  \"place\": \"storehouse\",\n  \"reason\": \"Need food and water.\"\n}",
+    "{\n  \"action\": \"gather\",\n  \"resource\": \"wood\",\n  \"reason\": \"Need wood for potential building or warmth.\"\n}"
+  ]
+}

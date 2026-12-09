@@ -1,0 +1,46 @@
+{
+  "backend": "llama-server",
+  "model": "Qwen3.5-0.8B-Q4_K_M",
+  "schema": "dynamic",
+  "requests": 96,
+  "concurrency": 16,
+  "errors": 0,
+  "wall_s": 38.52,
+  "decisions_per_s": 2.49,
+  "latency_ms": {
+    "p50": 6214,
+    "p95": 8185,
+    "p99": 9102
+  },
+  "aggregate_gen_tok_s": 98.9,
+  "aggregate_prompt_tok_s": 800.4,
+  "per_seq_gen_tok_s": 7.5,
+  "avg_prompt_tokens": 321,
+  "avg_gen_tokens": 39.7,
+  "valid_rate": 1.0,
+  "validation": {
+    "ok": 96
+  },
+  "actions": {
+    "move_to": 26,
+    "gather": 24,
+    "eat": 18,
+    "give": 10,
+    "idle": 8,
+    "share_info": 6,
+    "rest": 1,
+    "form_group": 1,
+    "drink": 1,
+    "talk": 1
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.237,
+    "infeasible_rate": 0.066
+  },
+  "sample": [
+    "{\"action\": \"move_to\", \"place\": \"home\", \"reason\": \"To reach the home to sleep\"}",
+    "{\n  \"action\": \"gather\",\n  \"resource\": \"food\",\n  \"reason\": \"Need food for evening meals\"\n}",
+    "{\n  \"action\": \"idle\",\n  \"reason\": \"Not in need of action, inventory items sufficient for daily needs.\"\n}"
+  ]
+}

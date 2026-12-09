@@ -1,0 +1,1220 @@
+{
+  "runs_dir": "runs/inquiry2",
+  "control": "12a-inquiry-A-control",
+  "arms": {
+    "12a-inquiry-A-control": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "conservation_ok": true,
+      "halted": [],
+      "metrics": {
+        "alive": {
+          "mean": 7.2,
+          "sd": 3.7058512292499457,
+          "n": 10
+        },
+        "mean_happiness": {
+          "mean": 0.774813901932321,
+          "sd": 0.06278316013618898,
+          "n": 10
+        },
+        "mean_hunger": {
+          "mean": 23.145061186776203,
+          "sd": 12.875192275765528,
+          "n": 10
+        },
+        "deaths": {
+          "mean": 4.4,
+          "sd": 2.913569784454954,
+          "n": 10
+        },
+        "brain_drift_l2": {
+          "mean": 1.7613614297982974,
+          "sd": 0.30198410022120126,
+          "n": 10
+        }
+      },
+      "question_topics_total": {},
+      "language_categories_total": {},
+      "reality_inquiry_events": []
+    },
+    "12b-inquiry-B-curiosity": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "conservation_ok": true,
+      "halted": [],
+      "metrics": {
+        "alive": {
+          "mean": 6.3,
+          "sd": 2.9832867780352594,
+          "n": 10
+        },
+        "mean_happiness": {
+          "mean": 0.7507426296097117,
+          "sd": 0.08039906250268612,
+          "n": 10
+        },
+        "mean_hunger": {
+          "mean": 27.104966540651407,
+          "sd": 16.803054711962854,
+          "n": 10
+        },
+        "deaths": {
+          "mean": 4.4,
+          "sd": 2.6749870196985173,
+          "n": 10
+        },
+        "brain_drift_l2": {
+          "mean": 1.9270924801163343,
+          "sd": 0.33919616416060505,
+          "n": 10
+        },
+        "predictions": {
+          "mean": 945.0,
+          "sd": 262.60574589634894,
+          "n": 10
+        },
+        "brier": {
+          "mean": 0.020329671213403344,
+          "sd": 0.012531374090064402,
+          "n": 10
+        },
+        "brier_base_rate": {
+          "mean": 0.032047089189291,
+          "sd": 0.01883987975110449,
+          "n": 10
+        },
+        "model_divergence": {
+          "mean": 0.26175026410022845,
+          "sd": 0.1272467103568744,
+          "n": 10
+        },
+        "ece": {
+          "mean": 0.01501195370219648,
+          "sd": 0.0072592920884565005,
+          "n": 10
+        },
+        "error_when_unknown": {
+          "mean": 0.038709829264219,
+          "sd": 0.020604613832092483,
+          "n": 10
+        },
+        "error_when_known": {
+          "mean": 0.015372436720418117,
+          "sd": 0.012274872068187653,
+          "n": 10
+        },
+        "belief_revisions": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 10
+        },
+        "strategy_reviews": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 10
+        },
+        "intrinsic_total": {
+          "mean": 1.076105854132038,
+          "sd": 0.6157624373779234,
+          "n": 10
+        },
+        "interest_entropy_bits": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 10
+        },
+        "hypotheses_supported": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 10
+        },
+        "supported_log_loss_gain": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 10
+        },
+        "attributed_false_beliefs": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 10
+        },
+        "reflections_attempted": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 10
+        },
+        "reflections_accepted": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 10
+        },
+        "reflections_contaminated": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 10
+        },
+        "aversive_flagged": {
+          "mean": 0.5,
+          "sd": 0.97182531580755,
+          "n": 10
+        }
+      },
+      "question_topics_total": {
+        "death": 52
+      },
+      "language_categories_total": {},
+      "reality_inquiry_events": [],
+      "vs_control": {
+        "alive": {
+          "diff": -0.9000000000000004,
+          "ci95": [
+            -3.8486982438583532,
+            2.0486982438583525
+          ],
+          "cohen_d": -0.2675366270879164
+        },
+        "mean_happiness": {
+          "diff": -0.024071272322609305,
+          "ci95": [
+            -0.0872967968008024,
+            0.039154252155583796
+          ],
+          "cohen_d": -0.3337164958566168
+        },
+        "deaths": {
+          "diff": 0.0,
+          "ci95": [
+            -2.4515239704677123,
+            2.4515239704677123
+          ],
+          "cohen_d": 0.0
+        },
+        "brain_drift_l2": {
+          "diff": 0.16573105031803692,
+          "ci95": [
+            -0.11575145113368507,
+            0.4472135517697589
+          ],
+          "cohen_d": 0.5160877492997362
+        },
+        "question_novelty": null,
+        "hypothesis_novelty": null,
+        "reflections_accepted": null
+      }
+    },
+    "12c-inquiry-C-metacognition": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "conservation_ok": true,
+      "halted": [],
+      "metrics": {
+        "alive": {
+          "mean": 6.7,
+          "sd": 4.029061098237818,
+          "n": 10
+        },
+        "mean_happiness": {
+          "mean": 0.7734222279735656,
+          "sd": 0.035019209345381726,
+          "n": 10
+        },
+        "mean_hunger": {
+          "mean": 24.199678475246493,
+          "sd": 8.276081202509554,
+          "n": 10
+        },
+        "deaths": {
+          "mean": 4.3,
+          "sd": 3.0568684048294332,
+          "n": 10
+        },
+        "brain_drift_l2": {
+          "mean": 1.855021084792964,
+          "sd": 0.3172392946279622,
+          "n": 10
+        },
+        "predictions": {
+          "mean": 969.9,
+          "sd": 275.6589882042263,
+          "n": 10
+        },
+        "brier": {
+          "mean": 0.02370308879762888,
+          "sd": 0.01037605639574992,
+          "n": 10
+        },
+        "brier_base_rate": {
+          "mean": 0.0350989593192935,
+          "sd": 0.01594119139438106,
+          "n": 10
+        },
+        "model_divergence": {
+          "mean": 0.25306556839286787,
+          "sd": 0.05952520476694701,
+          "n": 10
+        },
+        "ece": {
+          "mean": 0.014704387215897442,
+          "sd": 0.005902252589288527,
+          "n": 10
+        },
+        "error_when_unknown": {
+          "mean": 0.05424743857245745,
+          "sd": 0.02070587105279026,
+          "n": 10
+        },
+        "error_when_known": {
+          "mean": 0.019227016457286618,
+          "sd": 0.011287638907711482,
+          "n": 10
+        },
+        "belief_revisions": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 10
+        },
+        "strategy_reviews": {
+          "mean": 2.5,
+          "sd": 1.6499158227686108,
+          "n": 10
+        },
+        "intrinsic_total": {
+          "mean": 1.2103952911289526,
+          "sd": 0.8310387217408662,
+          "n": 10
+        },
+        "interest_entropy_bits": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 10
+        },
+        "hypotheses_supported": {
+          "mean": 0.9,
+          "sd": 1.1005049346146119,
+          "n": 10
+        },
+        "supported_log_loss_gain": {
+          "mean": 0.024503780045995006,
+          "sd": 0.03577279351484339,
+          "n": 9
+        },
+        "attributed_false_beliefs": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 10
+        },
+        "reflections_attempted": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 10
+        },
+        "reflections_accepted": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 10
+        },
+        "reflections_contaminated": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 10
+        },
+        "aversive_flagged": {
+          "mean": 0.3,
+          "sd": 0.48304589153964794,
+          "n": 10
+        }
+      },
+      "question_topics_total": {
+        "outcome": 163,
+        "death": 51
+      },
+      "language_categories_total": {},
+      "reality_inquiry_events": [],
+      "vs_control": {
+        "alive": {
+          "diff": -0.5,
+          "ci95": [
+            -3.8929330477724826,
+            2.8929330477724826
+          ],
+          "cohen_d": -0.12917122661105557
+        },
+        "mean_happiness": {
+          "diff": -0.0013916739587553906,
+          "ci95": [
+            -0.04594911840592038,
+            0.0431657704884096
+          ],
+          "cohen_d": -0.027377153790079743
+        },
+        "deaths": {
+          "diff": -0.10000000000000053,
+          "ci95": [
+            -2.717413481537324,
+            2.517413481537323
+          ],
+          "cohen_d": -0.03348873433115704
+        },
+        "brain_drift_l2": {
+          "diff": 0.09365965499466666,
+          "ci95": [
+            -0.17780930767730752,
+            0.36512861766664084
+          ],
+          "cohen_d": 0.30241507712821997
+        },
+        "question_novelty": null,
+        "hypothesis_novelty": null,
+        "reflections_accepted": null
+      }
+    },
+    "12d-inquiry-D-models": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "conservation_ok": true,
+      "halted": [],
+      "metrics": {
+        "alive": {
+          "mean": 6.7,
+          "sd": 4.001388647846034,
+          "n": 10
+        },
+        "mean_happiness": {
+          "mean": 0.7770893915997439,
+          "sd": 0.07131808878253978,
+          "n": 10
+        },
+        "mean_hunger": {
+          "mean": 22.652245052784554,
+          "sd": 9.68836603267981,
+          "n": 10
+        },
+        "deaths": {
+          "mean": 4.2,
+          "sd": 3.457680661303984,
+          "n": 10
+        },
+        "brain_drift_l2": {
+          "mean": 1.9573054208564553,
+          "sd": 0.2689980303528173,
+          "n": 10
+        },
+        "predictions": {
+          "mean": 992.3,
+          "sd": 283.2698164098831,
+          "n": 10
+        },
+        "brier": {
+          "mean": 0.023433025274425746,
+          "sd": 0.012116507335422702,
+          "n": 10
+        },
+        "brier_base_rate": {
+          "mean": 0.033815117087215185,
+          "sd": 0.015759110880715868,
+          "n": 10
+        },
+        "model_divergence": {
+          "mean": 0.2369421687515866,
+          "sd": 0.09113404187936663,
+          "n": 10
+        },
+        "ece": {
+          "mean": 0.013863298436626792,
+          "sd": 0.005254023619151768,
+          "n": 10
+        },
+        "error_when_unknown": {
+          "mean": 0.0528844751904642,
+          "sd": 0.03302673252383654,
+          "n": 10
+        },
+        "error_when_known": {
+          "mean": 0.01942059537246211,
+          "sd": 0.016037645261394295,
+          "n": 10
+        },
+        "belief_revisions": {
+          "mean": 1.7,
+          "sd": 1.3374935098492586,
+          "n": 10
+        },
+        "strategy_reviews": {
+          "mean": 2.9,
+          "sd": 0.9944289260117531,
+          "n": 10
+        },
+        "self_competence_error": {
+          "mean": 0.022023468036306816,
+          "sd": 0.008759421589421069,
+          "n": 10
+        },
+        "intrinsic_total": {
+          "mean": 1.2992189700365997,
+          "sd": 0.8483691820072626,
+          "n": 10
+        },
+        "interest_entropy_bits": {
+          "mean": 1.727083683013916,
+          "sd": 0.19303000579537177,
+          "n": 10
+        },
+        "hypotheses_supported": {
+          "mean": 0.6,
+          "sd": 1.0749676997731399,
+          "n": 10
+        },
+        "supported_log_loss_gain": {
+          "mean": 0.02104178909212351,
+          "sd": 0.03878383543425475,
+          "n": 10
+        },
+        "tom_cooperation_accuracy": {
+          "mean": 0.7211048007515483,
+          "sd": 0.12036249134632214,
+          "n": 10
+        },
+        "tom_action_accuracy": {
+          "mean": 0.47338447923874305,
+          "sd": 0.0726669414728796,
+          "n": 10
+        },
+        "attributed_false_beliefs": {
+          "mean": 1.2,
+          "sd": 2.3944379994757297,
+          "n": 10
+        },
+        "imagination_came_true": {
+          "mean": 0.9754764990225983,
+          "sd": 0.02898405686047674,
+          "n": 10
+        },
+        "reflections_attempted": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 10
+        },
+        "reflections_accepted": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 10
+        },
+        "reflections_contaminated": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 10
+        },
+        "aversive_flagged": {
+          "mean": 0.2,
+          "sd": 0.4216370213557839,
+          "n": 10
+        }
+      },
+      "question_topics_total": {
+        "outcome": 178,
+        "self": 15,
+        "death": 52
+      },
+      "language_categories_total": {},
+      "reality_inquiry_events": [],
+      "vs_control": {
+        "alive": {
+          "diff": -0.5,
+          "ci95": [
+            -3.8803292410322663,
+            2.8803292410322663
+          ],
+          "cohen_d": -0.12965285105072263
+        },
+        "mean_happiness": {
+          "diff": 0.0022754896674228586,
+          "ci95": [
+            -0.05661588960969397,
+            0.06116686894453969
+          ],
+          "cohen_d": 0.03386836340458625
+        },
+        "deaths": {
+          "diff": -0.20000000000000018,
+          "ci95": [
+            -3.002487783698223,
+            2.6024877836982228
+          ],
+          "cohen_d": -0.06255432421712248
+        },
+        "brain_drift_l2": {
+          "diff": 0.19594399105815796,
+          "ci95": [
+            -0.05471720288310422,
+            0.44660518499942015
+          ],
+          "cohen_d": 0.6851977290325948
+        },
+        "question_novelty": null,
+        "hypothesis_novelty": null,
+        "reflections_accepted": null
+      }
+    },
+    "12e-inquiry-E-integrated": {
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "conservation_ok": true,
+      "halted": [],
+      "metrics": {
+        "alive": {
+          "mean": 6.333333333333333,
+          "sd": 0.5773502691896257,
+          "n": 3
+        },
+        "mean_happiness": {
+          "mean": 0.7832525992204272,
+          "sd": 0.010771568496431674,
+          "n": 3
+        },
+        "mean_hunger": {
+          "mean": 19.46505183832986,
+          "sd": 6.101263544050387,
+          "n": 3
+        },
+        "deaths": {
+          "mean": 5.333333333333333,
+          "sd": 1.5275252316519468,
+          "n": 3
+        },
+        "brain_drift_l2": {
+          "mean": 1.7244331392030867,
+          "sd": 0.3335117900730214,
+          "n": 3
+        },
+        "predictions": {
+          "mean": 1026.0,
+          "sd": 104.1585330157832,
+          "n": 3
+        },
+        "brier": {
+          "mean": 0.022587284445762634,
+          "sd": 0.00851912589128324,
+          "n": 3
+        },
+        "brier_base_rate": {
+          "mean": 0.035098434115449585,
+          "sd": 0.011997686311029479,
+          "n": 3
+        },
+        "model_divergence": {
+          "mean": 0.30021202454801815,
+          "sd": 0.1025375703577447,
+          "n": 3
+        },
+        "ece": {
+          "mean": 0.014650645665824413,
+          "sd": 0.0011111316149767581,
+          "n": 3
+        },
+        "error_when_unknown": {
+          "mean": 0.04934123847167326,
+          "sd": 0.005562928098431052,
+          "n": 3
+        },
+        "error_when_known": {
+          "mean": 0.017960284869934808,
+          "sd": 0.009814814190583502,
+          "n": 3
+        },
+        "belief_revisions": {
+          "mean": 1.6666666666666667,
+          "sd": 1.1547005383792515,
+          "n": 3
+        },
+        "strategy_reviews": {
+          "mean": 3.3333333333333335,
+          "sd": 1.5275252316519468,
+          "n": 3
+        },
+        "self_competence_error": {
+          "mean": 0.023633381095245046,
+          "sd": 0.011695876871063379,
+          "n": 3
+        },
+        "intrinsic_total": {
+          "mean": 1.2750536346672259,
+          "sd": 0.45499056561250933,
+          "n": 3
+        },
+        "interest_entropy_bits": {
+          "mean": 1.8137768507003784,
+          "sd": 0.3187044579194831,
+          "n": 3
+        },
+        "hypotheses_supported": {
+          "mean": 1.0,
+          "sd": 1.0,
+          "n": 3
+        },
+        "supported_log_loss_gain": {
+          "mean": 0.025701236678287387,
+          "sd": 0.027108540927342613,
+          "n": 3
+        },
+        "tom_cooperation_accuracy": {
+          "mean": 0.5999822724758992,
+          "sd": 0.16820011765456405,
+          "n": 3
+        },
+        "tom_action_accuracy": {
+          "mean": 0.4997158893090814,
+          "sd": 0.07454631448624548,
+          "n": 3
+        },
+        "attributed_false_beliefs": {
+          "mean": 2.6666666666666665,
+          "sd": 3.7859388972001824,
+          "n": 3
+        },
+        "imagination_came_true": {
+          "mean": 0.9622248122248123,
+          "sd": 0.031179578663345996,
+          "n": 3
+        },
+        "attention_schema_accuracy": {
+          "mean": 0.9312895248464149,
+          "sd": 0.024717605863247425,
+          "n": 3
+        },
+        "reflections_attempted": {
+          "mean": 45.333333333333336,
+          "sd": 5.131601439446884,
+          "n": 3
+        },
+        "reflections_accepted": {
+          "mean": 45.0,
+          "sd": 4.58257569495584,
+          "n": 3
+        },
+        "reflections_contaminated": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 3
+        },
+        "question_novelty": {
+          "mean": 0.5889307268791729,
+          "sd": 0.03773301253370964,
+          "n": 3
+        },
+        "hypothesis_novelty": {
+          "mean": 0.22632828446110428,
+          "sd": 0.06939610654595987,
+          "n": 3
+        },
+        "aversive_flagged": {
+          "mean": 0.3333333333333333,
+          "sd": 0.5773502691896257,
+          "n": 3
+        }
+      },
+      "question_topics_total": {
+        "death": 36,
+        "language": 46,
+        "outcome": 44,
+        "self": 3
+      },
+      "language_categories_total": {
+        "death": 15,
+        "practical": 31
+      },
+      "reality_inquiry_events": [],
+      "vs_control": {
+        "alive": {
+          "diff": -0.8666666666666671,
+          "ci95": [
+            -3.2546871393129506,
+            1.5213538059796163
+          ],
+          "cohen_d": -0.25785236041405873
+        },
+        "mean_happiness": {
+          "diff": 0.0084386972881062,
+          "ci95": [
+            -0.032339105410630224,
+            0.049216499986842625
+          ],
+          "cohen_d": 0.1481124415043774
+        },
+        "deaths": {
+          "diff": 0.9333333333333327,
+          "ci95": [
+            -1.5664671920419755,
+            3.433133858708641
+          ],
+          "cohen_d": 0.3438048201901258
+        },
+        "brain_drift_l2": {
+          "diff": -0.03692829059521063,
+          "ci95": [
+            -0.45819674214085665,
+            0.3843401609504354
+          ],
+          "cohen_d": -0.11991395257099942
+        },
+        "question_novelty": null,
+        "hypothesis_novelty": null,
+        "reflections_accepted": null
+      }
+    },
+    "12e0-inquiry-E-integrated-nolang": {
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "conservation_ok": true,
+      "halted": [],
+      "metrics": {
+        "alive": {
+          "mean": 6.9,
+          "sd": 3.212821536005731,
+          "n": 10
+        },
+        "mean_happiness": {
+          "mean": 0.7666907270370967,
+          "sd": 0.04098138856417411,
+          "n": 10
+        },
+        "mean_hunger": {
+          "mean": 24.393585990771413,
+          "sd": 5.642764863239306,
+          "n": 10
+        },
+        "deaths": {
+          "mean": 4.9,
+          "sd": 2.330951164939612,
+          "n": 10
+        },
+        "brain_drift_l2": {
+          "mean": 1.7720176650796617,
+          "sd": 0.32648012071984867,
+          "n": 10
+        },
+        "predictions": {
+          "mean": 987.6,
+          "sd": 245.50184430173954,
+          "n": 10
+        },
+        "brier": {
+          "mean": 0.025675883889198302,
+          "sd": 0.010547006377064776,
+          "n": 10
+        },
+        "brier_base_rate": {
+          "mean": 0.03739322312176228,
+          "sd": 0.015608894321982161,
+          "n": 10
+        },
+        "model_divergence": {
+          "mean": 0.20799088277282257,
+          "sd": 0.09407230073987767,
+          "n": 10
+        },
+        "ece": {
+          "mean": 0.01572513524442911,
+          "sd": 0.008093500806164748,
+          "n": 10
+        },
+        "error_when_unknown": {
+          "mean": 0.047326202684187954,
+          "sd": 0.013515144974377379,
+          "n": 10
+        },
+        "error_when_known": {
+          "mean": 0.021786177134549185,
+          "sd": 0.011694899282234557,
+          "n": 10
+        },
+        "belief_revisions": {
+          "mean": 1.7,
+          "sd": 1.0593499054713802,
+          "n": 10
+        },
+        "strategy_reviews": {
+          "mean": 2.4,
+          "sd": 1.9550504398153574,
+          "n": 10
+        },
+        "self_competence_error": {
+          "mean": 0.02301128559479159,
+          "sd": 0.008564540474631474,
+          "n": 10
+        },
+        "intrinsic_total": {
+          "mean": 1.0752699094620766,
+          "sd": 0.5395114012875204,
+          "n": 10
+        },
+        "interest_entropy_bits": {
+          "mean": 1.7952907800674438,
+          "sd": 0.2983402056817251,
+          "n": 10
+        },
+        "hypotheses_supported": {
+          "mean": 0.8,
+          "sd": 0.9189365834726815,
+          "n": 10
+        },
+        "supported_log_loss_gain": {
+          "mean": 0.020204119035042822,
+          "sd": 0.02952904650173071,
+          "n": 8
+        },
+        "tom_cooperation_accuracy": {
+          "mean": 0.6657724061259794,
+          "sd": 0.2017093800207629,
+          "n": 10
+        },
+        "tom_action_accuracy": {
+          "mean": 0.51174858065874,
+          "sd": 0.08039509295634574,
+          "n": 10
+        },
+        "attributed_false_beliefs": {
+          "mean": 1.2,
+          "sd": 2.485513584307633,
+          "n": 10
+        },
+        "imagination_came_true": {
+          "mean": 0.974717920104639,
+          "sd": 0.027408301609362373,
+          "n": 10
+        },
+        "attention_schema_accuracy": {
+          "mean": 0.9352883565427617,
+          "sd": 0.03304476184361341,
+          "n": 10
+        },
+        "reflections_attempted": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 10
+        },
+        "reflections_accepted": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 10
+        },
+        "reflections_contaminated": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 10
+        },
+        "aversive_flagged": {
+          "mean": 0.2,
+          "sd": 0.4216370213557839,
+          "n": 10
+        }
+      },
+      "question_topics_total": {
+        "death": 88,
+        "outcome": 177,
+        "self": 15
+      },
+      "language_categories_total": {},
+      "reality_inquiry_events": [],
+      "vs_control": {
+        "alive": {
+          "diff": -0.2999999999999998,
+          "ci95": [
+            -3.339931285773121,
+            2.7399312857731215
+          ],
+          "cohen_d": -0.08650247963979825
+        },
+        "mean_happiness": {
+          "diff": -0.008123174895224294,
+          "ci95": [
+            -0.05459294962625968,
+            0.03834659983581109
+          ],
+          "cohen_d": -0.15322382720117667
+        },
+        "deaths": {
+          "diff": 0.5,
+          "ci95": [
+            -1.8126523493359068,
+            2.812652349335907
+          ],
+          "cohen_d": 0.1895093846318106
+        },
+        "brain_drift_l2": {
+          "diff": 0.01065623528136439,
+          "ci95": [
+            -0.2649895031856715,
+            0.2863019737484003
+          ],
+          "cohen_d": 0.03388625599475785
+        },
+        "question_novelty": null,
+        "hypothesis_novelty": null,
+        "reflections_accepted": null
+      }
+    },
+    "12f-inquiry-F-other-model": {
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "conservation_ok": true,
+      "halted": [],
+      "metrics": {
+        "alive": {
+          "mean": 6.666666666666667,
+          "sd": 0.5773502691896257,
+          "n": 3
+        },
+        "mean_happiness": {
+          "mean": 0.7811863867063371,
+          "sd": 0.025533382464622396,
+          "n": 3
+        },
+        "mean_hunger": {
+          "mean": 21.72339265687125,
+          "sd": 2.9471286685784785,
+          "n": 3
+        },
+        "deaths": {
+          "mean": 5.333333333333333,
+          "sd": 1.5275252316519468,
+          "n": 3
+        },
+        "brain_drift_l2": {
+          "mean": 1.6572603649563262,
+          "sd": 0.36855525235390924,
+          "n": 3
+        },
+        "predictions": {
+          "mean": 1021.6666666666666,
+          "sd": 100.17151957184903,
+          "n": 3
+        },
+        "brier": {
+          "mean": 0.024760487178961437,
+          "sd": 0.005761985679087632,
+          "n": 3
+        },
+        "brier_base_rate": {
+          "mean": 0.03647970470289389,
+          "sd": 0.007939576439791528,
+          "n": 3
+        },
+        "model_divergence": {
+          "mean": 0.30126748283987914,
+          "sd": 0.15426533073834783,
+          "n": 3
+        },
+        "ece": {
+          "mean": 0.01361389240870873,
+          "sd": 0.003792009564882778,
+          "n": 3
+        },
+        "error_when_unknown": {
+          "mean": 0.05673603973963686,
+          "sd": 0.02577069771304759,
+          "n": 3
+        },
+        "error_when_known": {
+          "mean": 0.019088584737591587,
+          "sd": 0.00401959491190203,
+          "n": 3
+        },
+        "belief_revisions": {
+          "mean": 1.3333333333333333,
+          "sd": 0.5773502691896257,
+          "n": 3
+        },
+        "strategy_reviews": {
+          "mean": 3.6666666666666665,
+          "sd": 2.0816659994661326,
+          "n": 3
+        },
+        "self_competence_error": {
+          "mean": 0.02580300748043594,
+          "sd": 0.008309873997494664,
+          "n": 3
+        },
+        "intrinsic_total": {
+          "mean": 1.1829273726034444,
+          "sd": 0.3847912872196345,
+          "n": 3
+        },
+        "interest_entropy_bits": {
+          "mean": 1.898538629213969,
+          "sd": 0.20243199554382443,
+          "n": 3
+        },
+        "hypotheses_supported": {
+          "mean": 1.0,
+          "sd": 1.0,
+          "n": 3
+        },
+        "supported_log_loss_gain": {
+          "mean": 0.03846336202695966,
+          "sd": 0.054395408232992645,
+          "n": 2
+        },
+        "tom_cooperation_accuracy": {
+          "mean": 0.635135670429788,
+          "sd": 0.21529177081469708,
+          "n": 3
+        },
+        "tom_action_accuracy": {
+          "mean": 0.506621247543256,
+          "sd": 0.06408295401343989,
+          "n": 3
+        },
+        "attributed_false_beliefs": {
+          "mean": 2.6666666666666665,
+          "sd": 3.7859388972001824,
+          "n": 3
+        },
+        "imagination_came_true": {
+          "mean": 0.9601084677786892,
+          "sd": 0.032796590877145676,
+          "n": 3
+        },
+        "attention_schema_accuracy": {
+          "mean": 0.9268879359255937,
+          "sd": 0.021468571836011634,
+          "n": 3
+        },
+        "reflections_attempted": {
+          "mean": 46.666666666666664,
+          "sd": 6.429100507328637,
+          "n": 3
+        },
+        "reflections_accepted": {
+          "mean": 38.333333333333336,
+          "sd": 6.110100926607787,
+          "n": 3
+        },
+        "reflections_contaminated": {
+          "mean": 0.0,
+          "sd": 0.0,
+          "n": 3
+        },
+        "question_novelty": {
+          "mean": 0.42052387413735476,
+          "sd": 0.12024654136849167,
+          "n": 3
+        },
+        "hypothesis_novelty": {
+          "mean": 0.4518405058493205,
+          "sd": 0.04418829642274424,
+          "n": 3
+        },
+        "aversive_flagged": {
+          "mean": 0.3333333333333333,
+          "sd": 0.5773502691896257,
+          "n": 3
+        }
+      },
+      "question_topics_total": {
+        "death": 36,
+        "language": 51,
+        "outcome": 44,
+        "self": 4
+      },
+      "language_categories_total": {
+        "death": 11,
+        "practical": 40
+      },
+      "reality_inquiry_events": [],
+      "vs_control": {
+        "alive": {
+          "diff": -0.5333333333333332,
+          "ci95": [
+            -2.9213538059796167,
+            1.8546871393129503
+          ],
+          "cohen_d": -0.15867837563942064
+        },
+        "mean_happiness": {
+          "diff": 0.006372484774016085,
+          "ci95": [
+            -0.042095045530970626,
+            0.054840015079002796
+          ],
+          "cohen_d": 0.11020533731798027
+        },
+        "deaths": {
+          "diff": 0.9333333333333327,
+          "ci95": [
+            -1.5664671920419755,
+            3.433133858708641
+          ],
+          "cohen_d": 0.3438048201901258
+        },
+        "brain_drift_l2": {
+          "diff": -0.10410106484197112,
+          "ci95": [
+            -0.5612354985597601,
+            0.35303336887581777
+          ],
+          "cohen_d": -0.33033727649294986
+        },
+        "question_novelty": null,
+        "hypothesis_novelty": null,
+        "reflections_accepted": null
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "backend": "llama-server",
+  "model": "Qwen3.5-0.8B-Q4_K_M",
+  "schema": "dynamic",
+  "requests": 96,
+  "concurrency": 4,
+  "errors": 0,
+  "wall_s": 52.1,
+  "decisions_per_s": 1.84,
+  "latency_ms": {
+    "p50": 2076,
+    "p95": 3236,
+    "p99": 3519
+  },
+  "aggregate_gen_tok_s": 76.9,
+  "aggregate_prompt_tok_s": 591.7,
+  "per_seq_gen_tok_s": 25.6,
+  "avg_prompt_tokens": 321,
+  "avg_gen_tokens": 41.8,
+  "valid_rate": 1.0,
+  "validation": {
+    "ok": 96
+  },
+  "actions": {
+    "move_to": 21,
+    "gather": 21,
+    "eat": 17,
+    "give": 12,
+    "idle": 11,
+    "share_info": 10,
+    "leave_group": 2,
+    "drink": 1,
+    "explore": 1
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.184,
+    "infeasible_rate": 0.105
+  },
+  "sample": [
+    "{\n  \"action\": \"eat\",\n  \"reason\": \"Food is scarce and hunger is at 97, so immediate intake is necessary.\"\n}",
+    "{\"action\": \"share_info\", \"target\": 755, \"reason\": \"Bruno shared water with you, so you should inform him about your status.\"}",
+    "{\n  \"action\": \"move_to\",\n  \"place\": \"home\",\n  \"reason\": \"Need food and water for the day\"\n}"
+  ]
+}

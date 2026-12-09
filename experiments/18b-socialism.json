@@ -1,0 +1,26 @@
+{
+  "name": "18b-socialism",
+  "description": "Modern socialism: every switch on (public markets, cooperatives, job guarantee, pay band 3, tax brackets, inheritance cap 50,000, public fund, social housing); the town may change its laws. Instincts only.",
+  "seed": 1,
+  "population": 10000,
+  "world": {
+    "size": 600,
+    "initial_resources": "normal",
+    "scenario": "modern_village"
+  },
+  "personality": "diverse",
+  "communication": {
+    "mode": "free"
+  },
+  "cognition": {
+    "mode": "baseline"
+  },
+  "modern": {
+    "start_money": 10000,
+    "regime": "modern_socialism"
+  },
+  "simulation": {
+    "duration_days": 200,
+    "autosave_every_days": 0
+  }
+}

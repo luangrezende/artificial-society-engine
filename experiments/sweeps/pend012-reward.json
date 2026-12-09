@@ -1,0 +1,14 @@
+{
+  "question": "PEND-012 cause: is the survival cost of learning due to what the network is rewarded for (personal utility over eight drives) rather than to learning itself? Ablation: the network learns only the survival part of each outcome.",
+  "base": "experiments/11a-genesis-brain-learning.json",
+  "days": 40,
+  "seeds": [1, 60],
+  "reference": "frozen",
+  "variants": {
+    "frozen": {"brain.learning": false},
+    "personal_hl72_inf025": {"brain.half_life_hours": 72.0, "brain.influence": 0.25},
+    "survival_hl72_inf025": {"brain.half_life_hours": 72.0, "brain.influence": 0.25, "brain.survival_reward_only": true},
+    "survival_hl72_inf05": {"brain.half_life_hours": 72.0, "brain.survival_reward_only": true},
+    "survival_hl24_inf05": {"brain.survival_reward_only": true}
+  }
+}

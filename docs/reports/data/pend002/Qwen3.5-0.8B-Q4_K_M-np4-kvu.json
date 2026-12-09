@@ -1,0 +1,48 @@
+{
+  "backend": "llama-server",
+  "model": "Qwen3.5-0.8B-Q4_K_M",
+  "schema": "dynamic",
+  "requests": 96,
+  "concurrency": 4,
+  "errors": 0,
+  "wall_s": 48.83,
+  "decisions_per_s": 1.97,
+  "latency_ms": {
+    "p50": 2022,
+    "p95": 2723,
+    "p99": 3714
+  },
+  "aggregate_gen_tok_s": 81.8,
+  "aggregate_prompt_tok_s": 631.4,
+  "per_seq_gen_tok_s": 25.5,
+  "avg_prompt_tokens": 321,
+  "avg_gen_tokens": 41.6,
+  "valid_rate": 1.0,
+  "validation": {
+    "ok": 96
+  },
+  "actions": {
+    "gather": 32,
+    "eat": 17,
+    "move_to": 16,
+    "give": 8,
+    "share_info": 8,
+    "idle": 5,
+    "drink": 4,
+    "accept_trade": 2,
+    "propose_trade": 1,
+    "sleep": 1,
+    "form_group": 1,
+    "leave_group": 1
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.263,
+    "infeasible_rate": 0.092
+  },
+  "sample": [
+    "{\n  \"action\": \"eat\",\n  \"reason\": \"hunger is critical (46/100) and food inventory is depleted to 0.\"\n}",
+    "{\n  \"action\": \"gather\",\n  \"resource\": \"food\",\n  \"reason\": \"Need to eat to restore hunger (97) and water (0)\"\n}",
+    "{\n  \"action\": \"gather\",\n  \"resource\": \"food\",\n  \"reason\": \"Need 81 hunger, have 2 food. Need 1 more to be safe.\"\n}"
+  ]
+}

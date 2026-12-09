@@ -1,0 +1,19 @@
+{
+  "question": "PEND-013: does showing the agent its own values and the visible hunger or thirst of people nearby change what the LLM chooses (social actions, transfers) and the validity of its decisions? Pure LLM, gemma4:e4b, 1 day.",
+  "base": "experiments/05a-mode-pure-llm.json",
+  "days": 0,
+  "seeds": [
+    1,
+    5
+  ],
+  "reference": "plain",
+  "variants": {
+    "plain": {
+      "cognition.prompt_inner": false
+    },
+    "inner": {
+      "cognition.prompt_inner": true
+    }
+  },
+  "out": "runs/sweeps/pend013-prompt-inner"
+}

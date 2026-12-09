@@ -1,0 +1,12 @@
+{
+  "question": "PEND-012 final: effect of individual learning on survival with the shipped defaults (expected-SARSA target, 72 h half-life, centred rewards, influence 0.25, place features), against frozen networks and instincts alone.",
+  "base": "experiments/11a-genesis-brain-learning.json",
+  "days": 40,
+  "seeds": [1, 60],
+  "reference": "frozen",
+  "variants": {
+    "frozen": {"brain.learning": false},
+    "learning": {},
+    "instinct": {"brain.enabled": false}
+  }
+}

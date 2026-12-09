@@ -1,0 +1,15 @@
+{
+  "question": "PEND-012 fix: with the future discounted by simulated time (half-life) and only need deaths taught, does learning still cost survival? Half-life 3 h approximates the old per-decision discount.",
+  "base": "experiments/11a-genesis-brain-learning.json",
+  "days": 40,
+  "seeds": [1, 60],
+  "reference": "frozen",
+  "variants": {
+    "frozen": {"brain.learning": false},
+    "hl3": {"brain.half_life_hours": 3.0},
+    "hl12": {"brain.half_life_hours": 12.0},
+    "hl24": {"brain.half_life_hours": 24.0},
+    "hl72": {"brain.half_life_hours": 72.0},
+    "instinct": {"brain.enabled": false}
+  }
+}

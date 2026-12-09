@@ -1,0 +1,43 @@
+{
+  "backend": "llama-server",
+  "model": "Qwen3.5-4B-Q4_K_M",
+  "schema": "dynamic",
+  "requests": 96,
+  "concurrency": 16,
+  "errors": 0,
+  "wall_s": 47.82,
+  "decisions_per_s": 2.01,
+  "latency_ms": {
+    "p50": 7704,
+    "p95": 10237,
+    "p99": 11868
+  },
+  "aggregate_gen_tok_s": 66.4,
+  "aggregate_prompt_tok_s": 644.6,
+  "per_seq_gen_tok_s": 5.7,
+  "avg_prompt_tokens": 321,
+  "avg_gen_tokens": 33.1,
+  "valid_rate": 1.0,
+  "validation": {
+    "ok": 96
+  },
+  "actions": {
+    "drink": 52,
+    "rest": 13,
+    "gather": 12,
+    "accept_trade": 11,
+    "talk": 3,
+    "move_to": 3,
+    "eat": 2
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.395,
+    "infeasible_rate": 0.145
+  },
+  "sample": [
+    "{\"action\": \"rest\", \"reason\": \"fatigue 95\"}",
+    "{\n  \"action\": \"gather\",\n  \"resource\": \"food\",\n  \"reason\": \"hunger\"\n}",
+    "{\"action\": \"drink\", \"reason\": \"Thirst level is critically high at 73, and I recall Bruno sharing water with me,\"}"
+  ]
+}

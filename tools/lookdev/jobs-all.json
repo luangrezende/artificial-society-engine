@@ -1,0 +1,17 @@
+[
+ {"name":"hero","era":1,"time":"afternoon","sel":20},
+ {"name":"time-morning","era":1,"time":"morning"},
+ {"name":"time-dusk","era":1,"time":"dusk"},
+ {"name":"time-night","era":1,"time":"night"},
+ {"name":"w-rain","era":1,"time":"afternoon","weather":"rain"},
+ {"name":"w-snow","era":1,"time":"morning","weather":"snow"},
+ {"name":"w-fog","era":1,"time":"morning","weather":"fog"},
+ {"name":"w-rain-night","era":1,"time":"night","weather":"rain"},
+ {"name":"era0","era":0,"time":"afternoon"},
+ {"name":"era2","era":2,"time":"afternoon"},
+ {"name":"era2-night","era":2,"time":"night"},
+ {"name":"close-era1","era":1,"time":"morning","fw":26,"tx":-15,"tz":-4,"sel":18},
+ {"name":"close-era2","era":2,"time":"afternoon","fw":26,"tx":-15,"tz":-4,"sel":18},
+ {"name":"close-era0","era":0,"time":"dusk","fw":26,"tx":-15,"tz":-4,"sel":18},
+ {"name":"wide","era":1,"time":"afternoon","fw":120,"tx":-2,"tz":-6}
+]

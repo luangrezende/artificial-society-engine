@@ -1,0 +1,26 @@
+{
+  "question": "PEND-009 and PEND-013, Pure LLM (05a, 30 people, 1 day): does the LLM choose give, ask_help, propose_trade or share_info when the prompt shows the agent's own values and others' visible hunger (inner), when the menu says what giving, asking and trading do (hints), at a higher temperature, or with another local model? Validity is tracked alongside.",
+  "base": "experiments/05a-mode-pure-llm.json",
+  "days": 0,
+  "seeds": [
+    1,
+    5
+  ],
+  "reference": "plain",
+  "out": "runs/sweeps/pend013-prompt-inner",
+  "variants": {
+    "plain": {
+      "cognition.prompt_inner": false
+    },
+    "inner": {
+      "cognition.prompt_inner": true
+    },
+    "hints": {
+      "cognition.prompt_social_hints": true
+    },
+    "inner_hints": {
+      "cognition.prompt_inner": true,
+      "cognition.prompt_social_hints": true
+    }
+  }
+}

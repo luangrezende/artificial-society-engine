@@ -1,0 +1,79 @@
+{
+  "features": "baseline cognition, needs, perception, actions, economy, memory; no LLM; no event log",
+  "git": "unknown",
+  "kind": "scale",
+  "rows": [
+    {
+      "agents": 100000,
+      "conservation_ok": true,
+      "decisions_per_tick": 20920.583333333332,
+      "init_ms": 849.8757,
+      "per_agent_us": 8.609638,
+      "rss_delta_mb": 453.28515625,
+      "sim_days_per_hour": 29.037225490781378,
+      "subsystem_ms": {
+        "actions": 477.74766666666665,
+        "cognition": 327.91825,
+        "economy": 0.828525,
+        "memory": 0.0,
+        "needs": 2.8726000000000003,
+        "perception": 50.04404166666668,
+        "persistence": 0.0
+      },
+      "tick_ms": 860.9638,
+      "ticks": 12,
+      "world": 2213
+    },
+    {
+      "agents": 200000,
+      "conservation_ok": true,
+      "decisions_per_tick": 41798.25,
+      "init_ms": 2161.0167,
+      "per_agent_us": 10.052546708333333,
+      "rss_delta_mb": 792.3671875,
+      "sim_days_per_hour": 12.43465995501198,
+      "subsystem_ms": {
+        "actions": 1161.0234666666668,
+        "cognition": 730.2995,
+        "economy": 1.6515666666666666,
+        "memory": 0.0,
+        "needs": 5.990333333333335,
+        "perception": 108.44003333333335,
+        "persistence": 0.0
+      },
+      "tick_ms": 2010.5093416666666,
+      "ticks": 12,
+      "world": 3130
+    },
+    {
+      "agents": 1000000,
+      "conservation_ok": true,
+      "decisions_per_tick": 213582.83333333334,
+      "init_ms": 11914.2583,
+      "per_agent_us": 8.535623833333334,
+      "rss_delta_mb": 2918.75,
+      "sim_days_per_hour": 2.928901330254264,
+      "subsystem_ms": {
+        "actions": 4516.69815,
+        "cognition": 3455.007116666666,
+        "economy": 2.2884333333333333,
+        "memory": 0.0,
+        "needs": 31.552249999999997,
+        "perception": 514.4568833333333,
+        "persistence": 0.0
+      },
+      "tick_ms": 8535.623833333333,
+      "ticks": 6,
+      "world": 4096
+    }
+  ],
+  "system": {
+    "cpu": "AMD Ryzen 7 7800X3D 8-Core Processor",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "logical_cores": 16,
+    "os": "Windows",
+    "ram_gb": 31.15833282470703,
+    "vram_total_mb": 24564.0
+  },
+  "note": "After the initialisation fix (PEND-028): handing civic places to each person stops once that person's place memory is full, instead of offering every well (one per 100 people) to everyone. state_hash unchanged on 05c, 11a, 05c with 2000 and with 20000 people. Before: init 16.1 s at 100k, 84.9 s at 200k, 27.7 min at 1M (bench-scale-observe-fix-2026-12-04.json, bench-observatory.json). No other ase process was running."
+}

@@ -1,0 +1,39 @@
+﻿{
+    "backend":  "llama-server",
+    "model":  "gemma-4-E2B-it-Q4_K_M",
+    "schema":  "dynamic",
+    "requests":  96,
+    "concurrency":  4,
+    "errors":  0,
+    "wall_s":  20.78,
+    "decisions_per_s":  4.62,
+    "latency_ms":  {
+                       "p50":  846,
+                       "p95":  1113,
+                       "p99":  1491
+                   },
+    "aggregate_gen_tok_s":  185.3,
+    "aggregate_prompt_tok_s":  1486.9,
+    "per_seq_gen_tok_s":  55.3,
+    "avg_prompt_tokens":  322,
+    "avg_gen_tokens":  40.1,
+    "valid_rate":  1.0,
+    "validation":  {
+                       "ok":  96
+                   },
+    "actions":  {
+                    "gather":  58,
+                    "explore":  19,
+                    "move_to":  14,
+                    "propose_trade":  4,
+                    "talk":  1
+                },
+    "sample":  [
+                   "{\n  \"action\": \"explore\",\n  \"reason\": \"Need to find food and water.\"\n}",
+                   "{\n  \"action\": \"gather\",\n  \"resource\": \"food\",\n  \"reason\": \"hunger is critical\"\n}",
+                   "{\n  \"action\": \"gather\",\n  \"resource\": \"wood\",\n  \"reason\": \"Need wood for potential building or warmth.\"\n}"
+               ],
+    "device_vram_used_mb_before_load":  3857,
+    "device_vram_used_mb_after_load":  5846,
+    "server_build":  "version: 1.1.1-dev (build 12977, commit 1579b0254)"
+}

@@ -1,0 +1,31 @@
+{
+  "seed": 1,
+  "genesis_lab": {
+    "people": 10,
+    "arm": "learning",
+    "social": true,
+    "perception": 6,
+    "walk": 20,
+    "hidden": 16,
+    "influence": 0.5,
+    "brain_lr": 0.01,
+    "gamma": 0.9,
+    "model_lr": 0.3,
+    "temperature": 0.15,
+    "nature": {
+      "size": 40,
+      "forest": 0.16,
+      "bush": 0.12,
+      "rock": 0.06,
+      "water": 0.06,
+      "piece_spread": 0.08,
+      "regrow_per_hour": 0.04,
+      "season_days": 30,
+      "mean_c": 10.0,
+      "season_c": 8.0,
+      "day_c": 6.0,
+      "wetness": 0.35,
+      "persistence": 0.65
+    }
+  }
+}

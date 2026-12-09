@@ -1,0 +1,13 @@
+{
+  "question": "PEND-012 over generations: GENESIS for 120 days (several generations at one year per day). Does learning's effect on survival change with a longer horizon?",
+  "base": "experiments/11a-genesis-brain-learning.json",
+  "days": 120,
+  "seeds": [1, 60],
+  "reference": "frozen",
+  "variants": {
+    "frozen": {"brain.learning": false},
+    "personal_hl72_inf025": {"brain.half_life_hours": 72.0, "brain.influence": 0.25},
+    "survival_hl72_inf025": {"brain.half_life_hours": 72.0, "brain.influence": 0.25, "brain.survival_reward_only": true},
+    "instinct": {"brain.enabled": false}
+  }
+}

@@ -1,0 +1,420 @@
+{
+  "kind": "pend031-ab",
+  "question": "Do storehouses that grow with the village (one per 500 people, nearest finished storehouse for Deposit, nearest holding the resource for Take) keep the per-person action cost flat to 1M, and what happens to survival?",
+  "before": "shared src after PEND-029 with one storehouse and the first finished storehouse for everything (scratch copy, revert-031.py)",
+  "after": "kResidentsPerStorehouse = 500 in generate_world; World::storehouses() index; storehouse_pos(s, from, holding); per-place storehouse contents in the observation; villagers know the two storehouses nearest home",
+  "state_hash_unchanged": {
+    "05c": "2d7a2acec24e768e",
+    "11a": "152af5f1fcd0aeb9",
+    "05c --population 500": "2b22aadd7286e4e8"
+  },
+  "state_hash_changed": "05c --population 2000 and larger (more than one storehouse)",
+  "survival": {
+    "command": "ase run --config experiments/05c-mode-baseline.json --days D --population P --seed 1..5 --quiet",
+    "3000_6d": {
+      "before": [
+        {
+          "alive": 1511,
+          "deaths": 1491,
+          "actions_failed": 56676
+        },
+        {
+          "alive": 1549,
+          "deaths": 1458,
+          "actions_failed": 61524
+        },
+        {
+          "alive": 1540,
+          "deaths": 1463,
+          "actions_failed": 58265
+        },
+        {
+          "alive": 1551,
+          "deaths": 1458,
+          "actions_failed": 43904
+        },
+        {
+          "alive": 1437,
+          "deaths": 1566,
+          "actions_failed": 73804
+        }
+      ],
+      "after": [
+        {
+          "alive": 1369,
+          "deaths": 1633,
+          "actions_failed": 42126
+        },
+        {
+          "alive": 1283,
+          "deaths": 1721,
+          "actions_failed": 43043
+        },
+        {
+          "alive": 1283,
+          "deaths": 1722,
+          "actions_failed": 45870
+        },
+        {
+          "alive": 1214,
+          "deaths": 1790,
+          "actions_failed": 28799
+        },
+        {
+          "alive": 1335,
+          "deaths": 1665,
+          "actions_failed": 48792
+        }
+      ],
+      "alive_diff": "-220.8 +- 96.4 (n=5) [-142, -266, -257, -337, -102]",
+      "actions_failed_diff": "-17108.6 +- 4927.6 (n=5) [-14550, -18481, -12395, -15105, -25012]"
+    },
+    "3000_10d": {
+      "before": [
+        {
+          "alive": 663,
+          "deaths": 2339,
+          "actions_failed": 66296
+        },
+        {
+          "alive": 628,
+          "deaths": 2383,
+          "actions_failed": 71343
+        },
+        {
+          "alive": 624,
+          "deaths": 2382,
+          "actions_failed": 67291
+        },
+        {
+          "alive": 583,
+          "deaths": 2426,
+          "actions_failed": 50835
+        },
+        {
+          "alive": 714,
+          "deaths": 2291,
+          "actions_failed": 86306
+        }
+      ],
+      "after": [
+        {
+          "alive": 776,
+          "deaths": 2230,
+          "actions_failed": 51320
+        },
+        {
+          "alive": 790,
+          "deaths": 2217,
+          "actions_failed": 51893
+        },
+        {
+          "alive": 793,
+          "deaths": 2213,
+          "actions_failed": 55389
+        },
+        {
+          "alive": 676,
+          "deaths": 2331,
+          "actions_failed": 35105
+        },
+        {
+          "alive": 798,
+          "deaths": 2204,
+          "actions_failed": 59418
+        }
+      ],
+      "alive_diff": "+124.2 +- 39.2 (n=5) [113, 162, 169, 93, 84]",
+      "actions_failed_diff": "-17789.2 +- 5752.4 (n=5) [-14976, -19450, -11902, -15730, -26888]"
+    },
+    "1000_6d": {
+      "before": [
+        {
+          "alive": 857,
+          "deaths": 149,
+          "actions_failed": 9054
+        },
+        {
+          "alive": 853,
+          "deaths": 152,
+          "actions_failed": 7266
+        },
+        {
+          "alive": 828,
+          "deaths": 185,
+          "actions_failed": 7980
+        },
+        {
+          "alive": 950,
+          "deaths": 62,
+          "actions_failed": 8312
+        },
+        {
+          "alive": 832,
+          "deaths": 172,
+          "actions_failed": 7628
+        }
+      ],
+      "after": [
+        {
+          "alive": 836,
+          "deaths": 173,
+          "actions_failed": 7047
+        },
+        {
+          "alive": 858,
+          "deaths": 159,
+          "actions_failed": 6474
+        },
+        {
+          "alive": 789,
+          "deaths": 229,
+          "actions_failed": 6339
+        },
+        {
+          "alive": 924,
+          "deaths": 101,
+          "actions_failed": 7236
+        },
+        {
+          "alive": 811,
+          "deaths": 200,
+          "actions_failed": 6096
+        }
+      ],
+      "alive_diff": "-20.4 +- 16.0 (n=5) [-21, 5, -39, -26, -21]",
+      "actions_failed_diff": "-1409.6 +- 479.1 (n=5) [-2007, -792, -1641, -1076, -1532]"
+    }
+  },
+  "famine_trajectory_seed1": {
+    "3000_10d_before": [
+      {
+        "day": 0,
+        "alive": 3000,
+        "food_land": 9090,
+        "food_stored": 9000,
+        "food_carried": 5978
+      },
+      {
+        "day": 1,
+        "alive": 3000,
+        "food_land": 8682,
+        "food_stored": 6386,
+        "food_carried": 3462
+      },
+      {
+        "day": 2,
+        "alive": 2952,
+        "food_land": 7337,
+        "food_stored": 859,
+        "food_carried": 3476
+      },
+      {
+        "day": 3,
+        "alive": 2816,
+        "food_land": 5223,
+        "food_stored": 28,
+        "food_carried": 1688
+      },
+      {
+        "day": 4,
+        "alive": 2613,
+        "food_land": 2824,
+        "food_stored": 35,
+        "food_carried": 1292
+      },
+      {
+        "day": 5,
+        "alive": 1889,
+        "food_land": 1154,
+        "food_stored": 36,
+        "food_carried": 1101
+      },
+      {
+        "day": 6,
+        "alive": 1508,
+        "food_land": 298,
+        "food_stored": 42,
+        "food_carried": 829
+      },
+      {
+        "day": 7,
+        "alive": 1281,
+        "food_land": 252,
+        "food_stored": 46,
+        "food_carried": 449
+      },
+      {
+        "day": 8,
+        "alive": 1046,
+        "food_land": 366,
+        "food_stored": 46,
+        "food_carried": 460
+      },
+      {
+        "day": 9,
+        "alive": 803,
+        "food_land": 590,
+        "food_stored": 48,
+        "food_carried": 527
+      }
+    ],
+    "3000_10d_after": [
+      {
+        "day": 0,
+        "alive": 3000,
+        "food_land": 9090,
+        "food_stored": 9000,
+        "food_carried": 5978
+      },
+      {
+        "day": 1,
+        "alive": 3000,
+        "food_land": 8720,
+        "food_stored": 6269,
+        "food_carried": 3471
+      },
+      {
+        "day": 2,
+        "alive": 2993,
+        "food_land": 7600,
+        "food_stored": 829,
+        "food_carried": 3235
+      },
+      {
+        "day": 3,
+        "alive": 2935,
+        "food_land": 5746,
+        "food_stored": 5,
+        "food_carried": 1359
+      },
+      {
+        "day": 4,
+        "alive": 2663,
+        "food_land": 3598,
+        "food_stored": 7,
+        "food_carried": 1046
+      },
+      {
+        "day": 5,
+        "alive": 1715,
+        "food_land": 1935,
+        "food_stored": 17,
+        "food_carried": 1041
+      },
+      {
+        "day": 6,
+        "alive": 1367,
+        "food_land": 873,
+        "food_stored": 23,
+        "food_carried": 971
+      },
+      {
+        "day": 7,
+        "alive": 1175,
+        "food_land": 433,
+        "food_stored": 26,
+        "food_carried": 770
+      },
+      {
+        "day": 8,
+        "alive": 1035,
+        "food_land": 266,
+        "food_stored": 28,
+        "food_carried": 623
+      },
+      {
+        "day": 9,
+        "alive": 877,
+        "food_land": 318,
+        "food_stored": 28,
+        "food_carried": 519
+      }
+    ],
+    "1000_6d_after": [
+      {
+        "day": 0,
+        "alive": 1000,
+        "food_land": 7550,
+        "food_stored": 3000,
+        "food_carried": 1972
+      },
+      {
+        "day": 1,
+        "alive": 1000,
+        "food_land": 7001,
+        "food_stored": 2150,
+        "food_carried": 1347
+      },
+      {
+        "day": 2,
+        "alive": 1000,
+        "food_land": 6350,
+        "food_stored": 611,
+        "food_carried": 1378
+      },
+      {
+        "day": 3,
+        "alive": 1001,
+        "food_land": 5614,
+        "food_stored": 0,
+        "food_carried": 908
+      },
+      {
+        "day": 4,
+        "alive": 1000,
+        "food_land": 4655,
+        "food_stored": 0,
+        "food_carried": 669
+      },
+      {
+        "day": 5,
+        "alive": 945,
+        "food_land": 3857,
+        "food_stored": 1,
+        "food_carried": 661
+      }
+    ]
+  },
+  "bench_scale": {
+    "before_1m": "see pend029-memory-ab-2026-12-05.json bench_scale_1m.after (tick 29.7 s, actions 24.5 s)",
+    "after": [
+      {
+        "agents": 100000,
+        "init_ms": 923.1191,
+        "tick_ms": 1013.3116249999999,
+        "subsystem_ms": {
+          "actions": 556.1555583333333,
+          "cognition": 398.980175,
+          "economy": 0.5597916666666667,
+          "memory": 0.0,
+          "needs": 3.268058333333333,
+          "perception": 52.69150833333333,
+          "persistence": 0.0
+        }
+      },
+      {
+        "agents": 1000000,
+        "init_ms": 11201.393,
+        "tick_ms": 12876.69895,
+        "subsystem_ms": {
+          "actions": 6439.428100000001,
+          "cognition": 5858.168716666667,
+          "economy": 2.603616666666667,
+          "memory": 0.0,
+          "needs": 34.840316666666666,
+          "perception": 524.9041666666666,
+          "persistence": 0.0
+        }
+      }
+    ]
+  },
+  "note": "Other sessions ran ase with an LLM in parallel; behaviour metrics are deterministic per seed, timings are contended.",
+  "tests": [
+    "Simulation.InABigVillagePeopleKnowTheWellsAndStorehousesNearestHomeAndStillLearnResources",
+    "Simulation.BigVillageGetsAStockedStorehouseForEveryFiveHundredPeople",
+    "Simulation.DepositAndTakeUseTheNearestFinishedStorehouse",
+    "Simulation.TakeWalksOnToTheNearestStorehouseThatStillHasIt",
+    "Snapshot.LoadedWorldFindsItsOwnStorehouses"
+  ]
+}

@@ -1,0 +1,2948 @@
+{
+  "config": {
+    "brain": {
+      "action_heads": false,
+      "average_reward": true,
+      "enabled": false,
+      "half_life_hours": 72.0,
+      "hidden": 16,
+      "history_days": 30,
+      "homeostatic": 1.0,
+      "influence": 0.25,
+      "init_scale": 1.0,
+      "learning": true,
+      "max_target": false,
+      "replay": 4,
+      "survival_reward_only": false,
+      "td_clip": 2.0,
+      "teaching": 1.0,
+      "vicarious": 1.0,
+      "weight_clip": 8.0
+    },
+    "cognition": {
+      "inference": {
+        "backend": "ollama",
+        "context_tokens": 2048,
+        "keep_alive": "5m",
+        "max_output_tokens": 96,
+        "max_retries": 1,
+        "model": "gemma4:e4b",
+        "slots": 2,
+        "temperature": 0.699999988079071,
+        "timeout_ms": 60000,
+        "url": "http://127.0.0.1:11434"
+      },
+      "max_decision_lag_ticks": 3,
+      "max_queue": 512,
+      "memory_items": 5,
+      "mode": "baseline",
+      "persistent_memory": true,
+      "prompt_format_line": false,
+      "prompt_inner": false,
+      "prompt_social_hints": false,
+      "saturation": "slow_time",
+      "utility": {
+        "noise": 0.0,
+        "sampling": "softmax",
+        "strategy_weight": 0.0
+      }
+    },
+    "communication": {
+      "hearing_radius": 3,
+      "max_messages_per_day": 16,
+      "mode": "free"
+    },
+    "genetics": {
+      "mutation": 0.10000000149011612
+    },
+    "life": {
+      "days_per_year": 1.0,
+      "fertility": 0.3499999940395355,
+      "household_cap": 8
+    },
+    "modern": {
+      "audit": 0.20000000298023224,
+      "benefit": 0,
+      "brick_price": 3,
+      "campaign_years": 1.0,
+      "clothes_price": 60,
+      "commerce": false,
+      "conversion": 0.019999999552965164,
+      "coop_reserve_pct": 20,
+      "cooperatives": false,
+      "corruption": true,
+      "culture_anchor": 0.05000000074505806,
+      "departure": 0.5,
+      "diffusion": 0.019999999552965164,
+      "disease": true,
+      "disease_arrival": 0.03999999910593033,
+      "disease_contact": 0.11999999731779099,
+      "disease_damage": 14.0,
+      "disease_household": 0.15000000596046448,
+      "disease_immunity_days": 30,
+      "disease_recovery": 0.2199999988079071,
+      "dividend_share": 0.5,
+      "evict_after_days": 3,
+      "faith_switch": 0.014999999664723873,
+      "first_election_years": 1.0,
+      "food_price": 12,
+      "fuel": 10,
+      "fund_return": 0.029999999329447746,
+      "fund_tax_share": 0.5,
+      "graft_rate": 0.20000000298023224,
+      "graft_share": 0.009999999776482582,
+      "guarantee_wage": 60,
+      "household_price": 90,
+      "housing": true,
+      "infant_death": 0.012500000186264515,
+      "informal_detection": 0.10000000149011612,
+      "informal_fine_days": 5,
+      "informal_legal": true,
+      "inheritance_cap": 0,
+      "innovation": true,
+      "invest_rate": 0.30000001192092896,
+      "invest_share": 0.10000000149011612,
+      "invest_step": 0.05000000074505806,
+      "invest_success_max": 0.5,
+      "job_guarantee": false,
+      "law_vote_years": 0.5,
+      "learning_ratio": 0.8500000238418579,
+      "markup_pct": 67,
+      "material_import_pct": 140,
+      "material_markup_pct": 20,
+      "mayor_salary": 120,
+      "partner_arrival": 0.10000000149011612,
+      "pay_band": 0.0,
+      "pension": 70,
+      "plan_margin_pct": 0,
+      "plan_review_years": 1.0,
+      "price_rule": "market",
+      "production": true,
+      "public_after": 5,
+      "public_fund": false,
+      "public_markets": false,
+      "regime": "market",
+      "regime_locked": false,
+      "rent_payback_days": 20,
+      "rich_count": 0,
+      "rich_money": 0,
+      "shop_wage": 90,
+      "social_housing": false,
+      "social_rent_pct": 25,
+      "start_money": -1,
+      "start_treasury": 20000,
+      "stone_price": 10,
+      "tax_brackets": false,
+      "tax_pct": 15,
+      "term_years": 4.0,
+      "transfer_per_capita": 40,
+      "utilities": 15,
+      "water_price": 3,
+      "whistle": 0.019999999552965164,
+      "wholesale_pct": 60,
+      "wood_price": 8
+    },
+    "motivation": {
+      "body_weight": 0.0,
+      "history_days": 30,
+      "initial_bias": {},
+      "max_daily_change": 0.029999999329447746,
+      "max_weight": 1.0,
+      "min_weight": 0.05000000074505806,
+      "relax_rate": 0.05000000074505806,
+      "salience_rate": 0.03999999910593033,
+      "social_rate": 0.05000000074505806,
+      "upbringing_rate": 0.07999999821186066
+    },
+    "name": "16g-commerce",
+    "output_dir": "C:/Users/Administrator/Desktop/personal-ecosystem/artificial-society-engine/docs/reports/data/growing-city-phase3/cost/off-4",
+    "personality": "diverse",
+    "population": 250,
+    "psyche": {
+      "aversive_days": 3,
+      "aversive_stop_fraction": 0.0,
+      "belief_weight": 0.0,
+      "bias_scale": 0.30000001192092896,
+      "curiosity": true,
+      "curiosity_gain": 0.6000000238418579,
+      "enabled": false,
+      "goals": true,
+      "hypotheses": true,
+      "imagination": true,
+      "learning_rate": 0.15000000596046448,
+      "metacognition": true,
+      "min_experiences": 4,
+      "reflection": false,
+      "reflection_max_tokens": 320,
+      "reflection_model": "",
+      "reflection_prompt": "facts",
+      "reflection_temperature": 0.800000011920929,
+      "reflections_per_day": 3,
+      "self_model": true,
+      "theory_of_mind": true,
+      "workspace": false,
+      "world_model": true
+    },
+    "seed": 4,
+    "simulation": {
+      "autosave_every_days": 0,
+      "duration_days": 40,
+      "ticks_per_second": 0.0
+    },
+    "twins": false,
+    "world": {
+      "height": 96,
+      "houses_per_agent": 0.25,
+      "initial_resources": "normal",
+      "law_change_day": 0,
+      "law_change_resource": "",
+      "scenario": "modern_village",
+      "street_plots": false,
+      "unequal_distribution": false,
+      "width": 96
+    }
+  },
+  "conservation_ok": true,
+  "engine_version": "0.1.0",
+  "final_tick": 5760,
+  "git": "unknown",
+  "metrics": {
+    "alive": 604,
+    "cognition": {
+      "applied": 328721,
+      "awaiting": 0,
+      "failures": 0,
+      "fallback": 0,
+      "gen_tokens": 0,
+      "in_flight": 0,
+      "invalid": 1154,
+      "latency_ms": {
+        "count": 0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0
+      },
+      "llm": 0,
+      "max_concurrent": 0,
+      "neural": 0,
+      "parse_failures": 0,
+      "prompt_tokens": 0,
+      "queue_ms": {
+        "p50": 0.0,
+        "p95": 0.0
+      },
+      "queued": 0,
+      "retries": 0,
+      "utility": 329875,
+      "valid_rate": 0.9965017051913604
+    },
+    "conception_gate": {
+      "enough_children": 1258,
+      "house_full": 44,
+      "hungry": 316,
+      "lives_apart": 0,
+      "no_food_at_home": 6,
+      "no_partner": 1127,
+      "ok": 913,
+      "pregnant": 0
+    },
+    "counters": {
+      "actions_completed": 291369,
+      "actions_failed": 37797,
+      "births": 307,
+      "buildings_built": 134,
+      "deaths": 126,
+      "decisions_invalid": 1154,
+      "discoveries": 239406,
+      "gifts": 16,
+      "group_joins": 677,
+      "group_leaves": 0,
+      "groups_formed": 28,
+      "help_given": 14,
+      "help_refused": 10,
+      "help_requested": 38,
+      "infant_deaths": 6,
+      "info_shared": 526,
+      "old_age_deaths": 120,
+      "pair_bonds": 177,
+      "places_learned_from_others": 456,
+      "talks": 18769,
+      "trades_accepted": 45,
+      "trades_expired": 38,
+      "trades_proposed": 94,
+      "trades_rejected": 18
+    },
+    "day": 40,
+    "friendships": 2353,
+    "groups": 27,
+    "halted": "",
+    "hostilities": 0,
+    "houses": 245,
+    "mind": {
+      "actions_begun": {
+        "accept_trade": 66,
+        "ask_help": 39,
+        "build": 8001,
+        "build_road": 89,
+        "buy": 27899,
+        "call": 368,
+        "deposit": 3287,
+        "drink": 50438,
+        "eat": 38680,
+        "explore": 13047,
+        "form_group": 28,
+        "gather": 14438,
+        "give": 16,
+        "idle": 1318,
+        "join_group": 679,
+        "leisure": 17752,
+        "move_to": 2436,
+        "pair_up": 3,
+        "plant": 104,
+        "propose_law": 8,
+        "propose_trade": 97,
+        "reject_trade": 28,
+        "rest": 485,
+        "run_for_office": 68,
+        "sell": 46708,
+        "share_info": 538,
+        "sleep": 44748,
+        "study": 10590,
+        "take": 1889,
+        "talk": 18693,
+        "vote": 3111,
+        "vote_law": 2461,
+        "work": 21463,
+        "worship": 300
+      },
+      "brain": {
+        "enabled": false,
+        "learning": true
+      },
+      "drives": {
+        "achievement": {
+          "mean": 0.5041961377696288,
+          "sd": 0.14211646293328856,
+          "set_point_mean": 0.5020147385877489
+        },
+        "altruism": {
+          "mean": 0.307691628872016,
+          "sd": 0.12936084550901372,
+          "set_point_mean": 0.5025934646066451
+        },
+        "belonging": {
+          "mean": 0.49342388048496666,
+          "sd": 0.15506513136204061,
+          "set_point_mean": 0.5023042789555543
+        },
+        "comfort": {
+          "mean": 0.635992423649754,
+          "sd": 0.20286414179146825,
+          "set_point_mean": 0.5051949016552493
+        },
+        "family": {
+          "mean": 0.31506798077769427,
+          "sd": 0.11868916413291103,
+          "set_point_mean": 0.5039633555424134
+        },
+        "knowledge": {
+          "mean": 0.3437044426231392,
+          "sd": 0.14780257117477388,
+          "set_point_mean": 0.49179694207002783
+        },
+        "survival": {
+          "mean": 0.8661874741414525,
+          "sd": 0.18501804430681731,
+          "set_point_mean": 0.4925112925124484
+        },
+        "wealth": {
+          "mean": 0.5240521957690747,
+          "sd": 0.14476280680484435,
+          "set_point_mean": 0.49962105999225814
+        }
+      },
+      "genome": {
+        "born": {
+          "exploration": 0.07980169852170182,
+          "learning_rate": 0.030369905403023433,
+          "learning_trust": 0.5043357600994918,
+          "n": 307.0,
+          "plasticity": 0.5084947017582697,
+          "reward_sensitivity": 0.9975414062555916
+        },
+        "founders": {
+          "exploration": 0.07996846074567121,
+          "learning_rate": 0.030370017724002107,
+          "learning_trust": 0.5022361439115861,
+          "n": 425.0,
+          "plasticity": 0.5045662463412566,
+          "reward_sensitivity": 1.0016631878123563
+        },
+        "living": {
+          "exploration": 0.07990311216933048,
+          "learning_rate": 0.030378369395528605,
+          "learning_trust": 0.5015779241228735,
+          "n": 604.0,
+          "plasticity": 0.5075265295458156,
+          "reward_sensitivity": 0.9982001276205708
+        }
+      },
+      "mean_abs_off_set_point": 1.2156917221955215,
+      "survival": {
+        "founder_mean_days_lived": 34.98117647058824,
+        "founders": 425,
+        "need_deaths": 6,
+        "person_days": 20253.75
+      }
+    },
+    "modern": {
+      "benefit": 100,
+      "commerce": {
+        "adults": {
+          "ambition_mean": 0.48741935413851534,
+          "count": 465,
+          "extraversion_mean": 0.4944946234825478
+        },
+        "businesses": [],
+        "goods": {
+          "bread": {
+            "carried": 0,
+            "consumed": 0,
+            "imported": 0,
+            "made": 0,
+            "on_shelves": 0,
+            "sold": 0,
+            "written_off": 0
+          },
+          "clothes": {
+            "carried": 0,
+            "consumed": 0,
+            "imported": 0,
+            "made": 0,
+            "on_shelves": 0,
+            "sold": 0,
+            "written_off": 0
+          },
+          "household": {
+            "carried": 0,
+            "consumed": 0,
+            "imported": 0,
+            "made": 0,
+            "on_shelves": 0,
+            "sold": 0,
+            "written_off": 0
+          },
+          "meal": {
+            "carried": 0,
+            "consumed": 0,
+            "imported": 0,
+            "made": 0,
+            "on_shelves": 0,
+            "sold": 0,
+            "written_off": 0
+          }
+        },
+        "goods_ok": true,
+        "kinds": {
+          "bakery": {
+            "closed": 0,
+            "open": 0,
+            "opened": 0
+          },
+          "restaurant": {
+            "closed": 0,
+            "open": 0,
+            "opened": 0
+          },
+          "shop": {
+            "closed": 0,
+            "open": 0,
+            "opened": 0
+          }
+        },
+        "on": false,
+        "top10_share": 0.5611393601033732
+      },
+      "conversions": 98,
+      "counters": {
+        "ballots": 3111,
+        "benefits": 701260,
+        "calls": 348,
+        "candidacies": 40,
+        "doctor_visits": 0,
+        "elections": 10,
+        "exports": 496230,
+        "imports": 461090,
+        "items_bought": 47,
+        "jobs_taken": 16301,
+        "law_ballots": 2459,
+        "laws_passed": 5,
+        "laws_proposed": 8,
+        "leisure": 17735,
+        "pensions": 95550,
+        "purchases": 27454,
+        "restocks": 79,
+        "sales": 7012,
+        "shifts": 21463,
+        "shifts_unpaid": 16,
+        "study": 10589,
+        "taxes": 80931,
+        "wages_paid": 546851,
+        "worship": 300
+      },
+      "culture": {
+        "collectivism": {
+          "mean": 0.5001532523121858,
+          "sd": 0.13369714172666314
+        },
+        "religiosity": {
+          "mean": 0.6053156935862752,
+          "sd": 0.14034377740639503
+        },
+        "technology": {
+          "mean": 0.7456147217296607,
+          "sd": 0.10813513750544047
+        },
+        "tradition": {
+          "mean": 0.49568692098883604,
+          "sd": 0.11136981398297069
+        }
+      },
+      "departures": 2,
+      "devices": {
+        "car": 1,
+        "computer": 99,
+        "phone": 294
+      },
+      "disease": {
+        "cases": 0,
+        "deaths": 6,
+        "recoveries": 0,
+        "sick": 0,
+        "treated": 0
+      },
+      "economy": {
+        "corruption": {
+          "cases": 1,
+          "detected": 0,
+          "diverted": 1200,
+          "never_found": 1,
+          "on": true,
+          "open": 0,
+          "recovered": 0,
+          "removals": 0
+        },
+        "days": [
+          {
+            "day": 0,
+            "diverted": 0,
+            "farm_mean": 1.0,
+            "informal_sales": 0,
+            "informal_value": 0,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 0.0,
+            "stockout_districts": 0
+          },
+          {
+            "day": 1,
+            "diverted": 0,
+            "farm_mean": 1.4007880687713623,
+            "informal_sales": 291,
+            "informal_value": 4618,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 0.0,
+            "stockout_districts": 0
+          },
+          {
+            "day": 2,
+            "diverted": 0,
+            "farm_mean": 1.4529201984405518,
+            "informal_sales": 794,
+            "informal_value": 13728,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 0.0,
+            "stockout_districts": 0
+          },
+          {
+            "day": 3,
+            "diverted": 0,
+            "farm_mean": 1.4913833141326904,
+            "informal_sales": 1199,
+            "informal_value": 21502,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 0.0,
+            "stockout_districts": 0
+          },
+          {
+            "day": 4,
+            "diverted": 0,
+            "farm_mean": 1.5,
+            "informal_sales": 1663,
+            "informal_value": 30827,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 0.0,
+            "stockout_districts": 0
+          },
+          {
+            "day": 5,
+            "diverted": 0,
+            "farm_mean": 1.5,
+            "informal_sales": 2061,
+            "informal_value": 38212,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 0.0,
+            "stockout_districts": 0
+          },
+          {
+            "day": 6,
+            "diverted": 0,
+            "farm_mean": 1.5,
+            "informal_sales": 2395,
+            "informal_value": 44433,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 0.0,
+            "stockout_districts": 0
+          },
+          {
+            "day": 7,
+            "diverted": 0,
+            "farm_mean": 1.5,
+            "informal_sales": 2697,
+            "informal_value": 49836,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.5,
+            "stockout_districts": 0
+          },
+          {
+            "day": 8,
+            "diverted": 0,
+            "farm_mean": 1.5,
+            "informal_sales": 2931,
+            "informal_value": 53282,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.5,
+            "stockout_districts": 0
+          },
+          {
+            "day": 9,
+            "diverted": 0,
+            "farm_mean": 1.5,
+            "informal_sales": 3195,
+            "informal_value": 57689,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.5,
+            "stockout_districts": 0
+          },
+          {
+            "day": 10,
+            "diverted": 0,
+            "farm_mean": 1.5,
+            "informal_sales": 3420,
+            "informal_value": 61287,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.4260327816009521,
+            "stockout_districts": 0
+          },
+          {
+            "day": 11,
+            "diverted": 0,
+            "farm_mean": 1.5,
+            "informal_sales": 3787,
+            "informal_value": 67415,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.4869425296783447,
+            "stockout_districts": 0
+          },
+          {
+            "day": 12,
+            "diverted": 0,
+            "farm_mean": 1.5,
+            "informal_sales": 4059,
+            "informal_value": 72243,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.4872037172317505,
+            "stockout_districts": 0
+          },
+          {
+            "day": 13,
+            "diverted": 0,
+            "farm_mean": 1.5,
+            "informal_sales": 4280,
+            "informal_value": 75381,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.487459659576416,
+            "stockout_districts": 0
+          },
+          {
+            "day": 14,
+            "diverted": 0,
+            "farm_mean": 1.5,
+            "informal_sales": 4547,
+            "informal_value": 80512,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.4828816652297974,
+            "stockout_districts": 0
+          },
+          {
+            "day": 15,
+            "diverted": 0,
+            "farm_mean": 1.5,
+            "informal_sales": 4723,
+            "informal_value": 83364,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.4868797063827515,
+            "stockout_districts": 0
+          },
+          {
+            "day": 16,
+            "diverted": 0,
+            "farm_mean": 1.5,
+            "informal_sales": 4857,
+            "informal_value": 85190,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.4421164989471436,
+            "stockout_districts": 0
+          },
+          {
+            "day": 17,
+            "diverted": 0,
+            "farm_mean": 1.5,
+            "informal_sales": 5114,
+            "informal_value": 89102,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.4828945398330688,
+            "stockout_districts": 0
+          },
+          {
+            "day": 18,
+            "diverted": 0,
+            "farm_mean": 1.5,
+            "informal_sales": 5467,
+            "informal_value": 95685,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.4335891008377075,
+            "stockout_districts": 0
+          },
+          {
+            "day": 19,
+            "diverted": 0,
+            "farm_mean": 1.5,
+            "informal_sales": 5674,
+            "informal_value": 98988,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.4742016792297363,
+            "stockout_districts": 0
+          },
+          {
+            "day": 20,
+            "diverted": 0,
+            "farm_mean": 1.5,
+            "informal_sales": 5862,
+            "informal_value": 101919,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.443676471710205,
+            "stockout_districts": 0
+          },
+          {
+            "day": 21,
+            "diverted": 0,
+            "farm_mean": 1.5,
+            "informal_sales": 6073,
+            "informal_value": 105151,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.4741401672363281,
+            "stockout_districts": 0
+          },
+          {
+            "day": 22,
+            "diverted": 0,
+            "farm_mean": 1.5,
+            "informal_sales": 6327,
+            "informal_value": 109146,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.4741533994674683,
+            "stockout_districts": 0
+          },
+          {
+            "day": 23,
+            "diverted": 0,
+            "farm_mean": 1.5,
+            "informal_sales": 6492,
+            "informal_value": 112048,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.4741662740707397,
+            "stockout_districts": 0
+          },
+          {
+            "day": 24,
+            "diverted": 0,
+            "farm_mean": 1.5,
+            "informal_sales": 6737,
+            "informal_value": 116465,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.3746182918548584,
+            "stockout_districts": 0
+          },
+          {
+            "day": 25,
+            "diverted": 0,
+            "farm_mean": 1.5,
+            "informal_sales": 6976,
+            "informal_value": 119727,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.3298587799072266,
+            "stockout_districts": 0
+          },
+          {
+            "day": 26,
+            "diverted": 0,
+            "farm_mean": 1.5,
+            "informal_sales": 7185,
+            "informal_value": 122737,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.2581642866134644,
+            "stockout_districts": 0
+          },
+          {
+            "day": 27,
+            "diverted": 0,
+            "farm_mean": 1.5,
+            "informal_sales": 7354,
+            "informal_value": 124781,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.2624086141586304,
+            "stockout_districts": 0
+          },
+          {
+            "day": 28,
+            "diverted": 1200,
+            "farm_mean": 1.5,
+            "informal_sales": 7640,
+            "informal_value": 129492,
+            "investments_won": 0,
+            "open_cases": 1,
+            "productivity_mean": 1.2157402038574219,
+            "stockout_districts": 0
+          },
+          {
+            "day": 29,
+            "diverted": 1200,
+            "farm_mean": 1.5,
+            "informal_sales": 7966,
+            "informal_value": 136079,
+            "investments_won": 0,
+            "open_cases": 1,
+            "productivity_mean": 1.2732738256454468,
+            "stockout_districts": 0
+          },
+          {
+            "day": 30,
+            "diverted": 1200,
+            "farm_mean": 1.5,
+            "informal_sales": 8143,
+            "informal_value": 138851,
+            "investments_won": 0,
+            "open_cases": 1,
+            "productivity_mean": 1.4732239246368408,
+            "stockout_districts": 0
+          },
+          {
+            "day": 31,
+            "diverted": 1200,
+            "farm_mean": 1.5,
+            "informal_sales": 8329,
+            "informal_value": 140983,
+            "investments_won": 0,
+            "open_cases": 1,
+            "productivity_mean": 1.4732239246368408,
+            "stockout_districts": 0
+          },
+          {
+            "day": 32,
+            "diverted": 1200,
+            "farm_mean": 1.5,
+            "informal_sales": 8583,
+            "informal_value": 145579,
+            "investments_won": 0,
+            "open_cases": 1,
+            "productivity_mean": 1.4732239246368408,
+            "stockout_districts": 0
+          },
+          {
+            "day": 33,
+            "diverted": 1200,
+            "farm_mean": 1.5,
+            "informal_sales": 8895,
+            "informal_value": 149570,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.4732239246368408,
+            "stockout_districts": 0
+          },
+          {
+            "day": 34,
+            "diverted": 1200,
+            "farm_mean": 1.5,
+            "informal_sales": 9204,
+            "informal_value": 155178,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.4732239246368408,
+            "stockout_districts": 0
+          },
+          {
+            "day": 35,
+            "diverted": 1200,
+            "farm_mean": 1.5,
+            "informal_sales": 9611,
+            "informal_value": 162199,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.4732239246368408,
+            "stockout_districts": 0
+          },
+          {
+            "day": 36,
+            "diverted": 1200,
+            "farm_mean": 1.5,
+            "informal_sales": 9973,
+            "informal_value": 168880,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.4732239246368408,
+            "stockout_districts": 0
+          },
+          {
+            "day": 37,
+            "diverted": 1200,
+            "farm_mean": 1.5,
+            "informal_sales": 10262,
+            "informal_value": 171829,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.4732239246368408,
+            "stockout_districts": 0
+          },
+          {
+            "day": 38,
+            "diverted": 1200,
+            "farm_mean": 1.5,
+            "informal_sales": 10552,
+            "informal_value": 175552,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 1.4732239246368408,
+            "stockout_districts": 0
+          },
+          {
+            "day": 39,
+            "diverted": 1200,
+            "farm_mean": 1.5,
+            "informal_sales": 11006,
+            "informal_value": 184167,
+            "investments_won": 0,
+            "open_cases": 0,
+            "productivity_mean": 0.0,
+            "stockout_districts": 0
+          }
+        ],
+        "districts": [
+          {
+            "food_price": 13,
+            "short_units": 13920,
+            "stockout_days": 0,
+            "water_price": 4
+          }
+        ],
+        "informal": {
+          "fines": 0,
+          "food": {
+            "premium": 0.2864957168726132,
+            "units": 8382,
+            "value": 137116
+          },
+          "legal": true,
+          "sales": 11271,
+          "water": {
+            "premium": 0.38633812457221084,
+            "units": 10605,
+            "value": 50636
+          }
+        },
+        "price_rule": "market",
+        "productivity": {
+          "by_kind": {
+            "brickworks": {
+              "max": 0.0,
+              "mean": 0.0,
+              "open": 0
+            },
+            "quarry": {
+              "max": 0.0,
+              "mean": 0.0,
+              "open": 0
+            },
+            "sawmill": {
+              "max": 0.0,
+              "mean": 0.0,
+              "open": 0
+            }
+          },
+          "farms": [
+            1.5
+          ],
+          "frontier": 1.5,
+          "invested": 0,
+          "investments": 0,
+          "investments_won": 0,
+          "on": true
+        },
+        "short_units": 13920,
+        "stockout_days": 0
+      },
+      "elections": [
+        {
+          "candidates": 4,
+          "day": 1,
+          "electorate": 205,
+          "incumbent": -1,
+          "turnout": 202,
+          "votes": 184,
+          "winner": 131
+        },
+        {
+          "candidates": 4,
+          "day": 5,
+          "electorate": 234,
+          "incumbent": 131,
+          "turnout": 228,
+          "votes": 172,
+          "winner": 174
+        },
+        {
+          "candidates": 4,
+          "day": 9,
+          "electorate": 255,
+          "incumbent": 174,
+          "turnout": 248,
+          "votes": 167,
+          "winner": 154
+        },
+        {
+          "candidates": 4,
+          "day": 13,
+          "electorate": 274,
+          "incumbent": 154,
+          "turnout": 267,
+          "votes": 185,
+          "winner": 110
+        },
+        {
+          "candidates": 4,
+          "day": 17,
+          "electorate": 286,
+          "incumbent": 110,
+          "turnout": 284,
+          "votes": 205,
+          "winner": 131
+        },
+        {
+          "candidates": 4,
+          "day": 21,
+          "electorate": 314,
+          "incumbent": 131,
+          "turnout": 306,
+          "votes": 146,
+          "winner": 282
+        },
+        {
+          "candidates": 4,
+          "day": 25,
+          "electorate": 340,
+          "incumbent": 282,
+          "turnout": 333,
+          "votes": 250,
+          "winner": 50
+        },
+        {
+          "candidates": 4,
+          "day": 29,
+          "electorate": 380,
+          "incumbent": 50,
+          "turnout": 376,
+          "votes": 279,
+          "winner": 55
+        },
+        {
+          "candidates": 4,
+          "day": 33,
+          "electorate": 429,
+          "incumbent": 55,
+          "turnout": 419,
+          "votes": 301,
+          "winner": 11
+        },
+        {
+          "candidates": 4,
+          "day": 37,
+          "electorate": 460,
+          "incumbent": 11,
+          "turnout": 448,
+          "votes": 220,
+          "winner": 65
+        }
+      ],
+      "faith": {
+        "afro_brazilian": 13,
+        "catholic": 293,
+        "evangelical": 227,
+        "none": 46,
+        "spiritist": 25
+      },
+      "faith_lost": 14,
+      "food_price": 13,
+      "housing": {
+        "blocks_built": 5,
+        "crowding_mean_10_59": 0.03333333333333333,
+        "days": [
+          {
+            "capacity": 750,
+            "day": 1,
+            "flats": 0,
+            "flats_let": 0,
+            "home_seekers": 0,
+            "homeless": 0,
+            "homes": {
+              "apartment": 0,
+              "house": 125,
+              "house_small": 0,
+              "townhouse": 0
+            },
+            "mean_rent": 0.0,
+            "over_capacity": 0,
+            "residents": 250
+          },
+          {
+            "capacity": 750,
+            "day": 2,
+            "flats": 0,
+            "flats_let": 0,
+            "home_seekers": 0,
+            "homeless": 0,
+            "homes": {
+              "apartment": 0,
+              "house": 125,
+              "house_small": 0,
+              "townhouse": 0
+            },
+            "mean_rent": 0.0,
+            "over_capacity": 0,
+            "residents": 265
+          },
+          {
+            "capacity": 750,
+            "day": 3,
+            "flats": 0,
+            "flats_let": 0,
+            "home_seekers": 0,
+            "homeless": 0,
+            "homes": {
+              "apartment": 0,
+              "house": 125,
+              "house_small": 0,
+              "townhouse": 0
+            },
+            "mean_rent": 0.0,
+            "over_capacity": 0,
+            "residents": 268
+          },
+          {
+            "capacity": 762,
+            "day": 4,
+            "flats": 0,
+            "flats_let": 0,
+            "home_seekers": 3,
+            "homeless": 0,
+            "homes": {
+              "apartment": 0,
+              "house": 127,
+              "house_small": 0,
+              "townhouse": 0
+            },
+            "mean_rent": 0.0,
+            "over_capacity": 0,
+            "residents": 282
+          },
+          {
+            "capacity": 762,
+            "day": 5,
+            "flats": 0,
+            "flats_let": 0,
+            "home_seekers": 9,
+            "homeless": 0,
+            "homes": {
+              "apartment": 0,
+              "house": 127,
+              "house_small": 0,
+              "townhouse": 0
+            },
+            "mean_rent": 0.0,
+            "over_capacity": 0,
+            "residents": 291
+          },
+          {
+            "capacity": 768,
+            "day": 6,
+            "flats": 0,
+            "flats_let": 0,
+            "home_seekers": 6,
+            "homeless": 0,
+            "homes": {
+              "apartment": 0,
+              "house": 128,
+              "house_small": 0,
+              "townhouse": 0
+            },
+            "mean_rent": 0.0,
+            "over_capacity": 0,
+            "residents": 293
+          },
+          {
+            "capacity": 789,
+            "day": 7,
+            "flats": 0,
+            "flats_let": 0,
+            "home_seekers": 13,
+            "homeless": 0,
+            "homes": {
+              "apartment": 0,
+              "house": 131,
+              "house_small": 1,
+              "townhouse": 0
+            },
+            "mean_rent": 0.0,
+            "over_capacity": 0,
+            "residents": 306
+          },
+          {
+            "capacity": 813,
+            "day": 8,
+            "flats": 0,
+            "flats_let": 0,
+            "home_seekers": 9,
+            "homeless": 0,
+            "homes": {
+              "apartment": 0,
+              "house": 134,
+              "house_small": 3,
+              "townhouse": 0
+            },
+            "mean_rent": 0.0,
+            "over_capacity": 0,
+            "residents": 310
+          },
+          {
+            "capacity": 837,
+            "day": 9,
+            "flats": 0,
+            "flats_let": 0,
+            "home_seekers": 9,
+            "homeless": 0,
+            "homes": {
+              "apartment": 0,
+              "house": 137,
+              "house_small": 5,
+              "townhouse": 0
+            },
+            "mean_rent": 0.0,
+            "over_capacity": 0,
+            "residents": 318
+          },
+          {
+            "capacity": 846,
+            "day": 10,
+            "flats": 0,
+            "flats_let": 0,
+            "home_seekers": 10,
+            "homeless": 0,
+            "homes": {
+              "apartment": 0,
+              "house": 138,
+              "house_small": 6,
+              "townhouse": 0
+            },
+            "mean_rent": 0.0,
+            "over_capacity": 0,
+            "residents": 320
+          },
+          {
+            "capacity": 870,
+            "day": 11,
+            "flats": 0,
+            "flats_let": 0,
+            "home_seekers": 7,
+            "homeless": 0,
+            "homes": {
+              "apartment": 0,
+              "house": 141,
+              "house_small": 8,
+              "townhouse": 0
+            },
+            "mean_rent": 0.0,
+            "over_capacity": 0,
+            "residents": 335
+          },
+          {
+            "capacity": 906,
+            "day": 12,
+            "flats": 6,
+            "flats_let": 0,
+            "home_seekers": 2,
+            "homeless": 0,
+            "homes": {
+              "apartment": 1,
+              "house": 143,
+              "house_small": 8,
+              "townhouse": 0
+            },
+            "mean_rent": 0.0,
+            "over_capacity": 0,
+            "residents": 338
+          },
+          {
+            "capacity": 912,
+            "day": 13,
+            "flats": 6,
+            "flats_let": 1,
+            "home_seekers": 1,
+            "homeless": 0,
+            "homes": {
+              "apartment": 1,
+              "house": 144,
+              "house_small": 8,
+              "townhouse": 0
+            },
+            "mean_rent": 10.0,
+            "over_capacity": 0,
+            "residents": 349
+          },
+          {
+            "capacity": 924,
+            "day": 14,
+            "flats": 6,
+            "flats_let": 2,
+            "home_seekers": 2,
+            "homeless": 0,
+            "homes": {
+              "apartment": 1,
+              "house": 146,
+              "house_small": 8,
+              "townhouse": 0
+            },
+            "mean_rent": 10.0,
+            "over_capacity": 0,
+            "residents": 363
+          },
+          {
+            "capacity": 924,
+            "day": 15,
+            "flats": 6,
+            "flats_let": 2,
+            "home_seekers": 2,
+            "homeless": 0,
+            "homes": {
+              "apartment": 1,
+              "house": 146,
+              "house_small": 8,
+              "townhouse": 0
+            },
+            "mean_rent": 10.0,
+            "over_capacity": 0,
+            "residents": 376
+          },
+          {
+            "capacity": 932,
+            "day": 16,
+            "flats": 6,
+            "flats_let": 2,
+            "home_seekers": 2,
+            "homeless": 0,
+            "homes": {
+              "apartment": 1,
+              "house": 146,
+              "house_small": 8,
+              "townhouse": 1
+            },
+            "mean_rent": 10.0,
+            "over_capacity": 0,
+            "residents": 390
+          },
+          {
+            "capacity": 938,
+            "day": 17,
+            "flats": 6,
+            "flats_let": 2,
+            "home_seekers": 2,
+            "homeless": 0,
+            "homes": {
+              "apartment": 1,
+              "house": 147,
+              "house_small": 8,
+              "townhouse": 1
+            },
+            "mean_rent": 10.0,
+            "over_capacity": 0,
+            "residents": 399
+          },
+          {
+            "capacity": 938,
+            "day": 18,
+            "flats": 6,
+            "flats_let": 2,
+            "home_seekers": 2,
+            "homeless": 0,
+            "homes": {
+              "apartment": 1,
+              "house": 147,
+              "house_small": 8,
+              "townhouse": 1
+            },
+            "mean_rent": 10.0,
+            "over_capacity": 0,
+            "residents": 405
+          },
+          {
+            "capacity": 950,
+            "day": 19,
+            "flats": 6,
+            "flats_let": 2,
+            "home_seekers": 0,
+            "homeless": 0,
+            "homes": {
+              "apartment": 1,
+              "house": 149,
+              "house_small": 8,
+              "townhouse": 1
+            },
+            "mean_rent": 10.0,
+            "over_capacity": 0,
+            "residents": 405
+          },
+          {
+            "capacity": 950,
+            "day": 20,
+            "flats": 6,
+            "flats_let": 0,
+            "home_seekers": 0,
+            "homeless": 0,
+            "homes": {
+              "apartment": 1,
+              "house": 149,
+              "house_small": 8,
+              "townhouse": 1
+            },
+            "mean_rent": 0.0,
+            "over_capacity": 0,
+            "residents": 411
+          },
+          {
+            "capacity": 956,
+            "day": 21,
+            "flats": 6,
+            "flats_let": 2,
+            "home_seekers": 7,
+            "homeless": 0,
+            "homes": {
+              "apartment": 1,
+              "house": 150,
+              "house_small": 8,
+              "townhouse": 1
+            },
+            "mean_rent": 10.0,
+            "over_capacity": 0,
+            "residents": 415
+          },
+          {
+            "capacity": 956,
+            "day": 22,
+            "flats": 6,
+            "flats_let": 4,
+            "home_seekers": 2,
+            "homeless": 0,
+            "homes": {
+              "apartment": 1,
+              "house": 150,
+              "house_small": 8,
+              "townhouse": 1
+            },
+            "mean_rent": 10.0,
+            "over_capacity": 0,
+            "residents": 419
+          },
+          {
+            "capacity": 998,
+            "day": 23,
+            "flats": 12,
+            "flats_let": 6,
+            "home_seekers": 15,
+            "homeless": 0,
+            "homes": {
+              "apartment": 2,
+              "house": 153,
+              "house_small": 8,
+              "townhouse": 1
+            },
+            "mean_rent": 10.0,
+            "over_capacity": 0,
+            "residents": 428
+          },
+          {
+            "capacity": 1010,
+            "day": 24,
+            "flats": 12,
+            "flats_let": 12,
+            "home_seekers": 1,
+            "homeless": 0,
+            "homes": {
+              "apartment": 2,
+              "house": 155,
+              "house_small": 8,
+              "townhouse": 1
+            },
+            "mean_rent": 10.0,
+            "over_capacity": 0,
+            "residents": 439
+          },
+          {
+            "capacity": 1019,
+            "day": 25,
+            "flats": 12,
+            "flats_let": 12,
+            "home_seekers": 0,
+            "homeless": 0,
+            "homes": {
+              "apartment": 2,
+              "house": 156,
+              "house_small": 9,
+              "townhouse": 1
+            },
+            "mean_rent": 10.0,
+            "over_capacity": 0,
+            "residents": 441
+          },
+          {
+            "capacity": 1025,
+            "day": 26,
+            "flats": 12,
+            "flats_let": 12,
+            "home_seekers": 1,
+            "homeless": 0,
+            "homes": {
+              "apartment": 2,
+              "house": 157,
+              "house_small": 9,
+              "townhouse": 1
+            },
+            "mean_rent": 10.0,
+            "over_capacity": 0,
+            "residents": 441
+          },
+          {
+            "capacity": 1057,
+            "day": 27,
+            "flats": 12,
+            "flats_let": 12,
+            "home_seekers": 6,
+            "homeless": 0,
+            "homes": {
+              "apartment": 2,
+              "house": 160,
+              "house_small": 11,
+              "townhouse": 2
+            },
+            "mean_rent": 10.0,
+            "over_capacity": 0,
+            "residents": 451
+          },
+          {
+            "capacity": 1078,
+            "day": 28,
+            "flats": 12,
+            "flats_let": 12,
+            "home_seekers": 8,
+            "homeless": 0,
+            "homes": {
+              "apartment": 2,
+              "house": 163,
+              "house_small": 12,
+              "townhouse": 2
+            },
+            "mean_rent": 10.0,
+            "over_capacity": 0,
+            "residents": 460
+          },
+          {
+            "capacity": 1087,
+            "day": 29,
+            "flats": 12,
+            "flats_let": 12,
+            "home_seekers": 13,
+            "homeless": 0,
+            "homes": {
+              "apartment": 2,
+              "house": 164,
+              "house_small": 13,
+              "townhouse": 2
+            },
+            "mean_rent": 10.0,
+            "over_capacity": 1,
+            "residents": 470
+          },
+          {
+            "capacity": 1111,
+            "day": 30,
+            "flats": 12,
+            "flats_let": 12,
+            "home_seekers": 31,
+            "homeless": 0,
+            "homes": {
+              "apartment": 2,
+              "house": 168,
+              "house_small": 13,
+              "townhouse": 2
+            },
+            "mean_rent": 10.0,
+            "over_capacity": 0,
+            "residents": 479
+          },
+          {
+            "capacity": 1169,
+            "day": 31,
+            "flats": 12,
+            "flats_let": 12,
+            "home_seekers": 28,
+            "homeless": 0,
+            "homes": {
+              "apartment": 2,
+              "house": 173,
+              "house_small": 17,
+              "townhouse": 4
+            },
+            "mean_rent": 10.0,
+            "over_capacity": 0,
+            "residents": 489
+          },
+          {
+            "capacity": 1238,
+            "day": 32,
+            "flats": 18,
+            "flats_let": 12,
+            "home_seekers": 24,
+            "homeless": 0,
+            "homes": {
+              "apartment": 3,
+              "house": 179,
+              "house_small": 20,
+              "townhouse": 4
+            },
+            "mean_rent": 10.0,
+            "over_capacity": 0,
+            "residents": 498
+          },
+          {
+            "capacity": 1262,
+            "day": 33,
+            "flats": 18,
+            "flats_let": 18,
+            "home_seekers": 16,
+            "homeless": 0,
+            "homes": {
+              "apartment": 3,
+              "house": 183,
+              "house_small": 20,
+              "townhouse": 4
+            },
+            "mean_rent": 9.0,
+            "over_capacity": 0,
+            "residents": 507
+          },
+          {
+            "capacity": 1286,
+            "day": 34,
+            "flats": 18,
+            "flats_let": 18,
+            "home_seekers": 18,
+            "homeless": 0,
+            "homes": {
+              "apartment": 3,
+              "house": 186,
+              "house_small": 22,
+              "townhouse": 4
+            },
+            "mean_rent": 9.0,
+            "over_capacity": 0,
+            "residents": 516
+          },
+          {
+            "capacity": 1292,
+            "day": 35,
+            "flats": 18,
+            "flats_let": 18,
+            "home_seekers": 19,
+            "homeless": 0,
+            "homes": {
+              "apartment": 3,
+              "house": 187,
+              "house_small": 22,
+              "townhouse": 4
+            },
+            "mean_rent": 9.0,
+            "over_capacity": 0,
+            "residents": 528
+          },
+          {
+            "capacity": 1346,
+            "day": 36,
+            "flats": 24,
+            "flats_let": 18,
+            "home_seekers": 31,
+            "homeless": 0,
+            "homes": {
+              "apartment": 4,
+              "house": 191,
+              "house_small": 24,
+              "townhouse": 4
+            },
+            "mean_rent": 9.0,
+            "over_capacity": 0,
+            "residents": 545
+          },
+          {
+            "capacity": 1384,
+            "day": 37,
+            "flats": 24,
+            "flats_let": 23,
+            "home_seekers": 7,
+            "homeless": 0,
+            "homes": {
+              "apartment": 4,
+              "house": 196,
+              "house_small": 24,
+              "townhouse": 5
+            },
+            "mean_rent": 8.782608695652174,
+            "over_capacity": 0,
+            "residents": 555
+          },
+          {
+            "capacity": 1390,
+            "day": 38,
+            "flats": 24,
+            "flats_let": 22,
+            "home_seekers": 15,
+            "homeless": 0,
+            "homes": {
+              "apartment": 4,
+              "house": 197,
+              "house_small": 24,
+              "townhouse": 5
+            },
+            "mean_rent": 8.636363636363637,
+            "over_capacity": 0,
+            "residents": 568
+          },
+          {
+            "capacity": 1440,
+            "day": 39,
+            "flats": 30,
+            "flats_let": 22,
+            "home_seekers": 19,
+            "homeless": 0,
+            "homes": {
+              "apartment": 5,
+              "house": 200,
+              "house_small": 24,
+              "townhouse": 6
+            },
+            "mean_rent": 8.636363636363637,
+            "over_capacity": 0,
+            "residents": 595
+          }
+        ],
+        "days_10_59": 30,
+        "evictions": 0,
+        "flats": 30,
+        "flats_let": 22,
+        "home_seekers": 8,
+        "home_seekers_peak": 31,
+        "homeless_adults": 0,
+        "homeless_mean_10_59": 0.0,
+        "homes": {
+          "apartment": 5,
+          "house": 205,
+          "house_small": 24,
+          "townhouse": 9
+        },
+        "leases_signed": 35,
+        "lot_extensions_owed": 0,
+        "lot_refusals_recent": 0,
+        "mean_rent": 8.636363636363637,
+        "over_capacity_mean_10_59": 0.03333333333333333,
+        "rent_paid": 2433
+      },
+      "jobs": {
+        "baker": 0,
+        "brickmaker": 0,
+        "builder": 1,
+        "cook": 0,
+        "doctor": 1,
+        "farmer": 39,
+        "public_worker": 0,
+        "quarrier": 0,
+        "remote_worker": 29,
+        "retired": 72,
+        "sawyer": 0,
+        "shop_assistant": 0,
+        "shopkeeper": 1,
+        "student": 85,
+        "teacher": 1,
+        "unemployed": 375
+      },
+      "laws": [
+        {
+          "day": 4,
+          "from": 0,
+          "law": "benefit",
+          "no": 65,
+          "passed": true,
+          "proposer": 131,
+          "to": 20,
+          "yes": 151
+        },
+        {
+          "day": 6,
+          "from": 20,
+          "law": "benefit",
+          "no": 58,
+          "passed": true,
+          "proposer": 131,
+          "to": 40,
+          "yes": 163
+        },
+        {
+          "day": 12,
+          "from": 40,
+          "law": "benefit",
+          "no": 49,
+          "passed": true,
+          "proposer": 154,
+          "to": 60,
+          "yes": 205
+        },
+        {
+          "day": 14,
+          "from": 60,
+          "law": "benefit",
+          "no": 46,
+          "passed": true,
+          "proposer": 154,
+          "to": 80,
+          "yes": 217
+        },
+        {
+          "day": 16,
+          "from": 80,
+          "law": "benefit",
+          "no": 39,
+          "passed": true,
+          "proposer": 110,
+          "to": 100,
+          "yes": 228
+        },
+        {
+          "day": 33,
+          "from": 15,
+          "law": "tax_rate",
+          "no": 267,
+          "passed": false,
+          "proposer": 55,
+          "to": 10,
+          "yes": 129
+        },
+        {
+          "day": 36,
+          "from": 15,
+          "law": "tax_rate",
+          "no": 294,
+          "passed": false,
+          "proposer": 11,
+          "to": 10,
+          "yes": 128
+        },
+        {
+          "day": 38,
+          "from": 15,
+          "law": "tax_rate",
+          "no": 295,
+          "passed": false,
+          "proposer": 11,
+          "to": 10,
+          "yes": 125
+        }
+      ],
+      "macro": [
+        {
+          "adults": 200,
+          "alive": 250,
+          "births": 0,
+          "day": 0,
+          "deaths": 0,
+          "departures": 0,
+          "employed": 6,
+          "food_price": 12,
+          "gini": 0.36151322722435,
+          "median_money": 2838,
+          "money_total": 698774,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.016117798164486885,
+          "top1_share": 0.031999584287405014,
+          "water_price": 3
+        },
+        {
+          "adults": 200,
+          "alive": 250,
+          "births": 0,
+          "day": 1,
+          "deaths": 0,
+          "departures": 0,
+          "employed": 46,
+          "food_price": 12,
+          "gini": 0.3659035265445709,
+          "median_money": 2750,
+          "money_total": 697228,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.016128962859511375,
+          "top1_share": 0.031954336911439896,
+          "water_price": 3
+        },
+        {
+          "adults": 202,
+          "alive": 265,
+          "births": 13,
+          "day": 2,
+          "deaths": 5,
+          "departures": 0,
+          "employed": 42,
+          "food_price": 12,
+          "gini": 0.3797352612018585,
+          "median_money": 2705,
+          "money_total": 690360,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.02490129880607128,
+          "top1_share": 0.057231005281209946,
+          "water_price": 3
+        },
+        {
+          "adults": 207,
+          "alive": 268,
+          "births": 16,
+          "day": 3,
+          "deaths": 8,
+          "departures": 0,
+          "employed": 41,
+          "food_price": 13,
+          "gini": 0.4113517701625824,
+          "median_money": 2544,
+          "money_total": 686921,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.030648216605186462,
+          "top1_share": 0.07452163845300674,
+          "water_price": 4
+        },
+        {
+          "adults": 219,
+          "alive": 282,
+          "births": 27,
+          "day": 4,
+          "deaths": 11,
+          "departures": 0,
+          "employed": 42,
+          "food_price": 13,
+          "gini": 0.43765580654144287,
+          "median_money": 2476,
+          "money_total": 674770,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.037204522639513016,
+          "top1_share": 0.0706324577331543,
+          "water_price": 3
+        },
+        {
+          "adults": 223,
+          "alive": 291,
+          "births": 37,
+          "day": 5,
+          "deaths": 15,
+          "departures": 0,
+          "employed": 43,
+          "food_price": 13,
+          "gini": 0.4841815233230591,
+          "median_money": 2273,
+          "money_total": 686930,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.04596292972564697,
+          "top1_share": 0.10646173357963562,
+          "water_price": 3
+        },
+        {
+          "adults": 230,
+          "alive": 293,
+          "births": 39,
+          "day": 6,
+          "deaths": 17,
+          "departures": 1,
+          "employed": 46,
+          "food_price": 13,
+          "gini": 0.5092231631278992,
+          "median_money": 2171,
+          "money_total": 700774,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.053692225366830826,
+          "top1_share": 0.1130213662981987,
+          "water_price": 3
+        },
+        {
+          "adults": 235,
+          "alive": 306,
+          "births": 49,
+          "day": 7,
+          "deaths": 18,
+          "departures": 1,
+          "employed": 50,
+          "food_price": 12,
+          "gini": 0.5221133828163147,
+          "median_money": 2084,
+          "money_total": 708716,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.05958729609847069,
+          "top1_share": 0.11483809351921082,
+          "water_price": 3
+        },
+        {
+          "adults": 240,
+          "alive": 310,
+          "births": 52,
+          "day": 8,
+          "deaths": 21,
+          "departures": 1,
+          "employed": 46,
+          "food_price": 12,
+          "gini": 0.5340544581413269,
+          "median_money": 2061,
+          "money_total": 708001,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.06772390007972717,
+          "top1_share": 0.12298816442489624,
+          "water_price": 3
+        },
+        {
+          "adults": 249,
+          "alive": 318,
+          "births": 56,
+          "day": 9,
+          "deaths": 23,
+          "departures": 1,
+          "employed": 53,
+          "food_price": 12,
+          "gini": 0.5500373840332031,
+          "median_money": 1998,
+          "money_total": 719100,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.07594959437847137,
+          "top1_share": 0.130492702126503,
+          "water_price": 3
+        },
+        {
+          "adults": 249,
+          "alive": 320,
+          "births": 63,
+          "day": 10,
+          "deaths": 28,
+          "departures": 2,
+          "employed": 55,
+          "food_price": 13,
+          "gini": 0.5719870328903198,
+          "median_money": 1909,
+          "money_total": 710187,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.08472840487957001,
+          "top1_share": 0.13870687782764435,
+          "water_price": 3
+        },
+        {
+          "adults": 259,
+          "alive": 335,
+          "births": 72,
+          "day": 11,
+          "deaths": 28,
+          "departures": 2,
+          "employed": 50,
+          "food_price": 12,
+          "gini": 0.5784498453140259,
+          "median_money": 1806,
+          "money_total": 714236,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.07314620167016983,
+          "top1_share": 0.12690624594688416,
+          "water_price": 3
+        },
+        {
+          "adults": 260,
+          "alive": 338,
+          "births": 78,
+          "day": 12,
+          "deaths": 32,
+          "departures": 2,
+          "employed": 53,
+          "food_price": 13,
+          "gini": 0.5911957025527954,
+          "median_money": 1741,
+          "money_total": 694622,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.08410508930683136,
+          "top1_share": 0.13928072154521942,
+          "water_price": 3
+        },
+        {
+          "adults": 264,
+          "alive": 349,
+          "births": 85,
+          "day": 13,
+          "deaths": 32,
+          "departures": 2,
+          "employed": 56,
+          "food_price": 12,
+          "gini": 0.5948820114135742,
+          "median_money": 1762,
+          "money_total": 716352,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.0919242724776268,
+          "top1_share": 0.14542314410209656,
+          "water_price": 3
+        },
+        {
+          "adults": 267,
+          "alive": 364,
+          "births": 97,
+          "day": 14,
+          "deaths": 35,
+          "departures": 2,
+          "employed": 52,
+          "food_price": 13,
+          "gini": 0.5912203192710876,
+          "median_money": 1778,
+          "money_total": 707351,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.1052204892039299,
+          "top1_share": 0.15300031006336212,
+          "water_price": 4
+        },
+        {
+          "adults": 271,
+          "alive": 376,
+          "births": 106,
+          "day": 15,
+          "deaths": 39,
+          "departures": 2,
+          "employed": 55,
+          "food_price": 13,
+          "gini": 0.5961394309997559,
+          "median_money": 1753,
+          "money_total": 702567,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.11854156106710434,
+          "top1_share": 0.15921743214130402,
+          "water_price": 4
+        },
+        {
+          "adults": 272,
+          "alive": 390,
+          "births": 119,
+          "day": 16,
+          "deaths": 40,
+          "departures": 2,
+          "employed": 61,
+          "food_price": 13,
+          "gini": 0.5967197418212891,
+          "median_money": 1742,
+          "money_total": 719448,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.1258091926574707,
+          "top1_share": 0.16362114250659943,
+          "water_price": 3
+        },
+        {
+          "adults": 271,
+          "alive": 400,
+          "births": 130,
+          "day": 17,
+          "deaths": 43,
+          "departures": 2,
+          "employed": 51,
+          "food_price": 12,
+          "gini": 0.5977495908737183,
+          "median_money": 1657,
+          "money_total": 719938,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.1383962333202362,
+          "top1_share": 0.1698427051305771,
+          "water_price": 3
+        },
+        {
+          "adults": 285,
+          "alive": 405,
+          "births": 135,
+          "day": 18,
+          "deaths": 44,
+          "departures": 2,
+          "employed": 63,
+          "food_price": 13,
+          "gini": 0.6196276545524597,
+          "median_money": 1573,
+          "money_total": 744736,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.14857716858386993,
+          "top1_share": 0.17907750606536865,
+          "water_price": 3
+        },
+        {
+          "adults": 286,
+          "alive": 405,
+          "births": 137,
+          "day": 19,
+          "deaths": 47,
+          "departures": 2,
+          "employed": 64,
+          "food_price": 13,
+          "gini": 0.6282123923301697,
+          "median_money": 1506,
+          "money_total": 745374,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.16245728731155396,
+          "top1_share": 0.19279468059539795,
+          "water_price": 4
+        },
+        {
+          "adults": 296,
+          "alive": 411,
+          "births": 144,
+          "day": 20,
+          "deaths": 50,
+          "departures": 2,
+          "employed": 62,
+          "food_price": 13,
+          "gini": 0.6478918194770813,
+          "median_money": 1414,
+          "money_total": 750006,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.17783908545970917,
+          "top1_share": 0.20801842212677002,
+          "water_price": 4
+        },
+        {
+          "adults": 307,
+          "alive": 416,
+          "births": 148,
+          "day": 21,
+          "deaths": 50,
+          "departures": 2,
+          "employed": 61,
+          "food_price": 13,
+          "gini": 0.659448504447937,
+          "median_money": 1427,
+          "money_total": 777253,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.18509306013584137,
+          "top1_share": 0.22753050923347473,
+          "water_price": 4
+        },
+        {
+          "adults": 308,
+          "alive": 419,
+          "births": 153,
+          "day": 22,
+          "deaths": 54,
+          "departures": 2,
+          "employed": 65,
+          "food_price": 13,
+          "gini": 0.6638768911361694,
+          "median_money": 1440,
+          "money_total": 787425,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.1965259313583374,
+          "top1_share": 0.2376682013273239,
+          "water_price": 4
+        },
+        {
+          "adults": 323,
+          "alive": 428,
+          "births": 157,
+          "day": 23,
+          "deaths": 55,
+          "departures": 2,
+          "employed": 61,
+          "food_price": 13,
+          "gini": 0.6690054535865784,
+          "median_money": 1377,
+          "money_total": 828603,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.1993597000837326,
+          "top1_share": 0.2390221655368805,
+          "water_price": 4
+        },
+        {
+          "adults": 329,
+          "alive": 440,
+          "births": 166,
+          "day": 24,
+          "deaths": 57,
+          "departures": 2,
+          "employed": 69,
+          "food_price": 13,
+          "gini": 0.6684158444404602,
+          "median_money": 1425,
+          "money_total": 849320,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.2052818238735199,
+          "top1_share": 0.2437591850757599,
+          "water_price": 4
+        },
+        {
+          "adults": 333,
+          "alive": 441,
+          "births": 168,
+          "day": 25,
+          "deaths": 60,
+          "departures": 2,
+          "employed": 62,
+          "food_price": 12,
+          "gini": 0.6710695028305054,
+          "median_money": 1404,
+          "money_total": 874019,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.20889165997505188,
+          "top1_share": 0.24933791160583496,
+          "water_price": 3
+        },
+        {
+          "adults": 336,
+          "alive": 441,
+          "births": 172,
+          "day": 26,
+          "deaths": 64,
+          "departures": 2,
+          "employed": 69,
+          "food_price": 12,
+          "gini": 0.6773803234100342,
+          "median_money": 1370,
+          "money_total": 892627,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.216193288564682,
+          "top1_share": 0.2572649121284485,
+          "water_price": 3
+        },
+        {
+          "adults": 349,
+          "alive": 451,
+          "births": 178,
+          "day": 27,
+          "deaths": 64,
+          "departures": 2,
+          "employed": 72,
+          "food_price": 13,
+          "gini": 0.6783073544502258,
+          "median_money": 1182,
+          "money_total": 930632,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.21732133626937866,
+          "top1_share": 0.25741246342658997,
+          "water_price": 4
+        },
+        {
+          "adults": 357,
+          "alive": 460,
+          "births": 185,
+          "day": 28,
+          "deaths": 65,
+          "departures": 2,
+          "employed": 63,
+          "food_price": 13,
+          "gini": 0.6779975891113281,
+          "median_money": 1243,
+          "money_total": 967209,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.22079592943191528,
+          "top1_share": 0.26014944911003113,
+          "water_price": 3
+        },
+        {
+          "adults": 364,
+          "alive": 470,
+          "births": 195,
+          "day": 29,
+          "deaths": 72,
+          "departures": 2,
+          "employed": 72,
+          "food_price": 13,
+          "gini": 0.6799871921539307,
+          "median_money": 1166,
+          "money_total": 1010207,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.22421695291996002,
+          "top1_share": 0.2628152072429657,
+          "water_price": 4
+        },
+        {
+          "adults": 376,
+          "alive": 479,
+          "births": 203,
+          "day": 30,
+          "deaths": 76,
+          "departures": 2,
+          "employed": 70,
+          "food_price": 13,
+          "gini": 0.6883977651596069,
+          "median_money": 1142,
+          "money_total": 1046041,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.22742286324501038,
+          "top1_share": 0.26583731174468994,
+          "water_price": 4
+        },
+        {
+          "adults": 386,
+          "alive": 489,
+          "births": 212,
+          "day": 31,
+          "deaths": 79,
+          "departures": 2,
+          "employed": 69,
+          "food_price": 13,
+          "gini": 0.6923239231109619,
+          "median_money": 1138,
+          "money_total": 1081478,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.2304002046585083,
+          "top1_share": 0.2681827247142792,
+          "water_price": 4
+        },
+        {
+          "adults": 399,
+          "alive": 498,
+          "births": 221,
+          "day": 32,
+          "deaths": 83,
+          "departures": 2,
+          "employed": 65,
+          "food_price": 13,
+          "gini": 0.7015509009361267,
+          "median_money": 1071,
+          "money_total": 1111402,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.23428095877170563,
+          "top1_share": 0.27190110087394714,
+          "water_price": 4
+        },
+        {
+          "adults": 412,
+          "alive": 507,
+          "births": 227,
+          "day": 33,
+          "deaths": 87,
+          "departures": 2,
+          "employed": 61,
+          "food_price": 13,
+          "gini": 0.7016308903694153,
+          "median_money": 1039,
+          "money_total": 1155499,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.23705770075321198,
+          "top1_share": 0.2854625880718231,
+          "water_price": 3
+        },
+        {
+          "adults": 421,
+          "alive": 516,
+          "births": 232,
+          "day": 34,
+          "deaths": 90,
+          "departures": 2,
+          "employed": 64,
+          "food_price": 13,
+          "gini": 0.6944792866706848,
+          "median_money": 1148,
+          "money_total": 1199606,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.23773476481437683,
+          "top1_share": 0.285371869802475,
+          "water_price": 4
+        },
+        {
+          "adults": 424,
+          "alive": 528,
+          "births": 243,
+          "day": 35,
+          "deaths": 97,
+          "departures": 2,
+          "employed": 69,
+          "food_price": 13,
+          "gini": 0.6933204531669617,
+          "median_money": 1132,
+          "money_total": 1212685,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.24784687161445618,
+          "top1_share": 0.29561105370521545,
+          "water_price": 4
+        },
+        {
+          "adults": 438,
+          "alive": 546,
+          "births": 254,
+          "day": 36,
+          "deaths": 102,
+          "departures": 2,
+          "employed": 65,
+          "food_price": 13,
+          "gini": 0.6881561875343323,
+          "median_money": 1153,
+          "money_total": 1268722,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.24545957148075104,
+          "top1_share": 0.29483115673065186,
+          "water_price": 4
+        },
+        {
+          "adults": 444,
+          "alive": 555,
+          "births": 261,
+          "day": 37,
+          "deaths": 109,
+          "departures": 2,
+          "employed": 67,
+          "food_price": 13,
+          "gini": 0.6840083599090576,
+          "median_money": 1168,
+          "money_total": 1310474,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.24617865681648254,
+          "top1_share": 0.2941402494907379,
+          "water_price": 3
+        },
+        {
+          "adults": 449,
+          "alive": 569,
+          "births": 275,
+          "day": 38,
+          "deaths": 113,
+          "departures": 2,
+          "employed": 54,
+          "food_price": 12,
+          "gini": 0.679023027420044,
+          "median_money": 1198,
+          "money_total": 1343539,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.2401413917541504,
+          "top1_share": 0.28692424297332764,
+          "water_price": 3
+        },
+        {
+          "adults": 460,
+          "alive": 595,
+          "births": 295,
+          "day": 39,
+          "deaths": 118,
+          "departures": 2,
+          "employed": 63,
+          "food_price": 13,
+          "gini": 0.6747378706932068,
+          "median_money": 1212,
+          "money_total": 1384746,
+          "rich_alive": 0,
+          "rich_left": 0,
+          "rich_money": 0,
+          "top01_share": 0.2331208884716034,
+          "top1_share": 0.2866453230381012,
+          "water_price": 4
+        }
+      ],
+      "materials": {
+        "brick_imported": 260,
+        "brick_made": 3134,
+        "establishments": {
+          "abandoned": 3,
+          "closed": 10,
+          "opened": 10
+        },
+        "import_cost": {
+          "brick": 5,
+          "stone": 14,
+          "wood": 12
+        },
+        "imported_units": {
+          "brick": 260,
+          "stone": 136,
+          "wood": 280
+        },
+        "local_share": {
+          "stone": 0.30612244897959184,
+          "wood": 0.16666666666666666
+        },
+        "local_units": {
+          "brick": 320,
+          "stone": 60,
+          "wood": 56
+        },
+        "price_mean": {
+          "brick": 3.1,
+          "stone": 14.266666666666667,
+          "wood": 11.566666666666666
+        },
+        "price_window": {
+          "from": 10,
+          "samples": 30,
+          "to": 60
+        }
+      },
+      "mayor": 65,
+      "money_ledger": {
+        "inflow": 1609340,
+        "initial": 718774,
+        "outflow": 561540
+      },
+      "money_ok": true,
+      "money_total": 1766574,
+      "next_election_day": 41,
+      "regime": {
+        "cooperatives": {
+          "count": 0,
+          "opened": 0,
+          "shares": 0,
+          "takeovers": 0
+        },
+        "fund": {
+          "balance": 0,
+          "dividends": 0,
+          "estate_capped": 0,
+          "in": 0,
+          "out": 0,
+          "return": 0
+        },
+        "job_guarantee": {
+          "paid": 0,
+          "shifts": 0,
+          "unpaid": 0
+        },
+        "laws": {
+          "audit": 0.20000000298023224,
+          "dividend_share": 0.5,
+          "guarantee_wage": 60,
+          "informal_legal": true,
+          "inheritance_cap": 0,
+          "passed": 0,
+          "pay_band": 0.0
+        },
+        "locked": false,
+        "public_markets": {
+          "restock_short": 0,
+          "shop_wages": 0,
+          "utilities_paid": 0,
+          "utilities_unpaid": 0
+        },
+        "regime": "market",
+        "social_housing": {
+          "blocks": 0,
+          "commissioned": 0,
+          "leases": 0,
+          "rent": 0
+        },
+        "switches": {
+          "cooperatives": false,
+          "inheritance_cap": false,
+          "job_guarantee": false,
+          "pay_band": false,
+          "public_fund": false,
+          "public_markets": false,
+          "social_housing": false,
+          "tax_brackets": false
+        }
+      },
+      "rich": [],
+      "tax_pct": 15,
+      "treasury": 344049,
+      "water_price": 4,
+      "wealth_gini": 0.6747378706932068
+    },
+    "perf": {
+      "cpu_s": 22.140625,
+      "db_bytes": 0,
+      "db_rows_dropped": 0,
+      "gpu_util": 14,
+      "rss_mb": 56.625,
+      "sim_days_per_hour": 5235.406147211743,
+      "stalled_ticks": 0,
+      "subsystem_ms": {
+        "actions": 1.1677305902777777,
+        "cognition": 3.3333952604167054,
+        "economy": 0.0031896527777777843,
+        "memory": 0.01031142361111111,
+        "needs": 0.024574913194444416,
+        "perception": 0.2263695486111112,
+        "persistence": 0.0
+      },
+      "tick_ms_mean": 4.775178715277781,
+      "ticks_per_s": 209.4162458884697,
+      "vram_used_mb": 4379.4765625,
+      "wait_ms": 0.0,
+      "wall_s": 27.50502940000006
+    },
+    "psyche": {
+      "enabled": false
+    },
+    "relationships": 28507,
+    "resources": {
+      "fiber": {
+        "carried": 280,
+        "land": 6993,
+        "stored": 146
+      },
+      "food": {
+        "carried": 2175,
+        "land": 1962,
+        "stored": 7677
+      },
+      "stone": {
+        "carried": 2054,
+        "land": 5164,
+        "stored": 804
+      },
+      "water": {
+        "carried": 2008,
+        "land": 38400,
+        "stored": 6413
+      },
+      "wood": {
+        "carried": 2496,
+        "land": 9411,
+        "stored": 1314
+      }
+    },
+    "tick": 5760,
+    "wellbeing": {
+      "empty_houses": 6,
+      "gini_carried": 0.26629360974545224,
+      "homeless": 0,
+      "mean_fatigue": 17.549563691513427,
+      "mean_happiness": 0.6666264603074813,
+      "mean_health": 99.9771524391427,
+      "mean_hunger": 29.249983557012698,
+      "mean_thirst": 30.115509664972887,
+      "paved_tiles": 222,
+      "sites": 6,
+      "track_tiles": 438
+    }
+  },
+  "model": "none (baseline)",
+  "name": "16g-commerce",
+  "settlements": {
+    "count": 11,
+    "houses": 243,
+    "houses_by_road": 227,
+    "places": [
+      {
+        "distance_from_plaza": 3,
+        "houses": 208,
+        "x": 35,
+        "y": 46
+      },
+      {
+        "distance_from_plaza": 40,
+        "houses": 22,
+        "x": 78,
+        "y": 47
+      },
+      {
+        "distance_from_plaza": 35,
+        "houses": 3,
+        "x": 3,
+        "y": 63
+      },
+      {
+        "distance_from_plaza": 32,
+        "houses": 2,
+        "x": 26,
+        "y": 16
+      },
+      {
+        "distance_from_plaza": 31,
+        "houses": 2,
+        "x": 69,
+        "y": 28
+      },
+      {
+        "distance_from_plaza": 32,
+        "houses": 1,
+        "x": 70,
+        "y": 20
+      },
+      {
+        "distance_from_plaza": 22,
+        "houses": 1,
+        "x": 53,
+        "y": 26
+      },
+      {
+        "distance_from_plaza": 38,
+        "houses": 1,
+        "x": 0,
+        "y": 29
+      },
+      {
+        "distance_from_plaza": 14,
+        "houses": 1,
+        "x": 26,
+        "y": 34
+      },
+      {
+        "distance_from_plaza": 14,
+        "houses": 1,
+        "x": 52,
+        "y": 58
+      },
+      {
+        "distance_from_plaza": 36,
+        "houses": 1,
+        "x": 74,
+        "y": 67
+      }
+    ]
+  },
+  "snapshot": {
+    "bytes": 4777254,
+    "ms": 52.3212
+  },
+  "state_hash": "d5cfe11a8aa6093e",
+  "system": {
+    "cpu": "AMD Ryzen 7 7800X3D 8-Core Processor",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "logical_cores": 16,
+    "os": "Windows",
+    "ram_gb": 31.15833282470703,
+    "vram_total_mb": 24564.0
+  },
+  "wall_seconds": 27.515102
+}

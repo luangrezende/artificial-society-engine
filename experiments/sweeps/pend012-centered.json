@@ -1,0 +1,16 @@
+{
+  "question": "PEND-012 fix: learning relative to the agent's own reward rate (average-reward TD) with the future discounted by simulated time. Does learning still cost survival, and how do horizon and influence matter?",
+  "base": "experiments/11a-genesis-brain-learning.json",
+  "days": 40,
+  "seeds": [1, 60],
+  "reference": "frozen",
+  "variants": {
+    "frozen": {"brain.learning": false},
+    "uncentered_hl24": {"brain.average_reward": false},
+    "c_hl3": {"brain.half_life_hours": 3.0},
+    "c_hl24": {},
+    "c_hl72": {"brain.half_life_hours": 72.0},
+    "c_hl24_inf025": {"brain.influence": 0.25},
+    "c_hl24_inf1": {"brain.influence": 1.0}
+  }
+}

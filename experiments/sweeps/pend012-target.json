@@ -1,0 +1,15 @@
+{
+  "question": "PEND-012 fix: bootstrap from the agent's own policy (expected SARSA) instead of the best next option (Q-learning max), with time discount and average-reward centering on or off.",
+  "base": "experiments/11a-genesis-brain-learning.json",
+  "days": 40,
+  "seeds": [1, 60],
+  "reference": "frozen",
+  "variants": {
+    "frozen": {"brain.learning": false},
+    "max_c_hl24": {"brain.max_target": true},
+    "exp_c_hl24": {},
+    "exp_c_hl3": {"brain.half_life_hours": 3.0},
+    "exp_u_hl24": {"brain.average_reward": false},
+    "exp_c_hl24_inf025": {"brain.influence": 0.25}
+  }
+}

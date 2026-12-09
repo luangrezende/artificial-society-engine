@@ -1,0 +1,22 @@
+{
+  "question": "PEND-009/013 extras: same prompts with LLM temperature 1 and with gemma4:12b; run only after pend009-social-prompt.",
+  "base": "experiments/05a-mode-pure-llm.json",
+  "days": 0,
+  "seeds": [
+    1,
+    5
+  ],
+  "reference": "plain",
+  "out": "runs/sweeps/pend013-prompt-inner",
+  "variants": {
+    "plain": {
+      "cognition.prompt_inner": false
+    },
+    "temp1": {
+      "cognition.inference.temperature": 1.0
+    },
+    "model12b": {
+      "cognition.inference.model": "gemma4:12b"
+    }
+  }
+}

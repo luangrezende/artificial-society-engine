@@ -1,0 +1,54 @@
+{
+  "backend": "llama-server",
+  "model": "Qwen3.5-0.8B-Q4_K_M",
+  "schema": "none",
+  "requests": 96,
+  "concurrency": 16,
+  "errors": 0,
+  "wall_s": 41.86,
+  "decisions_per_s": 2.29,
+  "latency_ms": {
+    "p50": 6875,
+    "p95": 10007,
+    "p99": 11270
+  },
+  "aggregate_gen_tok_s": 142.9,
+  "aggregate_prompt_tok_s": 736.5,
+  "per_seq_gen_tok_s": 11.8,
+  "avg_prompt_tokens": 321,
+  "avg_gen_tokens": 62.3,
+  "valid_rate": 0.573,
+  "validation": {
+    "ok": 55,
+    "target": 17,
+    "json": 21,
+    "action": 3
+  },
+  "actions": {
+    "<unparseable>": 21,
+    "eat": 17,
+    "gather": 15,
+    "move_to": 12,
+    "give": 9,
+    "share_info": 7,
+    "idle": 6,
+    "drink": 2,
+    "form_group": 1,
+    "offer": 1,
+    "leave_group": 1,
+    "gathering": 1,
+    "offer_trade": 1,
+    "talk": 1,
+    "explore": 1
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.171,
+    "infeasible_rate": 0.026
+  },
+  "sample": [
+    "{\"action\": \"drink\", \"target\": \"You\", \"place\": \"stream\", \"resource\": \"water\", \"amount\": 1, \"reason\": \"To address low thirst and avoid needing food.\"}",
+    "{\n  \"action\": \"eat\",\n  \"target\": \"food\",\n  \"place\": \"house\",\n  \"resource\": \"food\",\n  \"amount\": 2,\n  \"reason\": \"Need food for day 3\"\n}",
+    "{\n  \"action\": \"give\",\n  \"target\": \"Elisa\",\n  \"place\": \"home\",\n  \"resource\": \"water\",\n  \"amount\": 1,\n  \"reason\": \"Need water for hydration\"\n}"
+  ]
+}

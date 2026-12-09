@@ -1,0 +1,25 @@
+{
+  "name": "19a-weather-off",
+  "description": "Control of 19b: same modern village of 36 people and seeds, 60 days (two years of 30 days), no weather.",
+  "seed": 42,
+  "population": 36,
+  "world": {
+    "size": 48,
+    "initial_resources": "normal",
+    "scenario": "modern_village"
+  },
+  "personality": "diverse",
+  "communication": {
+    "mode": "free"
+  },
+  "cognition": {
+    "mode": "baseline"
+  },
+  "weather": {
+    "enabled": false
+  },
+  "simulation": {
+    "duration_days": 60,
+    "autosave_every_days": 0
+  }
+}

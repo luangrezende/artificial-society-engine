@@ -1,0 +1,47 @@
+{
+  "backend": "llama-server",
+  "model": "Qwen3.5-4B-Q4_K_M",
+  "schema": "none",
+  "requests": 96,
+  "concurrency": 4,
+  "errors": 0,
+  "wall_s": 72.2,
+  "decisions_per_s": 1.33,
+  "latency_ms": {
+    "p50": 2995,
+    "p95": 4569,
+    "p99": 4892
+  },
+  "aggregate_gen_tok_s": 71.7,
+  "aggregate_prompt_tok_s": 427.0,
+  "per_seq_gen_tok_s": 21.8,
+  "avg_prompt_tokens": 321,
+  "avg_gen_tokens": 53.9,
+  "valid_rate": 0.969,
+  "validation": {
+    "ok": 93,
+    "target": 2,
+    "json": 1
+  },
+  "actions": {
+    "drink": 51,
+    "rest": 14,
+    "gather": 9,
+    "accept_trade": 7,
+    "move_to": 5,
+    "propose_trade": 4,
+    "eat": 3,
+    "talk": 2,
+    "<unparseable>": 1
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.447,
+    "infeasible_rate": 0.132
+  },
+  "sample": [
+    "{\n  \"action\": \"drink\",\n  \"target\": null,\n  \"place\": null,\n  \"resource\": \"water\",\n  \"amount\": 1,\n  \"reason\": \"thirst 43\"\n}",
+    "{\n  \"action\": \"drink\",\n  \"target\": null,\n  \"place\": null,\n  \"resource\": \"water\",\n  \"amount\": 1,\n  \"reason\": \"High thirst and recent water sharing from Bruno\"\n}",
+    "{\"action\": \"talk\", \"target\": \"#460\", \"place\": null, \"resource\": null, \"amount\": null, \"reason\": \"Ana is a friend and Bruno is lonely (77) with high openness (97), making social interaction a priority.\"}"
+  ]
+}

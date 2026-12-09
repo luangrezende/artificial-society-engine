@@ -1,0 +1,517 @@
+[
+  {
+    "mechanism": "self_model",
+    "references": [
+      "graziano2022",
+      "haber2018",
+      "conway2000",
+      "bandura1977"
+    ],
+    "proposed_implementation": "Per-agent small struct of self-estimates (own skill per action type from past outcomes, own typical need trajectory, own reliability) updated by EMA; read by the decision step. Not a language self-description.",
+    "validation_metric": "Self-estimate vs measured outcome rate per agent (calibration error); ablation: decisions with the self-model frozen or shuffled.",
+    "status": "implemented, tested, measured",
+    "engine_modules": "SelfModel in src/psyche",
+    "tests": "AgentsPredictLearnAndBuildALifeFromWhatHappened",
+    "result": "self_competence_error 0.023 ± 0.009 (12e0, n=10)",
+    "experiments": "runs/inquiry2 (Reality Inquiry A–F), docs/reports/reality-inquiry.md"
+  },
+  {
+    "mechanism": "world_model",
+    "references": [
+      "ha2018",
+      "hafner2025",
+      "haber2018",
+      "suttonbarto2018",
+      "smith2022"
+    ],
+    "proposed_implementation": "Tabular or tiny linear predictor of next observed features per (feature bucket, action) with a prediction-error EMA; sparse and local. Dyna-style replay of own transitions only.",
+    "validation_metric": "One-step held-out prediction error on own future transitions vs a no-model baseline; cost per update in ns; error must not use hidden world state.",
+    "status": "implemented, tested, measured",
+    "engine_modules": "WorldModel, predict_success/learn_outcome in src/psyche/models.cpp",
+    "tests": "WorldModelLearnsAContextDependentRegularity; ANewActionStartsFromTheAgentsOwnTrackRecord",
+    "result": "Brier minus own base-rate Brier -0.0117 ± 0.0055 (12e0, n=10); better in 40/40 runs B–E0; gain mostly on seldom-tried actions",
+    "experiments": "runs/inquiry2 (Reality Inquiry A–F), docs/reports/reality-inquiry.md"
+  },
+  {
+    "mechanism": "causal_learning",
+    "references": [
+      "gopnik2012",
+      "suttonbarto2018"
+    ],
+    "proposed_implementation": "Per-agent contingency counts P(outcome | action, context) with intervention bookkeeping (did the agent choose the action, or observe it); small confidence interval per cell.",
+    "validation_metric": "Recovery of ground-truth action-outcome contingencies in a controlled micro-world; false-causation rate when actions are confounded.",
+    "status": "partial: conditional regularities only, no interventions",
+    "engine_modules": "Hypothesis (feature-conditioned outcome) in src/psyche/psyche.cpp",
+    "tests": "HypothesisConfidenceFollowsTheEvidence",
+    "result": "supported hypotheses 0.800 ± 0.919 per run (12e0)",
+    "experiments": "runs/inquiry2 (Reality Inquiry A–F), docs/reports/reality-inquiry.md"
+  },
+  {
+    "mechanism": "curiosity_learning_progress",
+    "references": [
+      "oudeyer2007iac",
+      "schmidhuber2010",
+      "pathak2017",
+      "burda2018",
+      "gottlieb2018"
+    ],
+    "proposed_implementation": "Intrinsic reward = decrease of the world-model error EMA in a region (cell of coarse context space), not raw error; windowed difference of two EMAs.",
+    "validation_metric": "Noisy-TV test: an irreducibly random cell must not capture exploration time; exploration entropy and coverage of learnable cells vs raw-error curiosity.",
+    "status": "implemented, tested, measured",
+    "engine_modules": "DomainProgress, record_error (2-SE gate) in src/psyche/models.cpp",
+    "tests": "LearningProgressRewardsLearnableNotNoisyDomains",
+    "result": "no survival effect vs control (12b, n=10); interest entropy 1.80 bits in E0",
+    "experiments": "runs/inquiry2 (Reality Inquiry A–F), docs/reports/reality-inquiry.md"
+  },
+  {
+    "mechanism": "novelty",
+    "references": [
+      "lehman2011",
+      "mouret2015",
+      "pathak2017",
+      "oudeyer2007typology"
+    ],
+    "proposed_implementation": "Count-based novelty on coarse hashed context (visit counts per cell) with decay; optional behaviour archive for population-level diversity reporting.",
+    "validation_metric": "State coverage over time; share of time in each cell vs a random walk; population behaviour diversity (occupied archive cells).",
+    "status": "not implemented as a separate signal",
+    "engine_modules": "—",
+    "tests": "—",
+    "result": "learning progress used instead",
+    "experiments": "runs/inquiry2 (Reality Inquiry A–F), docs/reports/reality-inquiry.md"
+  },
+  {
+    "mechanism": "metacognition_calibration",
+    "references": [
+      "fleming2014",
+      "rosenthal1986",
+      "butlin2023"
+    ],
+    "proposed_implementation": "Agent stores confidence with each prediction or belief and later outcome; track Brier score and a type-2 AUROC per domain; confidence feeds exploration temperature and information seeking.",
+    "validation_metric": "Brier score and meta-d'/d' style efficiency per agent and domain; calibration slope; confidence must not be a function of ground-truth the agent cannot see.",
+    "status": "implemented, tested, measured: no benefit once the prior is good",
+    "engine_modules": "Calibration (online Platt), brier_score, expected_calibration_error",
+    "tests": "CalibrationLearnsToTemperOverconfidence; CalibrationMetricsSeparateGoodAndBadConfidence",
+    "result": "ECE 0.015 with (C) and without (B) calibration (n=10); before the prior fix 0.083 → 0.048",
+    "experiments": "runs/inquiry2 (Reality Inquiry A–F), docs/reports/reality-inquiry.md"
+  },
+  {
+    "mechanism": "knowing_unknowns",
+    "references": [
+      "fleming2014",
+      "gottlieb2018",
+      "smith2022"
+    ],
+    "proposed_implementation": "Explicit 'unknown' state per slot (place, person, resource): unvisited or stale cells carry high uncertainty and an information-gain bonus; abstention is a valid action.",
+    "validation_metric": "Rate of acting on unvisited-cell beliefs versus asking or exploring; accuracy of 'I do not know' flags against ground truth.",
+    "status": "implemented, measured",
+    "engine_modules": "PredictionRecord.known_unknown (experiences < min_experiences)",
+    "tests": "AgentsPredictLearnAndBuildALifeFromWhatHappened",
+    "result": "error when unknown 0.047 vs known 0.022 (12e0, n=10)",
+    "experiments": "runs/inquiry2 (Reality Inquiry A–F), docs/reports/reality-inquiry.md"
+  },
+  {
+    "mechanism": "hypothesis_testing",
+    "references": [
+      "gopnik2012",
+      "laird1987soar",
+      "smith2022"
+    ],
+    "proposed_implementation": "Agent keeps a small list of open hypotheses (cell with ambiguous contingency) and picks the action maximising expected disambiguation when cost is low; closes the hypothesis when the interval narrows.",
+    "validation_metric": "Hypotheses resolved per simulated day; correctness of resolved hypotheses vs ground truth; cost (resources) per resolution.",
+    "status": "implemented, tested",
+    "engine_modules": "Hypothesis lifecycle, prequential evidence, Beta posterior; conditions include the resource; psyche.belief_weight lets supported hypotheses move the options they apply to",
+    "tests": "HypothesisConfidenceFollowsTheEvidence, ALawAboutOneResourceBecomesAHypothesisNamingThatResource, ASupportedHypothesisMovesTheOptionsItAppliesToOnlyWithBeliefWeight",
+    "result": "log-loss gain of supported hypotheses 0.020 ± 0.030 (12e0); after a law change, 5.3 ± 2.8 hypotheses per run name the resource (14b); with belief_weight 1, futile attempts in days 11–14 fall from 0.95 ± 0.67 to 0.46 ± 0.27 per person-day (14j)",
+    "experiments": "runs/inquiry2 (Reality Inquiry A–F), runs/pend037, runs/pend038, docs/reports/reality-inquiry.md"
+  },
+  {
+    "mechanism": "autobiographical_memory",
+    "references": [
+      "conway2000",
+      "park2023",
+      "anderson2004actr",
+      "baddeley2000"
+    ],
+    "proposed_implementation": "Episodic ring buffer per agent with importance, time, place, people; hierarchical summaries (day, period) built by the engine, retrieval by recency x importance x relevance (as in park2023); decay as in ACT-R base-level activation.",
+    "validation_metric": "Retrieval precision at k against ground-truth event log; memory-size growth bound; retrieval time in microseconds.",
+    "status": "implemented, tested",
+    "engine_modules": "LifeEvent, Chapter (cap 256)",
+    "tests": "AgentsPredictLearnAndBuildALifeFromWhatHappened",
+    "result": "observable in minds.json and the Mind panel",
+    "experiments": "runs/inquiry2 (Reality Inquiry A–F), docs/reports/reality-inquiry.md"
+  },
+  {
+    "mechanism": "memory_provenance",
+    "references": [
+      "conway2000",
+      "park2023"
+    ],
+    "proposed_implementation": "Each memory carries a source tag (witnessed, told by X, inferred) and a confidence; told-by memories can be wrong and are never promoted to witnessed.",
+    "validation_metric": "Rate of provenance confusion; fraction of false rumours believed as a function of source trust; hallucination rate on retrieval (LLM mode: park2023 reports embellishment).",
+    "status": "implemented, tested",
+    "engine_modules": "Provenance Lived/Told/Inferred/Imagined/Reflected",
+    "tests": "GroundedReflectionHasEffectsAndInventedCitationsAreRejected",
+    "result": "reflections never stored as Lived",
+    "experiments": "runs/inquiry2 (Reality Inquiry A–F), docs/reports/reality-inquiry.md"
+  },
+  {
+    "mechanism": "theory_of_mind",
+    "references": [
+      "rabinowitz2018",
+      "wellman2001",
+      "graziano2022"
+    ],
+    "proposed_implementation": "Per-agent small belief record about each known other: last seen place, believed needs, observed action tendencies; updated only from what this agent observed.",
+    "validation_metric": "Prediction accuracy of another agent's next action vs a population-mean baseline; no access to the other's hidden state (leak test).",
+    "status": "implemented, tested, measured",
+    "engine_modules": "OtherModel (cooperation Beta, next action)",
+    "tests": "TheoryOfMindKeepsAFalseBeliefApartFromOwnKnowledge",
+    "result": "cooperation accuracy 0.666 ± 0.202, action accuracy 0.512 ± 0.080 (12e0)",
+    "experiments": "runs/inquiry2 (Reality Inquiry A–F), docs/reports/reality-inquiry.md"
+  },
+  {
+    "mechanism": "false_belief",
+    "references": [
+      "rabinowitz2018",
+      "wellman2001"
+    ],
+    "proposed_implementation": "Belief records for others are time-stamped and not updated when the other is out of view; scripted displaced-object scenario tests that the observer predicts the other's search at the old place.",
+    "validation_metric": "Sally-Anne style scenario pass rate across seeds; control with a leaky observer that must fail the test being valid.",
+    "status": "implemented, tested",
+    "engine_modules": "OtherModel.told_places → attributed false beliefs",
+    "tests": "TheoryOfMindKeepsAFalseBeliefApartFromOwnKnowledge",
+    "result": "1.200 ± 2.486 per run (12e0)",
+    "experiments": "runs/inquiry2 (Reality Inquiry A–F), docs/reports/reality-inquiry.md"
+  },
+  {
+    "mechanism": "global_workspace",
+    "references": [
+      "baars1988",
+      "dehaene2011",
+      "franklin2014lida",
+      "cogitate2025",
+      "butlin2023"
+    ],
+    "proposed_implementation": "Attention bottleneck: independent cheap modules (needs, social, threat, curiosity) each propose a salient item; the top-k by salience win a small workspace whose content is broadcast to the decision step and to memory writing.",
+    "validation_metric": "Behavioural ablation of the bottleneck (k = all vs k = 1,2,3) on decision quality and cost; workspace turnover rate. Do not report as consciousness.",
+    "status": "experimental (optional, off by default)",
+    "engine_modules": "psyche.workspace salience competition",
+    "tests": "RunsAreDeterministicAndSurviveASnapshot",
+    "result": "no behavioural benefit measured",
+    "experiments": "runs/inquiry2 (Reality Inquiry A–F), docs/reports/reality-inquiry.md"
+  },
+  {
+    "mechanism": "attention_schema",
+    "references": [
+      "graziano2022",
+      "haber2018"
+    ],
+    "proposed_implementation": "A tiny predictive model of the agent's own attention allocation (which module wins next) used to bias or damp it; also a model of others' attention for ToM.",
+    "validation_metric": "Accuracy of next-attention prediction; effect on switching cost and distractibility under a distractor scenario.",
+    "status": "experimental",
+    "engine_modules": "attention persistence prediction",
+    "tests": "—",
+    "result": "accuracy 0.935 ± 0.033 (12e0): trivially high, attention is persistent",
+    "experiments": "runs/inquiry2 (Reality Inquiry A–F), docs/reports/reality-inquiry.md"
+  },
+  {
+    "mechanism": "reflection",
+    "references": [
+      "park2023",
+      "gross1998",
+      "conway2000"
+    ],
+    "proposed_implementation": "Periodic engine-run summarisation of recent episodes into higher-level beliefs with source links; in non-LLM mode, aggregate statistics (action-outcome rates) that update strategy preferences.",
+    "validation_metric": "Downstream decision improvement with reflection on vs off; faithfulness of summaries to the episode log.",
+    "status": "implemented, tested, run with local LLM",
+    "engine_modules": "psyche_reflect in src/psyche/reflection.cpp",
+    "tests": "ReflectionPromptsStayInsideTheWorld; PromptsGiveFactsInsteadOfReadyMadeSentences; FactsPointOnlyToMemoriesThePromptShows; EveryMemoryIdInAPromptIsOneItShows; GroundedReflectionHasEffectsAndInventedCitationsAreRejected",
+    "result": "prompt echo A/B: hypothesis novelty 0.25 → 0.78 (e4b), 0.41 → 0.84 (12b) with facts instead of sentences; 0 contamination; 3.6–4.6% invented citations rejected (runs/echo)",
+    "experiments": "runs/inquiry2 (Reality Inquiry A–F), docs/reports/reality-inquiry.md"
+  },
+  {
+    "mechanism": "imagination_counterfactual",
+    "references": [
+      "ha2018",
+      "hafner2025",
+      "suttonbarto2018"
+    ],
+    "proposed_implementation": "Short Dyna-style rollouts of the agent's own learned model (1-3 steps) to rank options; at most N rollouts per decision.",
+    "validation_metric": "Decision regret with and without rollouts; model-exploitation check (rollout value vs realised value gap); cost per decision in microseconds.",
+    "status": "implemented, measured",
+    "engine_modules": "Imagined (world-model scored alternatives)",
+    "tests": "AgentsPredictLearnAndBuildALifeFromWhatHappened",
+    "result": "came true 0.975 ± 0.027 (12e0): not informative, alternatives too easy",
+    "experiments": "runs/inquiry2 (Reality Inquiry A–F), docs/reports/reality-inquiry.md"
+  },
+  {
+    "mechanism": "inner_speech",
+    "references": [
+      "park2023",
+      "baddeley2000"
+    ],
+    "proposed_implementation": "No separate mechanism proposed for non-LLM agents; for LLM-routed agents, a scratch field the agent writes and the engine stores as 'own thought' with provenance. Treat as a modelling convenience, not evidence of inner experience.",
+    "validation_metric": "Whether scratch content predicts later action beyond the observation alone; leakage of ground-truth facts into scratch text.",
+    "status": "implemented as budgeted reflection",
+    "engine_modules": "Reflection.thought",
+    "tests": "ReflectionPromptsStayInsideTheWorld; PromptsGiveFactsInsteadOfReadyMadeSentences; FactsPointOnlyToMemoriesThePromptShows; EveryMemoryIdInAPromptIsOneItShows; GroundedReflectionHasEffectsAndInventedCitationsAreRejected",
+    "result": "prompt echo A/B: hypothesis novelty 0.25 → 0.78 (e4b), 0.41 → 0.84 (12b) with facts instead of sentences; 0 contamination; 3.6–4.6% invented citations rejected (runs/echo)",
+    "experiments": "runs/inquiry2 (Reality Inquiry A–F), docs/reports/reality-inquiry.md"
+  },
+  {
+    "mechanism": "belief_revision",
+    "references": [
+      "tversky1974",
+      "simon1955",
+      "park2023"
+    ],
+    "proposed_implementation": "Belief confidence updated by evidence weight and source trust; revise on contradiction when evidence weight exceeds a threshold; include satisficing and anchoring-style biases only if the study needs them.",
+    "validation_metric": "Revision latency after a controlled change in the world; rate of belief persistence against evidence vs a Bayesian reference.",
+    "status": "implemented, measured",
+    "engine_modules": "Contradiction (self model vs recent outcomes)",
+    "tests": "—",
+    "result": "1.700 ± 1.059 revisions per run (12e0)",
+    "experiments": "runs/inquiry2 (Reality Inquiry A–F), docs/reports/reality-inquiry.md"
+  },
+  {
+    "mechanism": "social_learning",
+    "references": [
+      "bandura1977",
+      "mesoudi2006",
+      "park2023",
+      "epstein1996"
+    ],
+    "proposed_implementation": "Observe a neighbour's action and outcome and update own action values with a transmission-bias weight (success-biased, prestige-biased, conformist) set per agent.",
+    "validation_metric": "Adoption curves of a new useful behaviour; accuracy of adopted behaviour; spread of a useless one (false-positive transmission).",
+    "status": "not implemented in psyche",
+    "engine_modules": "—",
+    "tests": "—",
+    "result": "PENDENCIAS",
+    "experiments": "runs/inquiry2 (Reality Inquiry A–F), docs/reports/reality-inquiry.md"
+  },
+  {
+    "mechanism": "cultural_transmission",
+    "references": [
+      "mesoudi2006",
+      "epstein1996",
+      "altera2024sid",
+      "piao2025"
+    ],
+    "proposed_implementation": "Heritable cultural variants (norms, recipes, place names) carried in agent state, copied with error under social-learning rules; track lineage ids.",
+    "validation_metric": "Variant persistence, diversity and drift across generations vs a neutral-copying null model; do not cite Project Sid as validation.",
+    "status": "not implemented",
+    "engine_modules": "—",
+    "tests": "—",
+    "result": "PENDENCIAS",
+    "experiments": "runs/inquiry2 (Reality Inquiry A–F), docs/reports/reality-inquiry.md"
+  },
+  {
+    "mechanism": "personality_development",
+    "references": [
+      "soto2017",
+      "roberts2006",
+      "costa1992",
+      "osc2015"
+    ],
+    "proposed_implementation": "Five trait values per agent starting from the genome temperament, moved slowly by accumulated experience statistics within a clamp; rate calibrated to a study target, not copied from human effect sizes.",
+    "validation_metric": "Rank-order stability of traits over a lifetime vs a target band; trait-behaviour correlation per run; seed-to-seed variance.",
+    "status": "not implemented (ROADMAP 7.3)",
+    "engine_modules": "—",
+    "tests": "—",
+    "result": "—",
+    "experiments": "runs/inquiry2 (Reality Inquiry A–F), docs/reports/reality-inquiry.md"
+  },
+  {
+    "mechanism": "intrinsic_goals",
+    "references": [
+      "ryan2000",
+      "oudeyer2007typology",
+      "simon1955",
+      "suttonbarto2018"
+    ],
+    "proposed_implementation": "Drive weights (already ADR 0012) plus competence and relatedness satisfaction signals as extra reward terms; goal selection by satisficing against aspiration levels.",
+    "validation_metric": "Behavioural diversity across agents given identical worlds; drift of drive weights vs the daily change clamp; goal-completion rate.",
+    "status": "implemented",
+    "engine_modules": "Goal (Master/Investigate/Bond/Explore/Provide)",
+    "tests": "AgentsPredictLearnAndBuildALifeFromWhatHappened",
+    "result": "no benefit measured",
+    "experiments": "runs/inquiry2 (Reality Inquiry A–F), docs/reports/reality-inquiry.md"
+  },
+  {
+    "mechanism": "aversive_state_monitoring",
+    "references": [
+      "bechara1994",
+      "dunn2006",
+      "gross1998",
+      "long2024"
+    ],
+    "proposed_implementation": "Monitor of aggregated negative-valence variables (pain, hunger, fear) per agent, logged for welfare-style auditing by the developer; drives avoidance via the existing needs and emotions.",
+    "validation_metric": "Fraction of agent-time in extreme negative states per run (reported for the research-ethics review); correlation with design changes.",
+    "status": "implemented",
+    "engine_modules": "psyche_aversive_alarm, psyche.aversive_stop_fraction",
+    "tests": "—",
+    "result": "flagged 0.200 ± 0.422 agents per run (12e0)",
+    "experiments": "runs/inquiry2 (Reality Inquiry A–F), docs/reports/reality-inquiry.md"
+  },
+  {
+    "mechanism": "butlin_indicators/RPT-1",
+    "references": [
+      "butlin2023",
+      "butlin2025",
+      "lamme2006"
+    ],
+    "proposed_implementation": "Indicator wording (Butlin et al. 2023, Table 1): 'Input modules using algorithmic recurrence'. Feasibility note: Plausible but low value: a recurrent perception state (EMA over recent observations) per agent.",
+    "validation_metric": "Report the mechanism as present or absent in a design table (ODD, grimm2020) with its behavioural ablation; never aggregate into a score and never call it evidence of consciousness.",
+    "status": "not assessed: no consciousness claim is made (ADR 0013)"
+  },
+  {
+    "mechanism": "butlin_indicators/RPT-2",
+    "references": [
+      "butlin2023",
+      "butlin2025",
+      "lamme2006"
+    ],
+    "proposed_implementation": "Indicator wording (Butlin et al. 2023, Table 1): 'Input modules generating organised, integrated perceptual representations'. Feasibility note: Plausible: observation encoder producing a fixed-size structured feature vector (already the 42 state features); organisation, not recurrence, is the property.",
+    "validation_metric": "Report the mechanism as present or absent in a design table (ODD, grimm2020) with its behavioural ablation; never aggregate into a score and never call it evidence of consciousness.",
+    "status": "not assessed: no consciousness claim is made (ADR 0013)"
+  },
+  {
+    "mechanism": "butlin_indicators/GWT-1",
+    "references": [
+      "butlin2023",
+      "butlin2025",
+      "baars1988",
+      "franklin2014lida"
+    ],
+    "proposed_implementation": "Indicator wording (Butlin et al. 2023, Table 1): 'Multiple specialised systems capable of operating in parallel (modules)'. Feasibility note: Plausible: need, social, threat, curiosity modules are already separate scorers.",
+    "validation_metric": "Report the mechanism as present or absent in a design table (ODD, grimm2020) with its behavioural ablation; never aggregate into a score and never call it evidence of consciousness.",
+    "status": "not assessed: no consciousness claim is made (ADR 0013)"
+  },
+  {
+    "mechanism": "butlin_indicators/GWT-2",
+    "references": [
+      "butlin2023",
+      "butlin2025",
+      "baars1988",
+      "dehaene2011"
+    ],
+    "proposed_implementation": "Indicator wording (Butlin et al. 2023, Table 1): 'Limited capacity workspace, entailing a bottleneck in information flow and a selective attention mechanism'. Feasibility note: Plausible and cheap: top-k salience competition per decision.",
+    "validation_metric": "Report the mechanism as present or absent in a design table (ODD, grimm2020) with its behavioural ablation; never aggregate into a score and never call it evidence of consciousness.",
+    "status": "not assessed: no consciousness claim is made (ADR 0013)"
+  },
+  {
+    "mechanism": "butlin_indicators/GWT-3",
+    "references": [
+      "butlin2023",
+      "butlin2025",
+      "baars1988",
+      "dehaene2011"
+    ],
+    "proposed_implementation": "Indicator wording (Butlin et al. 2023, Table 1): 'Global broadcast: availability of information in the workspace to all modules'. Feasibility note: Plausible: winning items written to a shared per-agent struct read by all modules.",
+    "validation_metric": "Report the mechanism as present or absent in a design table (ODD, grimm2020) with its behavioural ablation; never aggregate into a score and never call it evidence of consciousness.",
+    "status": "not assessed: no consciousness claim is made (ADR 0013)"
+  },
+  {
+    "mechanism": "butlin_indicators/GWT-4",
+    "references": [
+      "butlin2023",
+      "butlin2025",
+      "franklin2014lida"
+    ],
+    "proposed_implementation": "Indicator wording (Butlin et al. 2023, Table 1): 'State-dependent attention, giving rise to the capacity to use the workspace to query modules in succession to perform complex tasks'. Feasibility note: Hard at microsecond budget; possible as a 2-3 step query loop for rare important decisions only.",
+    "validation_metric": "Report the mechanism as present or absent in a design table (ODD, grimm2020) with its behavioural ablation; never aggregate into a score and never call it evidence of consciousness.",
+    "status": "not assessed: no consciousness claim is made (ADR 0013)"
+  },
+  {
+    "mechanism": "butlin_indicators/HOT-1",
+    "references": [
+      "butlin2023",
+      "butlin2025",
+      "smith2022"
+    ],
+    "proposed_implementation": "Indicator wording (Butlin et al. 2023, Table 1): 'Generative, top-down or noisy perception modules'. Feasibility note: Plausible: predicted-observation prior plus noise in perception.",
+    "validation_metric": "Report the mechanism as present or absent in a design table (ODD, grimm2020) with its behavioural ablation; never aggregate into a score and never call it evidence of consciousness.",
+    "status": "not assessed: no consciousness claim is made (ADR 0013)"
+  },
+  {
+    "mechanism": "butlin_indicators/HOT-2",
+    "references": [
+      "butlin2023",
+      "butlin2025",
+      "fleming2014",
+      "rosenthal1986"
+    ],
+    "proposed_implementation": "Indicator wording (Butlin et al. 2023, Table 1): 'Metacognitive monitoring distinguishing reliable perceptual representations from noise'. Feasibility note: Plausible: reliability estimate per observation channel (see metacognition_calibration).",
+    "validation_metric": "Report the mechanism as present or absent in a design table (ODD, grimm2020) with its behavioural ablation; never aggregate into a score and never call it evidence of consciousness.",
+    "status": "not assessed: no consciousness claim is made (ADR 0013)"
+  },
+  {
+    "mechanism": "butlin_indicators/HOT-3",
+    "references": [
+      "butlin2023",
+      "butlin2025",
+      "fleming2014",
+      "rosenthal1986"
+    ],
+    "proposed_implementation": "Indicator wording (Butlin et al. 2023, Table 1): 'Agency guided by a general belief-formation and action selection system, and a strong disposition to update beliefs in accordance with the outputs of metacognitive monitoring'. Feasibility note: Plausible: confidence-weighted belief update feeding the decision step.",
+    "validation_metric": "Report the mechanism as present or absent in a design table (ODD, grimm2020) with its behavioural ablation; never aggregate into a score and never call it evidence of consciousness.",
+    "status": "not assessed: no consciousness claim is made (ADR 0013)"
+  },
+  {
+    "mechanism": "butlin_indicators/HOT-4",
+    "references": [
+      "butlin2023",
+      "butlin2025",
+      "butlin2023"
+    ],
+    "proposed_implementation": "Indicator wording (Butlin et al. 2023, Table 1): 'Sparse and smooth coding generating a 'quality space''. Feasibility note: Unclear for a small per-agent network; would need a representation-level analysis, not a mechanism.",
+    "validation_metric": "Report the mechanism as present or absent in a design table (ODD, grimm2020) with its behavioural ablation; never aggregate into a score and never call it evidence of consciousness.",
+    "status": "not assessed: no consciousness claim is made (ADR 0013)"
+  },
+  {
+    "mechanism": "butlin_indicators/AST-1",
+    "references": [
+      "butlin2023",
+      "butlin2025",
+      "graziano2022"
+    ],
+    "proposed_implementation": "Indicator wording (Butlin et al. 2023, Table 1): 'A predictive model representing and enabling control over the current state of attention'. Feasibility note: Plausible: small attention-prediction model (see attention_schema).",
+    "validation_metric": "Report the mechanism as present or absent in a design table (ODD, grimm2020) with its behavioural ablation; never aggregate into a score and never call it evidence of consciousness.",
+    "status": "not assessed: no consciousness claim is made (ADR 0013)"
+  },
+  {
+    "mechanism": "butlin_indicators/PP-1",
+    "references": [
+      "butlin2023",
+      "butlin2025",
+      "smith2022"
+    ],
+    "proposed_implementation": "Indicator wording (Butlin et al. 2023, Table 1): 'Input modules using predictive coding'. Feasibility note: Plausible in a reduced form: prediction-error-weighted updates in the observation encoder.",
+    "validation_metric": "Report the mechanism as present or absent in a design table (ODD, grimm2020) with its behavioural ablation; never aggregate into a score and never call it evidence of consciousness.",
+    "status": "not assessed: no consciousness claim is made (ADR 0013)"
+  },
+  {
+    "mechanism": "butlin_indicators/AE-1",
+    "references": [
+      "butlin2023",
+      "butlin2025",
+      "suttonbarto2018",
+      "ryan2000"
+    ],
+    "proposed_implementation": "Indicator wording (Butlin et al. 2023, Table 1): 'Agency: Learning from feedback and selecting outputs so as to pursue goals, especially where this involves flexible responsiveness to competing goals'. Feasibility note: Already present: per-agent Q-network plus motive weights (ADR 0012).",
+    "validation_metric": "Report the mechanism as present or absent in a design table (ODD, grimm2020) with its behavioural ablation; never aggregate into a score and never call it evidence of consciousness.",
+    "status": "not assessed: no consciousness claim is made (ADR 0013)"
+  },
+  {
+    "mechanism": "butlin_indicators/AE-2",
+    "references": [
+      "butlin2023",
+      "butlin2025",
+      "haber2018",
+      "ha2018"
+    ],
+    "proposed_implementation": "Indicator wording (Butlin et al. 2023, Table 1): 'Embodiment: Modeling output-input contingencies, including some systematic effects, and using this model in perception or control'. Feasibility note: Plausible: action-conditioned forward model of own observations (see world_model).",
+    "validation_metric": "Report the mechanism as present or absent in a design table (ODD, grimm2020) with its behavioural ablation; never aggregate into a score and never call it evidence of consciousness.",
+    "status": "not assessed: no consciousness claim is made (ADR 0013)"
+  }
+]

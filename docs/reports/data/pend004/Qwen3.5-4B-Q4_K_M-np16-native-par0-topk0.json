@@ -1,0 +1,22 @@
+{
+ "backend": "native",
+ "requests": 96,
+ "wall_s": 35.51,
+ "decisions_per_s": 2.7,
+ "aggregate_gen_tok_s": 84.5,
+ "aggregate_prompt_tok_s": 868.7,
+ "avg_gen_tokens": 31.2,
+ "valid_rate": 1.0,
+ "sample": [
+  "{\n \"action\": \"rest\",\n \"reason\": \"High fatigue (64) requires recovery before continuing activities.\"\n}",
+  "{\n \"action\": \"move_to\",\n \"place\": \"berry_bushes\",\n \"reason\": \"Filling hunger; berries were found previously.\"\n}",
+  "{\n \"action\": \"drink\",\n \"reason\": \"Thirst is high (73) and I remember Bruno shared water yesterday.\"\n}"
+ ],
+ "slots": 16,
+ "parallel_sampling": false,
+ "grammar_on_top_k": false,
+ "steps": 213,
+ "decode_ms": 10899.1,
+ "sample_ms": 24521.2,
+ "label": "native parallel_sampling=0 grammar_on_top_k=0"
+}

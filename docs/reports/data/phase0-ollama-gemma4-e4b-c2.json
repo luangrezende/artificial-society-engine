@@ -1,0 +1,29 @@
+{
+  "backend": "ollama",
+  "model": "gemma4:e4b",
+  "requests": 48,
+  "concurrency": 2,
+  "errors": 0,
+  "wall_s": 12.06,
+  "decisions_per_s": 3.98,
+  "latency_ms": {
+    "p50": 462,
+    "p95": 661,
+    "p99": 1213
+  },
+  "aggregate_gen_tok_s": 156.3,
+  "aggregate_prompt_tok_s": 1283.9,
+  "per_seq_gen_tok_s": 118.9,
+  "avg_prompt_tokens": 323,
+  "avg_gen_tokens": 39.3,
+  "valid_rate": 0.667,
+  "validation": {
+    "ok": 32,
+    "place": 16
+  },
+  "sample": [
+    "{\n  \"action\": \"move_to\",\n  \"reason\": \"High hunger and loneliness, need food and company.\",\n  \"place\": \"storehouse\"\n}",
+    "{\n  \"action\": \"move_to\",\n  \"reason\": \"Fatigue is high and I need to rest or find resources.\",\n  \"place\": \"home\"\n}",
+    "{\n  \"action\": \"move_to\",\n  \"reason\": \"Critical hunger and no water\",\n  \"place\": \"storehouse\"\n}"
+  ]
+}

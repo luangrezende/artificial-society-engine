@@ -1,0 +1,27 @@
+{
+  "name": "16c-materials-local",
+  "description": "Modern village, 60 days, wood and stone made locally by sawmill and quarry (a brickworks waits until some building uses brick).",
+  "seed": 42,
+  "population": 10,
+  "world": {
+    "size": 64,
+    "initial_resources": "normal",
+    "scenario": "modern_village"
+  },
+  "personality": "diverse",
+  "communication": {
+    "mode": "free"
+  },
+  "cognition": {
+    "mode": "baseline"
+  },
+  "modern": {
+    "production": true,
+    "departure": 0,
+    "partner_arrival": 0
+  },
+  "simulation": {
+    "duration_days": 60,
+    "autosave_every_days": 0
+  }
+}

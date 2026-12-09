@@ -1,0 +1,12 @@
+{
+  "question": "PEND-015: is the smaller cost at influence 0.1 seen in GENESIS also absent in the established village over 120 days?",
+  "base": "experiments/11d-village-brain-learning.json",
+  "days": 120,
+  "seeds": [1, 40],
+  "reference": "frozen",
+  "variants": {
+    "frozen": {"brain.learning": false},
+    "social_inf01": {"brain.influence": 0.1},
+    "social_inf005": {"brain.influence": 0.05}
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "backend": "llama-server",
+  "model": "Qwen3.5-4B-Q4_K_M",
+  "schema": "none",
+  "requests": 96,
+  "concurrency": 4,
+  "errors": 0,
+  "wall_s": 71.02,
+  "decisions_per_s": 1.35,
+  "latency_ms": {
+    "p50": 2868,
+    "p95": 4304,
+    "p99": 4717
+  },
+  "aggregate_gen_tok_s": 75.3,
+  "aggregate_prompt_tok_s": 434.1,
+  "per_seq_gen_tok_s": 23.6,
+  "avg_prompt_tokens": 321,
+  "avg_gen_tokens": 55.7,
+  "valid_rate": 1.0,
+  "validation": {
+    "ok": 96
+  },
+  "actions": {
+    "drink": 47,
+    "rest": 18,
+    "gather": 10,
+    "accept_trade": 8,
+    "move_to": 8,
+    "eat": 2,
+    "explore": 1,
+    "talk": 1,
+    "propose_trade": 1
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.447,
+    "infeasible_rate": 0.118
+  },
+  "sample": [
+    "{\"action\": \"explore\", \"target\": null, \"place\": \"berry_bushes\", \"resource\": \"food\", \"amount\": \"1\", \"reason\": \"memory suggests food here and hunger is high\"}",
+    "{\n  \"action\": \"eat\",\n  \"target\": null,\n  \"place\": null,\n  \"resource\": \"food\",\n  \"amount\": 1,\n  \"reason\": \"High hunger (81) needs immediate attention.\"\n}",
+    "{\n  \"action\": \"drink\",\n  \"target\": \"\",\n  \"place\": \"\",\n  \"resource\": \"water\",\n  \"amount\": 1,\n  \"reason\": \"High thirst (73), remembered Bruno shared water yesterday.\"\n}"
+  ]
+}

@@ -1,0 +1,613 @@
+{
+ "question": "PEND-032: does Plant (sow 1 food on open ground, it becomes an empty field that regrows) let a village above ~400 people feed itself?",
+ "date": "2026-12-05",
+ "build": "build/observatory (with Plant) vs control: same tree with the Plant affordance line removed from src/cognition/observation.cpp",
+ "control_equals_pre_plant_code": "control state_hash equals the PEND-031 runs for all 5 seeds at 3000 people / 10 days (f248e3126fc9e113, ce3d5728a69e4e3f, b6f14038851bc7d8, f2ec01408d816638, 344805c87ea46c70)",
+ "config": "experiments/05c-mode-baseline.json, cognition baseline (instincts), seeds 1-5, --days 10, --population 1000 and 3000",
+ "stat": "paired by seed, after - before, mean and sample sd over n=5",
+ "survival_10_days": {
+  "population_1000": {
+   "alive": {
+    "before": [
+     591,
+     538,
+     517,
+     665,
+     529
+    ],
+    "after": [
+     723,
+     700,
+     704,
+     843,
+     683
+    ],
+    "before_mean": 568,
+    "after_mean": 730.6,
+    "paired_diff_mean": 162.6,
+    "paired_diff_sd": 21.46625258399798
+   },
+   "starved": {
+    "before": [
+     428,
+     477,
+     507,
+     361,
+     486
+    ],
+    "after": [
+     300,
+     311,
+     314,
+     184,
+     333
+    ],
+    "before_mean": 451.8,
+    "after_mean": 288.4,
+    "paired_diff_mean": -163.4,
+    "paired_diff_sd": 24.643457549621562
+   },
+   "sown": {
+    "before": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "after": [
+     248,
+     249,
+     241,
+     300,
+     242
+    ],
+    "before_mean": 0,
+    "after_mean": 256,
+    "paired_diff_mean": 256,
+    "paired_diff_sd": 24.849547279578356
+   },
+   "births": {
+    "before": [
+     21,
+     20,
+     26,
+     33,
+     20
+    ],
+    "after": [
+     25,
+     16,
+     21,
+     33,
+     23
+    ],
+    "before_mean": 24,
+    "after_mean": 23.6,
+    "paired_diff_mean": -0.4,
+    "paired_diff_sd": 4.03732584763727
+   },
+   "food_land": {
+    "before": [
+     2532,
+     2771,
+     3173,
+     2416,
+     2118
+    ],
+    "after": [
+     3105,
+     3536,
+     3326,
+     3402,
+     2944
+    ],
+    "before_mean": 2602,
+    "after_mean": 3262.6,
+    "paired_diff_mean": 660.6,
+    "paired_diff_sd": 319.9504649160554
+   },
+   "wall_s": {
+    "before": [
+     21.0,
+     20.6,
+     20.2,
+     22.3,
+     20.2
+    ],
+    "after": [
+     21.5,
+     21.3,
+     20.9,
+     21.3,
+     20.5
+    ],
+    "before_mean": 20.86,
+    "after_mean": 21.1,
+    "paired_diff_mean": 0.23999999999999985,
+    "paired_diff_sd": 0.7127411872482182
+   },
+   "conservation_ok": true
+  },
+  "population_3000": {
+   "alive": {
+    "before": [
+     776,
+     790,
+     793,
+     676,
+     798
+    ],
+    "after": [
+     1109,
+     1134,
+     1099,
+     989,
+     1196
+    ],
+    "before_mean": 766.6,
+    "after_mean": 1105.4,
+    "paired_diff_mean": 338.8,
+    "paired_diff_sd": 36.42389325703665
+   },
+   "starved": {
+    "before": [
+     2224,
+     2209,
+     2211,
+     2324,
+     2197
+    ],
+    "after": [
+     1896,
+     1878,
+     1909,
+     2010,
+     1800
+    ],
+    "before_mean": 2233,
+    "after_mean": 1898.6,
+    "paired_diff_mean": -334.4,
+    "paired_diff_sd": 36.86868590009685
+   },
+   "sown": {
+    "before": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "after": [
+     415,
+     425,
+     439,
+     458,
+     452
+    ],
+    "before_mean": 0,
+    "after_mean": 437.8,
+    "paired_diff_mean": 437.8,
+    "paired_diff_sd": 17.991664736760743
+   },
+   "births": {
+    "before": [
+     6,
+     7,
+     6,
+     7,
+     2
+    ],
+    "after": [
+     10,
+     19,
+     12,
+     5,
+     5
+    ],
+    "before_mean": 5.6,
+    "after_mean": 10.2,
+    "paired_diff_mean": 4.6,
+    "paired_diff_sd": 5.079370039680118
+   },
+   "food_land": {
+    "before": [
+     338,
+     323,
+     328,
+     1686,
+     288
+    ],
+    "after": [
+     1329,
+     971,
+     1528,
+     2965,
+     646
+    ],
+    "before_mean": 592.6,
+    "after_mean": 1487.8,
+    "paired_diff_mean": 895.2,
+    "paired_diff_sd": 386.9996124029067
+   },
+   "wall_s": {
+    "before": [
+     72.9,
+     70.8,
+     75.3,
+     77.8,
+     58.7
+    ],
+    "after": [
+     71.9,
+     74.0,
+     74.3,
+     76.2,
+     58.1
+    ],
+    "before_mean": 71.1,
+    "after_mean": 70.9,
+    "paired_diff_mean": -0.19999999999999857,
+    "paired_diff_sd": 1.9339079605813718
+   },
+   "conservation_ok": true
+  }
+ },
+ "trajectory_20_days_1000_people": {
+  "before-seed1": {
+   "alive_by_day": [
+    1000,
+    1000,
+    1000,
+    1001,
+    1000,
+    945,
+    833,
+    746,
+    675,
+    625,
+    590,
+    552,
+    530,
+    505,
+    482,
+    442,
+    404,
+    393,
+    386,
+    361
+   ],
+   "fields_sown_days_0_9": 0,
+   "fields_sown_days_10_19": 0,
+   "state_hash": "14c26372754595db"
+  },
+  "before-seed2": {
+   "alive_by_day": [
+    1000,
+    999,
+    999,
+    1002,
+    1007,
+    959,
+    855,
+    751,
+    666,
+    592,
+    538,
+    485,
+    450,
+    419,
+    396,
+    378,
+    367,
+    354,
+    338,
+    321
+   ],
+   "fields_sown_days_0_9": 0,
+   "fields_sown_days_10_19": 0,
+   "state_hash": "a2754fcf4e98326a"
+  },
+  "after-seed1": {
+   "alive_by_day": [
+    1000,
+    1000,
+    1001,
+    1003,
+    1008,
+    992,
+    914,
+    849,
+    808,
+    759,
+    723,
+    691,
+    667,
+    642,
+    637,
+    624,
+    622,
+    615,
+    598,
+    583
+   ],
+   "fields_sown_days_0_9": 248,
+   "fields_sown_days_10_19": 71,
+   "state_hash": "3d9b0a881bf63442"
+  },
+  "after-seed2": {
+   "alive_by_day": [
+    1000,
+    999,
+    1000,
+    1000,
+    1002,
+    993,
+    935,
+    872,
+    793,
+    736,
+    699,
+    670,
+    640,
+    606,
+    582,
+    539,
+    516,
+    501,
+    498,
+    492
+   ],
+   "fields_sown_days_0_9": 249,
+   "fields_sown_days_10_19": 53,
+   "state_hash": "2557ff2a03e8493e"
+  }
+ },
+ "determinism": {
+  "05c_default_3_days_hash_twice": "0a943344ac8de510",
+  "fields_sown_05c_30_people_3_days": 8
+ },
+ "brain_side": "docs/reports/pend032-plant-brain.md (session 6c): GENESIS no established effect; established village learning network +3.60 +/- 1.51 alive (95% CI), frozen and instincts not established",
+ "runs": {
+  "before-p1000-s1": {
+   "alive": 591,
+   "starved": 428,
+   "sown": 0,
+   "births": 21,
+   "food_land": 2532,
+   "food_stored": 11,
+   "food_carried": 532,
+   "wall_s": 21.0,
+   "hash": "dea41dc1b673aa35",
+   "conservation_ok": true
+  },
+  "before-p1000-s2": {
+   "alive": 538,
+   "starved": 477,
+   "sown": 0,
+   "births": 20,
+   "food_land": 2771,
+   "food_stored": 14,
+   "food_carried": 422,
+   "wall_s": 20.6,
+   "hash": "3d4115ac3f27835a",
+   "conservation_ok": true
+  },
+  "before-p1000-s3": {
+   "alive": 517,
+   "starved": 507,
+   "sown": 0,
+   "births": 26,
+   "food_land": 3173,
+   "food_stored": 14,
+   "food_carried": 368,
+   "wall_s": 20.2,
+   "hash": "3d4550e7cf42e9c2",
+   "conservation_ok": true
+  },
+  "before-p1000-s4": {
+   "alive": 665,
+   "starved": 361,
+   "sown": 0,
+   "births": 33,
+   "food_land": 2416,
+   "food_stored": 8,
+   "food_carried": 521,
+   "wall_s": 22.3,
+   "hash": "5324abb8773fa3bd",
+   "conservation_ok": true
+  },
+  "before-p1000-s5": {
+   "alive": 529,
+   "starved": 486,
+   "sown": 0,
+   "births": 20,
+   "food_land": 2118,
+   "food_stored": 21,
+   "food_carried": 534,
+   "wall_s": 20.2,
+   "hash": "be3d93e3559534ee",
+   "conservation_ok": true
+  },
+  "before-p3000-s1": {
+   "alive": 776,
+   "starved": 2224,
+   "sown": 0,
+   "births": 6,
+   "food_land": 338,
+   "food_stored": 32,
+   "food_carried": 525,
+   "wall_s": 72.9,
+   "hash": "f248e3126fc9e113",
+   "conservation_ok": true
+  },
+  "before-p3000-s2": {
+   "alive": 790,
+   "starved": 2209,
+   "sown": 0,
+   "births": 7,
+   "food_land": 323,
+   "food_stored": 27,
+   "food_carried": 599,
+   "wall_s": 70.8,
+   "hash": "ce3d5728a69e4e3f",
+   "conservation_ok": true
+  },
+  "before-p3000-s3": {
+   "alive": 793,
+   "starved": 2211,
+   "sown": 0,
+   "births": 6,
+   "food_land": 328,
+   "food_stored": 30,
+   "food_carried": 539,
+   "wall_s": 75.3,
+   "hash": "b6f14038851bc7d8",
+   "conservation_ok": true
+  },
+  "before-p3000-s4": {
+   "alive": 676,
+   "starved": 2324,
+   "sown": 0,
+   "births": 7,
+   "food_land": 1686,
+   "food_stored": 23,
+   "food_carried": 538,
+   "wall_s": 77.8,
+   "hash": "f2ec01408d816638",
+   "conservation_ok": true
+  },
+  "before-p3000-s5": {
+   "alive": 798,
+   "starved": 2197,
+   "sown": 0,
+   "births": 2,
+   "food_land": 288,
+   "food_stored": 20,
+   "food_carried": 465,
+   "wall_s": 58.7,
+   "hash": "344805c87ea46c70",
+   "conservation_ok": true
+  },
+  "after-p1000-s1": {
+   "alive": 723,
+   "starved": 300,
+   "sown": 248,
+   "births": 25,
+   "food_land": 3105,
+   "food_stored": 6,
+   "food_carried": 563,
+   "wall_s": 21.5,
+   "hash": "8879945485ce8241",
+   "conservation_ok": true
+  },
+  "after-p1000-s2": {
+   "alive": 700,
+   "starved": 311,
+   "sown": 249,
+   "births": 16,
+   "food_land": 3536,
+   "food_stored": 8,
+   "food_carried": 507,
+   "wall_s": 21.3,
+   "hash": "0ba57bfd40030838",
+   "conservation_ok": true
+  },
+  "after-p1000-s3": {
+   "alive": 704,
+   "starved": 314,
+   "sown": 241,
+   "births": 21,
+   "food_land": 3326,
+   "food_stored": 7,
+   "food_carried": 488,
+   "wall_s": 20.9,
+   "hash": "3a81fadcb4a3b3d3",
+   "conservation_ok": true
+  },
+  "after-p1000-s4": {
+   "alive": 843,
+   "starved": 184,
+   "sown": 300,
+   "births": 33,
+   "food_land": 3402,
+   "food_stored": 13,
+   "food_carried": 653,
+   "wall_s": 21.3,
+   "hash": "0ebdccd17ccb18c1",
+   "conservation_ok": true
+  },
+  "after-p1000-s5": {
+   "alive": 683,
+   "starved": 333,
+   "sown": 242,
+   "births": 23,
+   "food_land": 2944,
+   "food_stored": 16,
+   "food_carried": 594,
+   "wall_s": 20.5,
+   "hash": "7da3f48af7c3ef19",
+   "conservation_ok": true
+  },
+  "after-p3000-s1": {
+   "alive": 1109,
+   "starved": 1896,
+   "sown": 415,
+   "births": 10,
+   "food_land": 1329,
+   "food_stored": 36,
+   "food_carried": 845,
+   "wall_s": 71.9,
+   "hash": "a9c975ae8b7615fc",
+   "conservation_ok": true
+  },
+  "after-p3000-s2": {
+   "alive": 1134,
+   "starved": 1878,
+   "sown": 425,
+   "births": 19,
+   "food_land": 971,
+   "food_stored": 63,
+   "food_carried": 824,
+   "wall_s": 74.0,
+   "hash": "85e60c45e4e63dc0",
+   "conservation_ok": true
+  },
+  "after-p3000-s3": {
+   "alive": 1099,
+   "starved": 1909,
+   "sown": 439,
+   "births": 12,
+   "food_land": 1528,
+   "food_stored": 36,
+   "food_carried": 944,
+   "wall_s": 74.3,
+   "hash": "364b0dd00f3d022a",
+   "conservation_ok": true
+  },
+  "after-p3000-s4": {
+   "alive": 989,
+   "starved": 2010,
+   "sown": 458,
+   "births": 5,
+   "food_land": 2965,
+   "food_stored": 27,
+   "food_carried": 753,
+   "wall_s": 76.2,
+   "hash": "a8929c6b2f8da7e2",
+   "conservation_ok": true
+  },
+  "after-p3000-s5": {
+   "alive": 1196,
+   "starved": 1800,
+   "sown": 452,
+   "births": 5,
+   "food_land": 646,
+   "food_stored": 37,
+   "food_carried": 926,
+   "wall_s": 58.1,
+   "hash": "89cc369980ac8a26",
+   "conservation_ok": true
+  }
+ }
+}

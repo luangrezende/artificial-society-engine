@@ -1,0 +1,42 @@
+{
+  "seed": 42,
+  "population": 10,
+  "world": {
+    "size": 64,
+    "initial_resources": "normal",
+    "scenario": "genesis"
+  },
+  "personality": "diverse",
+  "communication": {
+    "mode": "limited",
+    "max_messages_per_day": 0
+  },
+  "cognition": {
+    "mode": "baseline",
+    "persistent_memory": true
+  },
+  "brain": {
+    "enabled": true,
+    "learning": true
+  },
+  "simulation": {
+    "duration_days": 15,
+    "autosave_every_days": 5
+  },
+  "name": "14i-no-talk-E0",
+  "description": "Collective intelligence: E0 where nobody can send a message (limited, 0 per day).",
+  "psyche": {
+    "enabled": true,
+    "world_model": true,
+    "curiosity": true,
+    "metacognition": true,
+    "self_model": true,
+    "theory_of_mind": true,
+    "hypotheses": true,
+    "imagination": true,
+    "goals": true,
+    "workspace": true,
+    "reflection": false,
+    "aversive_stop_fraction": 0.0
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "question": "PEND-012 replication in the control scenario (established village): effect of learning on survival.",
+  "base": "experiments/11d-village-brain-learning.json",
+  "days": 40,
+  "seeds": [1, 60],
+  "reference": "frozen",
+  "variants": {
+    "frozen": {"brain.learning": false},
+    "personal_hl24_inf05": {},
+    "personal_hl72_inf025": {"brain.half_life_hours": 72.0, "brain.influence": 0.25},
+    "survival_hl72_inf025": {"brain.half_life_hours": 72.0, "brain.influence": 0.25, "brain.survival_reward_only": true},
+    "instinct": {"brain.enabled": false}
+  }
+}

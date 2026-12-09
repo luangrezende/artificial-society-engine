@@ -1,0 +1,44 @@
+{
+  "backend": "llama-server",
+  "model": "Qwen3.5-4B-Q4_K_M",
+  "schema": "dynamic",
+  "requests": 96,
+  "concurrency": 4,
+  "errors": 0,
+  "wall_s": 64.48,
+  "decisions_per_s": 1.49,
+  "latency_ms": {
+    "p50": 2624,
+    "p95": 3726,
+    "p99": 6421
+  },
+  "aggregate_gen_tok_s": 51.3,
+  "aggregate_prompt_tok_s": 478.1,
+  "per_seq_gen_tok_s": 16.5,
+  "avg_prompt_tokens": 321,
+  "avg_gen_tokens": 34.5,
+  "valid_rate": 1.0,
+  "validation": {
+    "ok": 96
+  },
+  "actions": {
+    "drink": 47,
+    "rest": 15,
+    "move_to": 9,
+    "accept_trade": 9,
+    "gather": 8,
+    "eat": 3,
+    "propose_trade": 3,
+    "talk": 2
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.447,
+    "infeasible_rate": 0.132
+  },
+  "sample": [
+    "{\"action\": \"drink\", \"reason\": \"Thirst is critical (43) and I have no water in inventory.\"}",
+    "{\"action\": \"drink\", \"reason\": \"Thirst is critical (73) and I have water in inventory.\"}",
+    "{\n  \"action\": \"eat\",\n  \"reason\": \"Reduce critical hunger (81) with available food before it becomes more urgent.\"\n}"
+  ]
+}

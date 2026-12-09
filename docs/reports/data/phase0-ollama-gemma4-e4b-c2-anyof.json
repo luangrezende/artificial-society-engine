@@ -1,0 +1,29 @@
+{
+  "backend": "ollama",
+  "model": "gemma4:e4b",
+  "schema": "dynamic",
+  "requests": 48,
+  "concurrency": 2,
+  "errors": 0,
+  "wall_s": 8.98,
+  "decisions_per_s": 5.34,
+  "latency_ms": {
+    "p50": 356,
+    "p95": 531,
+    "p99": 838
+  },
+  "aggregate_gen_tok_s": 207.1,
+  "aggregate_prompt_tok_s": 1723.9,
+  "per_seq_gen_tok_s": 150.8,
+  "avg_prompt_tokens": 323,
+  "avg_gen_tokens": 38.8,
+  "valid_rate": 1.0,
+  "validation": {
+    "ok": 48
+  },
+  "sample": [
+    "{\n  \"action\": \"move_to\",\n  \"place\": \"storehouse\",\n  \"reason\": \"Need food and to address high hunger.\"\n}",
+    "{\n  \"action\": \"move_to\",\n  \"place\": \"storehouse\",\n  \"reason\": \"Need food and water, storehouse might have supplies.\"\n}",
+    "{\n  \"action\": \"move_to\",\n  \"place\": \"storehouse\",\n  \"reason\": \"Need water and food, storehouse might have supplies.\"\n}"
+  ]
+}

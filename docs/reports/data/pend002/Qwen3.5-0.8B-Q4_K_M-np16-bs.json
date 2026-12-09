@@ -1,0 +1,47 @@
+{
+  "backend": "llama-server",
+  "model": "Qwen3.5-0.8B-Q4_K_M",
+  "schema": "dynamic",
+  "requests": 96,
+  "concurrency": 16,
+  "errors": 0,
+  "wall_s": 50.96,
+  "decisions_per_s": 1.88,
+  "latency_ms": {
+    "p50": 7818,
+    "p95": 11562,
+    "p99": 13678
+  },
+  "aggregate_gen_tok_s": 78.8,
+  "aggregate_prompt_tok_s": 604.9,
+  "per_seq_gen_tok_s": 6.1,
+  "avg_prompt_tokens": 321,
+  "avg_gen_tokens": 41.9,
+  "valid_rate": 1.0,
+  "validation": {
+    "ok": 96
+  },
+  "actions": {
+    "gather": 24,
+    "move_to": 23,
+    "eat": 14,
+    "idle": 10,
+    "share_info": 9,
+    "give": 8,
+    "drink": 4,
+    "sleep": 1,
+    "leave_group": 1,
+    "form_group": 1,
+    "propose_trade": 1
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.263,
+    "infeasible_rate": 0.039
+  },
+  "sample": [
+    "{\n  \"action\": \"eat\",\n  \"reason\": \"hunger 46 requires food to be satisfied.\"\n}",
+    "{\n  \"action\": \"eat\",\n  \"reason\": \"Hunger is critical (97) and food is available in inventory.\"\n}",
+    "{\n  \"action\": \"eat\",\n  \"reason\": \"Hunger is critical (43/100) and needs food from nearby.\"\n}"
+  ]
+}

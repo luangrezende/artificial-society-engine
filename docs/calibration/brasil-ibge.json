@@ -1,0 +1,22 @@
+{
+  "name": "Brasil (IBGE)",
+  "note": "Reference values for calibrating the modern village. Each target names its source; the village is small, so compare means over seeds, never one run.",
+  "targets": {
+    "life_expectancy": {"value": 76.4, "unit": "years", "source": "IBGE, Tábua Completa de Mortalidade 2023 (both sexes); 2024: 76.6", "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/41984-em-2023-expectativa-de-vida-chega-aos-76-4-anos-e-supera-patamar-pre-pandemia"},
+    "infant_mortality": {"value": 12.5, "unit": "per 1000 births", "source": "IBGE, Tábua Completa de Mortalidade 2023", "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/41984-em-2023-expectativa-de-vida-chega-aos-76-4-anos-e-supera-patamar-pre-pandemia"},
+    "fertility": {"value": 1.55, "unit": "children per woman (TFR)", "source": "IBGE, Censo 2022", "url": "https://agenciagov.ebc.com.br/noticias/202506/censo-2022-brasil-tem-o-menor-numero-de-filhos-por-muher-da-historia"},
+    "mother_age": {"value": 28.1, "unit": "years (mean age at childbearing)", "source": "IBGE, Censo 2022", "url": "https://agenciagov.ebc.com.br/noticias/202506/censo-2022-brasil-tem-o-menor-numero-de-filhos-por-muher-da-historia"},
+    "median_age": {"value": 35.0, "unit": "years", "source": "IBGE, Censo 2022", "url": "https://agenciagov.ebc.com.br/noticias/202310/censo-2022-numero-de-idosos-na-populacao-do-pais-cresceu-57-4-em-12-anos"},
+    "share_0_14": {"value": 0.198, "unit": "share of population", "source": "IBGE, Censo 2022", "url": "https://agenciagov.ebc.com.br/noticias/202310/censo-2022-numero-de-idosos-na-populacao-do-pais-cresceu-57-4-em-12-anos"},
+    "share_65_plus": {"value": 0.109, "unit": "share of population", "source": "IBGE, Censo 2022", "url": "https://agenciagov.ebc.com.br/noticias/202310/censo-2022-numero-de-idosos-na-populacao-do-pais-cresceu-57-4-em-12-anos"},
+    "unemployment": {"value": 0.066, "unit": "share of the labour force", "source": "IBGE, PNAD Contínua, 2024 annual mean", "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/42531-taxa-de-desocupacao-fica-em-6-2-em-dezembro-e-media-do-ano-fica-em-6-6-menor-patamar-da-serie-historica"},
+    "same_sex_pairs": {"value": 0.0054, "unit": "share of households whose head and spouse are of the same sex (the village measures couples formed, a slightly larger base); adults who state an orientation: 1.24% homosexual, 0.72% bisexual (PNS 2019)", "source": "IBGE, Censo 2022 (households); PNS 2019 (orientation)", "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-noticias/noticias/41663-censo-2022-em-12-anos-proporcao-de-mulheres-responsaveis-por-domicilios-avanca-e-se-equipara-a-de-homens"},
+    "gini": {"value": 0.506, "unit": "Gini of household income per capita (the village measures wealth, which is more unequal than income)", "source": "IBGE, PNAD Contínua 2024", "url": "https://agenciadenoticias.ibge.gov.br/pt/agencia-noticias/43302-rendimento-per-capita-e-recorde-e-desigualdades-caem-ao-menor-nivel-desde-2012.html?lang=pt-BR"},
+    "faith": {
+      "value": {"catholic": 0.567, "evangelical": 0.269, "none": 0.093, "spiritist": 0.018, "afro_brazilian": 0.010},
+      "unit": "share of people aged 10+ (other religions, 3.3%, have no counterpart in the village)",
+      "source": "IBGE, Censo 2022 (religion results released June 2025)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202506/censo-2022-catolicos-seguem-em-queda-evangelicos-e-sem-religiao-crescem-no-pais"
+    }
+  }
+}

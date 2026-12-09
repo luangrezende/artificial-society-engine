@@ -1,0 +1,41 @@
+{
+  "framework": "ai-engine-tools",
+  "channel": "stable",
+  "scope": "project",
+  "profiles": [
+    "native-systems",
+    "local-ai",
+    "infra",
+    "artificial-society"
+  ],
+  "plugins": [
+    "ai-engineering",
+    "local-ai",
+    "native-systems",
+    "research-methods",
+    "simulation-science"
+  ],
+  "mcp": [],
+  "stack": {
+    "languages": [
+      "cpp"
+    ],
+    "frameworks": [],
+    "tests": [],
+    "tools": [
+      "github-actions"
+    ],
+    "architecture": [],
+    "signals": [
+      "llama-cpp"
+    ],
+    "summary": "cpp"
+  },
+  "managed": {},
+  "installedAt": "2026-12-04T15:51:53.8543845-03:00",
+  "profileOff": [
+    "frontend-design@claude-plugins-official",
+    "csharp-lsp@claude-plugins-official",
+    "engineering-hub@ai-engine-tools"
+  ]
+}

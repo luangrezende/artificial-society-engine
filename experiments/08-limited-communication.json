@@ -1,0 +1,39 @@
+{
+  "name": "08-limited-communication",
+  "description": "At most 4 messages (talk/share/trade/help) per agent per day.",
+  "seed": 42,
+  "population": 100,
+  "world": {
+    "size": 96,
+    "initial_resources": "normal",
+    "scenario": "established_village"
+  },
+  "personality": "diverse",
+  "communication": {
+    "mode": "limited",
+    "max_messages_per_day": 4
+  },
+  "cognition": {
+    "mode": "hybrid",
+    "saturation": "slow_time",
+    "max_queue": 512,
+    "memory_items": 5,
+    "persistent_memory": true,
+    "inference": {
+      "backend": "ollama",
+      "url": "http://127.0.0.1:11434",
+      "model": "gemma4:e4b",
+      "keep_alive": "2m",
+      "slots": 2,
+      "max_output_tokens": 96,
+      "context_tokens": 2048,
+      "temperature": 0.7,
+      "timeout_ms": 60000,
+      "max_retries": 1
+    }
+  },
+  "simulation": {
+    "duration_days": 3,
+    "autosave_every_days": 1
+  }
+}

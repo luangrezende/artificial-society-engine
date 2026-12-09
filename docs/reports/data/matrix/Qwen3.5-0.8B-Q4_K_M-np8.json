@@ -1,0 +1,48 @@
+﻿{
+    "backend":  "llama-server",
+    "model":  "Qwen3.5-0.8B-Q4_K_M",
+    "schema":  "dynamic",
+    "requests":  96,
+    "concurrency":  8,
+    "errors":  0,
+    "wall_s":  26.58,
+    "decisions_per_s":  3.61,
+    "latency_ms":  {
+                       "p50":  2102,
+                       "p95":  2911,
+                       "p99":  3079
+                   },
+    "aggregate_gen_tok_s":  148.6,
+    "aggregate_prompt_tok_s":  1159.7,
+    "per_seq_gen_tok_s":  21.7,
+    "avg_prompt_tokens":  321,
+    "avg_gen_tokens":  41.1,
+    "valid_rate":  1.0,
+    "validation":  {
+                       "ok":  96
+                   },
+    "actions":  {
+                    "move_to":  28,
+                    "gather":  21,
+                    "give":  15,
+                    "eat":  14,
+                    "idle":  6,
+                    "share_info":  5,
+                    "drink":  3,
+                    "talk":  2,
+                    "form_group":  2
+                },
+    "pressing_need":  {
+                          "judged":  76,
+                          "coherent_rate":  0.211,
+                          "infeasible_rate":  0.066
+                      },
+    "sample":  [
+                   "{\"action\": \"idle\", \"reason\": \"No specific action is needed as you are already at your location, and there are \"}",
+                   "{\n  \"action\": \"move_to\",\n  \"place\": \"home\",\n  \"reason\": \"Initial positioning for rest in the house.\"\n}",
+                   "{\n  \"action\": \"move_to\",\n  \"place\": \"home\",\n  \"reason\": \"To find supplies for the hungry villager.\"\n}"
+               ],
+    "device_vram_used_mb_before_load":  5382,
+    "device_vram_used_mb_after_load":  6670,
+    "server_build":  "version: 1.1.1-dev (build 12977, commit 1579b0254)"
+}

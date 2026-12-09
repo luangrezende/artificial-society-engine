@@ -1,0 +1,278 @@
+{
+ "n": 10,
+ "metrics": {
+  "alive": {
+   "off": [
+    84.8,
+    18.004937594387208
+   ],
+   "on": [
+    81.6,
+    18.111997251668424
+   ],
+   "diff": -3.2,
+   "ci95": [
+    -9.38831461385085,
+    2.98831461385085
+   ]
+  },
+  "houses": {
+   "off": [
+    48.0,
+    8.48528137423857
+   ],
+   "on": [
+    49.2,
+    7.885288693369303
+   ],
+   "diff": 1.2,
+   "ci95": [
+    -3.8331970913128366,
+    6.233197091312837
+   ]
+  },
+  "by_road": {
+   "off": [
+    0.674952611631457,
+    0.07187255766260452
+   ],
+   "on": [
+    0.6944342665431125,
+    0.054340571799452175
+   ],
+   "diff": 0.019481654911655332,
+   "ci95": [
+    -0.05133675265256879,
+    0.09030006247587946
+   ]
+  },
+  "places": {
+   "off": [
+    12.6,
+    2.7568097504180447
+   ],
+   "on": [
+    14.2,
+    2.616188916046478
+   ],
+   "diff": 1.6,
+   "ci95": [
+    -0.6162983192702196,
+    3.81629831927022
+   ]
+  },
+  "hamlets": {
+   "off": [
+    2.6,
+    1.5055453054181622
+   ],
+   "on": [
+    1.7,
+    0.9486832980505138
+   ],
+   "diff": -0.9,
+   "ci95": [
+    -2.387120452418028,
+    0.5871204524180279
+   ]
+  },
+  "largest": {
+   "off": [
+    27.1,
+    4.677368680976279
+   ],
+   "on": [
+    28.9,
+    6.26187760269323
+   ],
+   "diff": 1.8,
+   "ci95": [
+    -2.2011761470847544,
+    5.801176147084754
+   ]
+  }
+ },
+ "conservation_ok": true,
+ "runs": {
+  "off-1": {
+   "conservation": true,
+   "alive": 93,
+   "houses": 51,
+   "by_road": 0.6274509803921569,
+   "places": 12,
+   "hamlets": 5,
+   "largest": 25
+  },
+  "on-1": {
+   "conservation": true,
+   "alive": 85,
+   "houses": 49,
+   "by_road": 0.7551020408163265,
+   "places": 16,
+   "hamlets": 2,
+   "largest": 27
+  },
+  "off-2": {
+   "conservation": true,
+   "alive": 91,
+   "houses": 51,
+   "by_road": 0.6666666666666666,
+   "places": 14,
+   "hamlets": 2,
+   "largest": 32
+  },
+  "on-2": {
+   "conservation": true,
+   "alive": 74,
+   "houses": 48,
+   "by_road": 0.7083333333333334,
+   "places": 13,
+   "hamlets": 1,
+   "largest": 30
+  },
+  "off-3": {
+   "conservation": true,
+   "alive": 74,
+   "houses": 50,
+   "by_road": 0.6,
+   "places": 15,
+   "hamlets": 4,
+   "largest": 26
+  },
+  "on-3": {
+   "conservation": true,
+   "alive": 61,
+   "houses": 42,
+   "by_road": 0.6428571428571429,
+   "places": 15,
+   "hamlets": 2,
+   "largest": 21
+  },
+  "off-4": {
+   "conservation": true,
+   "alive": 101,
+   "houses": 46,
+   "by_road": 0.717391304347826,
+   "places": 12,
+   "hamlets": 2,
+   "largest": 28
+  },
+  "on-4": {
+   "conservation": true,
+   "alive": 93,
+   "houses": 58,
+   "by_road": 0.6724137931034483,
+   "places": 16,
+   "hamlets": 3,
+   "largest": 35
+  },
+  "off-5": {
+   "conservation": true,
+   "alive": 64,
+   "houses": 39,
+   "by_road": 0.6410256410256411,
+   "places": 10,
+   "hamlets": 2,
+   "largest": 24
+  },
+  "on-5": {
+   "conservation": true,
+   "alive": 62,
+   "houses": 37,
+   "by_road": 0.7837837837837838,
+   "places": 10,
+   "hamlets": 1,
+   "largest": 26
+  },
+  "off-6": {
+   "conservation": true,
+   "alive": 52,
+   "houses": 34,
+   "by_road": 0.6176470588235294,
+   "places": 13,
+   "hamlets": 1,
+   "largest": 17
+  },
+  "on-6": {
+   "conservation": true,
+   "alive": 62,
+   "houses": 40,
+   "by_road": 0.725,
+   "places": 11,
+   "hamlets": 3,
+   "largest": 20
+  },
+  "off-7": {
+   "conservation": true,
+   "alive": 115,
+   "houses": 66,
+   "by_road": 0.6060606060606061,
+   "places": 18,
+   "hamlets": 5,
+   "largest": 26
+  },
+  "on-7": {
+   "conservation": true,
+   "alive": 119,
+   "houses": 59,
+   "by_road": 0.6271186440677966,
+   "places": 17,
+   "hamlets": 0,
+   "largest": 39
+  },
+  "off-8": {
+   "conservation": true,
+   "alive": 86,
+   "houses": 50,
+   "by_road": 0.7,
+   "places": 13,
+   "hamlets": 2,
+   "largest": 33
+  },
+  "on-8": {
+   "conservation": true,
+   "alive": 80,
+   "houses": 49,
+   "by_road": 0.673469387755102,
+   "places": 13,
+   "hamlets": 2,
+   "largest": 29
+  },
+  "off-9": {
+   "conservation": true,
+   "alive": 88,
+   "houses": 49,
+   "by_road": 0.7551020408163265,
+   "places": 11,
+   "hamlets": 2,
+   "largest": 31
+  },
+  "on-9": {
+   "conservation": true,
+   "alive": 93,
+   "houses": 59,
+   "by_road": 0.7288135593220338,
+   "places": 18,
+   "hamlets": 1,
+   "largest": 36
+  },
+  "off-10": {
+   "conservation": true,
+   "alive": 84,
+   "houses": 44,
+   "by_road": 0.8181818181818182,
+   "places": 8,
+   "hamlets": 1,
+   "largest": 29
+  },
+  "on-10": {
+   "conservation": true,
+   "alive": 87,
+   "houses": 51,
+   "by_road": 0.6274509803921569,
+   "places": 13,
+   "hamlets": 2,
+   "largest": 26
+  }
+ }
+}

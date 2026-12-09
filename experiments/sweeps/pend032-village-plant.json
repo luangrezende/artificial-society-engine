@@ -1,0 +1,20 @@
+{
+  "question": "PEND-032, brain side, village: survival with the Plant action (plant arm). Pair with the other arm by seed.",
+  "base": "experiments/11d-village-brain-learning.json",
+  "days": 40,
+  "seeds": [
+    1,
+    40
+  ],
+  "reference": "frozen",
+  "variants": {
+    "frozen": {
+      "brain.learning": false
+    },
+    "learning": {},
+    "instinct": {
+      "brain.enabled": false
+    }
+  },
+  "out": "runs/sweeps/pend032-village-plant"
+}

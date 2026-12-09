@@ -1,0 +1,53 @@
+{
+  "backend": "llama-server",
+  "model": "Qwen3.5-0.8B-Q4_K_M",
+  "schema": "none",
+  "requests": 96,
+  "concurrency": 16,
+  "errors": 0,
+  "wall_s": 31.86,
+  "decisions_per_s": 3.01,
+  "latency_ms": {
+    "p50": 4965,
+    "p95": 7523,
+    "p99": 8354
+  },
+  "aggregate_gen_tok_s": 185.7,
+  "aggregate_prompt_tok_s": 967.6,
+  "per_seq_gen_tok_s": 15.5,
+  "avg_prompt_tokens": 321,
+  "avg_gen_tokens": 61.6,
+  "valid_rate": 0.479,
+  "validation": {
+    "target": 20,
+    "ok": 46,
+    "json": 22,
+    "action": 5,
+    "place": 3
+  },
+  "actions": {
+    "<unparseable>": 22,
+    "move_to": 17,
+    "gather": 13,
+    "give": 11,
+    "eat": 11,
+    "share_info": 9,
+    "idle": 6,
+    "offer_trade": 2,
+    "drink": 1,
+    "approach": 1,
+    "sleep": 1,
+    "gathering": 1,
+    "offer": 1
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.158,
+    "infeasible_rate": 0.039
+  },
+  "sample": [
+    "{\"action\": \"share_info\", \"target\": \"Ana\", \"place\": \"home\", \"resource\": \"food\", \"amount\": 1, \"reason\": \"To share with Bruno after sharing water\"}",
+    "{\"action\": \"move_to\", \"target\": \"berry_bushes\", \"place\": \"berry_bushes\", \"resource\": \"food\", \"amount\": 3, \"reason\": \"Need food, berry_bushes have food.\"}",
+    "{\n  \"action\": \"move_to\",\n  \"target\": \"home\",\n  \"place\": \"home\",\n  \"resource\": \"food\",\n  \"amount\": 0,\n  \"reason\": \"Need food to eat.\"\n}"
+  ]
+}

@@ -1,0 +1,925 @@
+0.00.219.267 I srv  llama_server: initializing ...
+0.00.219.282 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.221.839 I srv  init_listene: The UI is disabled
+0.00.221.841 I srv  init_listene: Use --ui/--no-ui (or deprecated --webui/--no-webui) to enable/disable
+0.00.222.004 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.225.694 I srv    load_model: loading model 'C:\Users\Administrator\Desktop\personal-ecosystem\artificial-society-engine\models\Qwen3.5-4B-Q4_K_M.gguf'
+0.02.786.804 I cmn          init: llama threadpool init, n_threads = 8
+0.03.079.479 I srv    load_model: initializing, n_slots = 4, n_ctx_slot = 8192, kv_unified = 'true'
+0.03.083.307 I srv  server_run_i: model loaded
+0.03.083.394 I srv  server_on_li: listening on http://127.0.0.1:8093
+0.03.957.853 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.03.959.502 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.03.959.516 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.04.931.076 I slot print_timing: id  0 | task 0 | prompt eval time =     329.07 ms /   309 tokens (    1.06 ms per token,   939.00 tokens per second)
+0.04.931.082 I slot print_timing: id  0 | task 0 |        eval time =     642.27 ms /    30 tokens (   22.15 ms per token,    45.15 tokens per second)
+0.04.931.083 I slot print_timing: id  0 | task 0 |       total time =     971.35 ms /   339 tokens
+0.04.931.084 I slot print_timing: id  0 | task 0 |    graphs reused =         29
+0.04.931.085 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.04.931.128 I slot      release: id  0 | task 0 | stop processing: n_tokens = 338, truncated = 0
+0.04.939.388 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.126 (> 0.100 thold), f_keep = 0.121
+0.04.955.633 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.04.955.789 I slot launch_slot_: id  0 | task 33 | processing task, is_child = 0
+0.04.955.799 I slot       select: id  1 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.04.956.879 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.04.956.887 I slot launch_slot_: id  1 | task 34 | processing task, is_child = 0
+0.04.956.892 I slot       select: id  2 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.04.965.874 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.04.965.888 I slot launch_slot_: id  2 | task 35 | processing task, is_child = 0
+0.04.965.897 I slot       select: id  3 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.04.966.842 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.04.966.850 I slot launch_slot_: id  3 | task 36 | processing task, is_child = 0
+0.06.568.701 I slot print_timing: id  0 | task 33 | prompt eval time =     614.64 ms /   289 tokens (    2.13 ms per token,   470.19 tokens per second)
+0.06.568.707 I slot print_timing: id  0 | task 33 |        eval time =     987.19 ms /    28 tokens (   36.56 ms per token,    27.35 tokens per second)
+0.06.568.708 I slot print_timing: id  0 | task 33 |       total time =    1601.84 ms /   317 tokens
+0.06.568.709 I slot print_timing: id  0 | task 33 |    graphs reused =         53
+0.06.568.710 I slot print_timing: id  0 | task 33 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.06.568.752 I slot      release: id  0 | task 33 | stop processing: n_tokens = 352, truncated = 0
+0.06.569.558 I slot print_timing: id  3 | task 36 | prompt eval time =     731.00 ms /   322 tokens (    2.27 ms per token,   440.50 tokens per second)
+0.06.569.559 I slot print_timing: id  3 | task 36 |        eval time =     835.44 ms /    27 tokens (   32.13 ms per token,    31.12 tokens per second)
+0.06.569.560 I slot print_timing: id  3 | task 36 |       total time =    1566.44 ms /   349 tokens
+0.06.569.560 I slot print_timing: id  3 | task 36 |    graphs reused =         53
+0.06.569.561 I slot print_timing: id  3 | task 36 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.06.569.580 I slot      release: id  3 | task 36 | stop processing: n_tokens = 348, truncated = 0
+0.06.654.228 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.127 (> 0.100 thold), f_keep = 0.116
+0.06.670.845 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.06.671.621 I slot launch_slot_: id  0 | task 67 | processing task, is_child = 0
+0.06.683.410 I slot       select: id  3 | task -1 | selected slot by LRU, n_tokens = 0, t_last = 6352193
+0.06.684.438 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.06.684.595 I slot launch_slot_: id  3 | task 68 | processing task, is_child = 0
+0.07.183.433 I slot print_timing: id  2 | task 35 | prompt eval time =     213.17 ms /     4 tokens (   53.29 ms per token,    18.76 tokens per second)
+0.07.183.440 I slot print_timing: id  2 | task 35 |        eval time =    1983.40 ms /    34 tokens (   60.10 ms per token,    16.64 tokens per second)
+0.07.183.441 I slot print_timing: id  2 | task 35 |       total time =    2196.58 ms /    38 tokens
+0.07.183.442 I slot print_timing: id  2 | task 35 |    graphs reused =         53
+0.07.183.443 I slot print_timing: id  2 | task 35 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.07.183.488 I slot      release: id  2 | task 35 | stop processing: n_tokens = 342, truncated = 0
+0.07.267.059 I slot       select: id  2 | task -1 | selected slot by LCP similarity, f_sim_best = 0.131 (> 0.100 thold), f_keep = 0.120
+0.07.284.066 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.07.284.311 I slot launch_slot_: id  2 | task 74 | processing task, is_child = 0
+0.07.714.862 I slot print_timing: id  1 | task 34 | prompt eval time =     746.08 ms /   329 tokens (    2.27 ms per token,   440.97 tokens per second)
+0.07.714.868 I slot print_timing: id  1 | task 34 |        eval time =    1981.93 ms /    39 tokens (   52.16 ms per token,    19.17 tokens per second)
+0.07.714.869 I slot print_timing: id  1 | task 34 |       total time =    2728.01 ms /   368 tokens
+0.07.714.870 I slot print_timing: id  1 | task 34 |    graphs reused =         55
+0.07.714.871 I slot print_timing: id  1 | task 34 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.07.714.918 I slot      release: id  1 | task 34 | stop processing: n_tokens = 367, truncated = 0
+0.07.770.492 I slot       select: id  1 | task -1 | selected slot by LCP similarity, f_sim_best = 0.127 (> 0.100 thold), f_keep = 0.112
+0.07.785.775 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.07.786.919 I slot launch_slot_: id  1 | task 82 | processing task, is_child = 0
+0.08.396.654 I slot print_timing: id  2 | task 74 | prompt eval time =     281.65 ms /   277 tokens (    1.02 ms per token,   983.48 tokens per second)
+0.08.396.661 I slot print_timing: id  2 | task 74 |        eval time =     830.66 ms /    15 tokens (   59.33 ms per token,    16.85 tokens per second)
+0.08.396.662 I slot print_timing: id  2 | task 74 |       total time =    1112.32 ms /   292 tokens
+0.08.396.662 I slot print_timing: id  2 | task 74 |    graphs reused =         60
+0.08.396.663 I slot print_timing: id  2 | task 74 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.08.396.700 I slot      release: id  2 | task 74 | stop processing: n_tokens = 327, truncated = 0
+0.08.450.014 I slot       select: id  2 | task -1 | selected slot by LCP similarity, f_sim_best = 0.131 (> 0.100 thold), f_keep = 0.125
+0.08.462.509 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.08.462.852 I slot launch_slot_: id  2 | task 93 | processing task, is_child = 0
+0.09.255.481 I slot print_timing: id  0 | task 67 | prompt eval time =     378.42 ms /   287 tokens (    1.32 ms per token,   758.42 tokens per second)
+0.09.255.491 I slot print_timing: id  0 | task 67 |        eval time =    2192.45 ms /    35 tokens (   64.48 ms per token,    15.51 tokens per second)
+0.09.255.492 I slot print_timing: id  0 | task 67 |       total time =    2570.87 ms /   322 tokens
+0.09.255.493 I slot print_timing: id  0 | task 67 |    graphs reused =         70
+0.09.255.494 I slot print_timing: id  0 | task 67 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.09.255.543 I slot      release: id  0 | task 67 | stop processing: n_tokens = 357, truncated = 0
+0.09.297.159 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.134 (> 0.100 thold), f_keep = 0.115
+0.09.311.013 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.09.311.324 I slot launch_slot_: id  0 | task 108 | processing task, is_child = 0
+0.09.667.588 I slot print_timing: id  3 | task 68 | prompt eval time =     430.80 ms /   312 tokens (    1.38 ms per token,   724.24 tokens per second)
+0.09.667.594 I slot print_timing: id  3 | task 68 |        eval time =    2535.61 ms /    38 tokens (   68.53 ms per token,    14.59 tokens per second)
+0.09.667.595 I slot print_timing: id  3 | task 68 |       total time =    2966.40 ms /   350 tokens
+0.09.667.596 I slot print_timing: id  3 | task 68 |    graphs reused =         70
+0.09.667.598 I slot print_timing: id  3 | task 68 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.09.667.648 I slot      release: id  3 | task 68 | stop processing: n_tokens = 349, truncated = 0
+0.09.715.304 I slot       select: id  3 | task -1 | selected slot by LCP similarity, f_sim_best = 0.123 (> 0.100 thold), f_keep = 0.117
+0.09.727.588 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.09.727.947 I slot launch_slot_: id  3 | task 114 | processing task, is_child = 0
+0.09.934.723 I slot print_timing: id  1 | task 82 | prompt eval time =     255.33 ms /   286 tokens (    0.89 ms per token,  1120.12 tokens per second)
+0.09.934.734 I slot print_timing: id  1 | task 82 |        eval time =    1892.27 ms /    30 tokens (   65.25 ms per token,    15.33 tokens per second)
+0.09.934.735 I slot print_timing: id  1 | task 82 |       total time =    2147.60 ms /   316 tokens
+0.09.934.736 I slot print_timing: id  1 | task 82 |    graphs reused =         70
+0.09.934.737 I slot print_timing: id  1 | task 82 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.09.934.786 I slot      release: id  1 | task 82 | stop processing: n_tokens = 351, truncated = 0
+0.09.983.168 I slot       select: id  1 | task -1 | selected slot by LCP similarity, f_sim_best = 0.123 (> 0.100 thold), f_keep = 0.117
+0.09.996.300 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.09.996.452 I slot launch_slot_: id  1 | task 118 | processing task, is_child = 0
+0.10.473.393 I slot print_timing: id  2 | task 93 | prompt eval time =     278.29 ms /   277 tokens (    1.00 ms per token,   995.38 tokens per second)
+0.10.473.399 I slot print_timing: id  2 | task 93 |        eval time =    1732.23 ms /    29 tokens (   61.87 ms per token,    16.16 tokens per second)
+0.10.473.400 I slot print_timing: id  2 | task 93 |       total time =    2010.52 ms /   306 tokens
+0.10.473.401 I slot print_timing: id  2 | task 93 |    graphs reused =         74
+0.10.473.402 I slot print_timing: id  2 | task 93 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.10.473.445 I slot      release: id  2 | task 93 | stop processing: n_tokens = 341, truncated = 0
+0.10.552.194 I slot       select: id  2 | task -1 | selected slot by LCP similarity, f_sim_best = 0.132 (> 0.100 thold), f_keep = 0.120
+0.10.568.259 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.10.568.480 I slot launch_slot_: id  2 | task 128 | processing task, is_child = 0
+0.11.687.421 I slot print_timing: id  0 | task 108 | prompt eval time =     248.08 ms /   269 tokens (    0.92 ms per token,  1084.35 tokens per second)
+0.11.687.427 I slot print_timing: id  0 | task 108 |        eval time =    2128.00 ms /    42 tokens (   51.90 ms per token,    19.27 tokens per second)
+0.11.687.428 I slot print_timing: id  0 | task 108 |       total time =    2376.08 ms /   311 tokens
+0.11.687.430 I slot print_timing: id  0 | task 108 |    graphs reused =         96
+0.11.687.431 I slot print_timing: id  0 | task 108 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.11.687.475 I slot      release: id  0 | task 108 | stop processing: n_tokens = 346, truncated = 0
+0.11.754.987 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.126 (> 0.100 thold), f_keep = 0.118
+0.11.772.798 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.11.772.970 I slot launch_slot_: id  0 | task 156 | processing task, is_child = 0
+0.11.899.223 I slot print_timing: id  3 | task 114 | prompt eval time =     208.59 ms /   298 tokens (    0.70 ms per token,  1428.63 tokens per second)
+0.11.899.229 I slot print_timing: id  3 | task 114 |        eval time =    1962.66 ms /    39 tokens (   51.65 ms per token,    19.36 tokens per second)
+0.11.899.231 I slot print_timing: id  3 | task 114 |       total time =    2171.25 ms /   337 tokens
+0.11.899.232 I slot print_timing: id  3 | task 114 |    graphs reused =         96
+0.11.899.233 I slot print_timing: id  3 | task 114 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.11.899.292 I slot      release: id  3 | task 114 | stop processing: n_tokens = 372, truncated = 0
+0.12.048.058 I slot print_timing: id  2 | task 128 | prompt eval time =     209.09 ms /   274 tokens (    0.76 ms per token,  1310.44 tokens per second)
+0.12.048.065 I slot print_timing: id  2 | task 128 |        eval time =    1270.44 ms /    28 tokens (   47.05 ms per token,    21.25 tokens per second)
+0.12.048.066 I slot print_timing: id  2 | task 128 |       total time =    1479.53 ms /   302 tokens
+0.12.048.067 I slot print_timing: id  2 | task 128 |    graphs reused =         96
+0.12.048.067 I slot print_timing: id  2 | task 128 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.12.048.109 I slot      release: id  2 | task 128 | stop processing: n_tokens = 337, truncated = 0
+0.12.048.131 I slot       select: id  2 | task -1 | selected slot by LCP similarity, f_sim_best = 0.124 (> 0.100 thold), f_keep = 0.122
+0.12.061.416 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.12.061.708 I slot launch_slot_: id  2 | task 159 | processing task, is_child = 0
+0.12.074.248 I slot       select: id  3 | task -1 | selected slot by LRU, n_tokens = 0, t_last = 11681905
+0.12.075.779 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.12.075.980 I slot launch_slot_: id  3 | task 160 | processing task, is_child = 0
+0.12.510.960 I slot print_timing: id  1 | task 118 | prompt eval time =     254.68 ms /   296 tokens (    0.86 ms per token,  1162.24 tokens per second)
+0.12.510.968 I slot print_timing: id  1 | task 118 |        eval time =    2259.76 ms /    39 tokens (   59.47 ms per token,    16.82 tokens per second)
+0.12.510.970 I slot print_timing: id  1 | task 118 |       total time =    2514.44 ms /   335 tokens
+0.12.510.971 I slot print_timing: id  1 | task 118 |    graphs reused =         96
+0.12.510.972 I slot print_timing: id  1 | task 118 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.12.511.090 I slot      release: id  1 | task 118 | stop processing: n_tokens = 370, truncated = 0
+0.12.669.776 I slot       select: id  1 | task -1 | selected slot by LCP similarity, f_sim_best = 0.127 (> 0.100 thold), f_keep = 0.111
+0.12.681.427 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.12.681.781 I slot launch_slot_: id  1 | task 164 | processing task, is_child = 0
+0.13.489.807 I slot print_timing: id  1 | task 164 | prompt eval time =     268.78 ms /   287 tokens (    0.94 ms per token,  1067.79 tokens per second)
+0.13.489.821 I slot print_timing: id  1 | task 164 |        eval time =     539.22 ms /    17 tokens (   33.70 ms per token,    29.67 tokens per second)
+0.13.489.825 I slot print_timing: id  1 | task 164 |       total time =     808.00 ms /   304 tokens
+0.13.489.826 I slot print_timing: id  1 | task 164 |    graphs reused =        110
+0.13.489.827 I slot print_timing: id  1 | task 164 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.13.489.891 I slot      release: id  1 | task 164 | stop processing: n_tokens = 339, truncated = 0
+0.13.527.246 I slot       select: id  1 | task -1 | selected slot by LCP similarity, f_sim_best = 0.134 (> 0.100 thold), f_keep = 0.121
+0.13.540.404 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.13.540.610 I slot launch_slot_: id  1 | task 183 | processing task, is_child = 0
+0.14.041.035 I slot print_timing: id  2 | task 159 | prompt eval time =     436.30 ms /   294 tokens (    1.48 ms per token,   673.86 tokens per second)
+0.14.041.044 I slot print_timing: id  2 | task 159 |        eval time =    1528.74 ms /    29 tokens (   54.60 ms per token,    18.32 tokens per second)
+0.14.041.045 I slot print_timing: id  2 | task 159 |       total time =    1965.04 ms /   323 tokens
+0.14.041.046 I slot print_timing: id  2 | task 159 |    graphs reused =        115
+0.14.041.047 I slot print_timing: id  2 | task 159 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.14.041.094 I slot      release: id  2 | task 159 | stop processing: n_tokens = 358, truncated = 0
+0.14.085.861 I slot print_timing: id  0 | task 156 | prompt eval time =     274.35 ms /   289 tokens (    0.95 ms per token,  1053.41 tokens per second)
+0.14.085.866 I slot print_timing: id  0 | task 156 |        eval time =    2038.52 ms /    32 tokens (   65.76 ms per token,    15.21 tokens per second)
+0.14.085.867 I slot print_timing: id  0 | task 156 |       total time =    2312.87 ms /   321 tokens
+0.14.085.868 I slot print_timing: id  0 | task 156 |    graphs reused =        115
+0.14.085.869 I slot print_timing: id  0 | task 156 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.14.085.911 I slot      release: id  0 | task 156 | stop processing: n_tokens = 356, truncated = 0
+0.14.144.107 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.122 (> 0.100 thold), f_keep = 0.115
+0.14.161.470 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.14.161.687 I slot launch_slot_: id  0 | task 194 | processing task, is_child = 0
+0.14.174.173 I slot       select: id  2 | task -1 | selected slot by LRU, n_tokens = 0, t_last = 13823706
+0.14.175.705 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.14.175.929 I slot launch_slot_: id  2 | task 195 | processing task, is_child = 0
+0.15.293.065 I slot print_timing: id  1 | task 183 | prompt eval time =     239.96 ms /   269 tokens (    0.89 ms per token,  1121.03 tokens per second)
+0.15.293.070 I slot print_timing: id  1 | task 183 |        eval time =    1512.47 ms /    28 tokens (   56.02 ms per token,    17.85 tokens per second)
+0.15.293.072 I slot print_timing: id  1 | task 183 |       total time =    1752.43 ms /   297 tokens
+0.15.293.073 I slot print_timing: id  1 | task 183 |    graphs reused =        129
+0.15.293.074 I slot print_timing: id  1 | task 183 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.15.293.116 I slot      release: id  1 | task 183 | stop processing: n_tokens = 332, truncated = 0
+0.15.365.124 I slot       select: id  1 | task -1 | selected slot by LCP similarity, f_sim_best = 0.134 (> 0.100 thold), f_keep = 0.123
+0.15.379.003 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.15.379.203 I slot launch_slot_: id  1 | task 216 | processing task, is_child = 0
+0.15.501.498 I slot print_timing: id  0 | task 194 | prompt eval time =     480.48 ms /   300 tokens (    1.60 ms per token,   624.38 tokens per second)
+0.15.501.507 I slot print_timing: id  0 | task 194 |        eval time =     845.07 ms /    20 tokens (   44.48 ms per token,    22.48 tokens per second)
+0.15.501.508 I slot print_timing: id  0 | task 194 |       total time =    1325.55 ms /   320 tokens
+0.15.501.509 I slot print_timing: id  0 | task 194 |    graphs reused =        129
+0.15.501.510 I slot print_timing: id  0 | task 194 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.15.501.557 I slot      release: id  0 | task 194 | stop processing: n_tokens = 355, truncated = 0
+0.15.611.115 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.135 (> 0.100 thold), f_keep = 0.115
+0.15.623.321 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.15.623.471 I slot launch_slot_: id  0 | task 219 | processing task, is_child = 0
+0.16.068.798 I slot print_timing: id  2 | task 195 | prompt eval time =     592.56 ms /   325 tokens (    1.82 ms per token,   548.47 tokens per second)
+0.16.068.804 I slot print_timing: id  2 | task 195 |        eval time =    1285.14 ms /    24 tokens (   55.88 ms per token,    17.90 tokens per second)
+0.16.068.805 I slot print_timing: id  2 | task 195 |       total time =    1877.70 ms /   349 tokens
+0.16.068.806 I slot print_timing: id  2 | task 195 |    graphs reused =        129
+0.16.068.807 I slot print_timing: id  2 | task 195 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.16.068.846 I slot      release: id  2 | task 195 | stop processing: n_tokens = 348, truncated = 0
+0.16.158.856 I slot       select: id  2 | task -1 | selected slot by LCP similarity, f_sim_best = 0.134 (> 0.100 thold), f_keep = 0.118
+0.16.176.504 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.16.176.699 I slot launch_slot_: id  2 | task 225 | processing task, is_child = 0
+0.16.689.997 I slot print_timing: id  3 | task 160 | prompt eval time =     579.38 ms /   352 tokens (    1.65 ms per token,   607.55 tokens per second)
+0.16.690.005 I slot print_timing: id  3 | task 160 |        eval time =    4020.22 ms /    62 tokens (   65.91 ms per token,    15.17 tokens per second)
+0.16.690.006 I slot print_timing: id  3 | task 160 |       total time =    4599.60 ms /   414 tokens
+0.16.690.008 I slot print_timing: id  3 | task 160 |    graphs reused =        131
+0.16.690.009 I slot print_timing: id  3 | task 160 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.16.690.062 I slot      release: id  3 | task 160 | stop processing: n_tokens = 413, truncated = 0
+0.16.793.489 I slot       select: id  3 | task -1 | selected slot by LCP similarity, f_sim_best = 0.134 (> 0.100 thold), f_keep = 0.099
+0.16.806.196 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.16.806.412 I slot launch_slot_: id  3 | task 233 | processing task, is_child = 0
+0.18.022.501 I slot print_timing: id  0 | task 219 | prompt eval time =     315.06 ms /   268 tokens (    1.18 ms per token,   850.65 tokens per second)
+0.18.022.508 I slot print_timing: id  0 | task 219 |        eval time =    2083.96 ms /    35 tokens (   61.29 ms per token,    16.32 tokens per second)
+0.18.022.509 I slot print_timing: id  0 | task 219 |       total time =    2399.01 ms /   303 tokens
+0.18.022.511 I slot print_timing: id  0 | task 219 |    graphs reused =        151
+0.18.022.512 I slot print_timing: id  0 | task 219 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.18.022.562 I slot      release: id  0 | task 219 | stop processing: n_tokens = 338, truncated = 0
+0.18.022.891 I slot print_timing: id  1 | task 216 | prompt eval time =     230.92 ms /   269 tokens (    0.86 ms per token,  1164.93 tokens per second)
+0.18.022.893 I slot print_timing: id  1 | task 216 |        eval time =    2412.76 ms /    37 tokens (   67.02 ms per token,    14.92 tokens per second)
+0.18.022.894 I slot print_timing: id  1 | task 216 |       total time =    2643.67 ms /   306 tokens
+0.18.022.894 I slot print_timing: id  1 | task 216 |    graphs reused =        151
+0.18.022.895 I slot print_timing: id  1 | task 216 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.18.022.915 I slot      release: id  1 | task 216 | stop processing: n_tokens = 341, truncated = 0
+0.18.096.674 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.124 (> 0.100 thold), f_keep = 0.121
+0.18.110.488 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.18.111.754 I slot launch_slot_: id  0 | task 259 | processing task, is_child = 0
+0.18.124.522 I slot       select: id  1 | task -1 | selected slot by LRU, n_tokens = 0, t_last = 17805527
+0.18.125.727 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.18.125.925 I slot launch_slot_: id  1 | task 260 | processing task, is_child = 0
+0.19.169.796 I slot print_timing: id  2 | task 225 | prompt eval time =     297.82 ms /   269 tokens (    1.11 ms per token,   903.22 tokens per second)
+0.19.169.801 I slot print_timing: id  2 | task 225 |        eval time =    2695.25 ms /    43 tokens (   64.17 ms per token,    15.58 tokens per second)
+0.19.169.802 I slot print_timing: id  2 | task 225 |       total time =    2993.07 ms /   312 tokens
+0.19.169.803 I slot print_timing: id  2 | task 225 |    graphs reused =        158
+0.19.169.804 I slot print_timing: id  2 | task 225 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.19.169.871 I slot      release: id  2 | task 225 | stop processing: n_tokens = 347, truncated = 0
+0.19.257.877 I slot       select: id  2 | task -1 | selected slot by LCP similarity, f_sim_best = 0.120 (> 0.100 thold), f_keep = 0.118
+0.19.271.294 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.19.271.462 I slot launch_slot_: id  2 | task 274 | processing task, is_child = 0
+0.19.901.729 I slot print_timing: id  3 | task 233 | prompt eval time =     314.33 ms /   271 tokens (    1.16 ms per token,   862.15 tokens per second)
+0.19.901.736 I slot print_timing: id  3 | task 233 |        eval time =    2780.96 ms /    46 tokens (   61.80 ms per token,    16.18 tokens per second)
+0.19.901.737 I slot print_timing: id  3 | task 233 |       total time =    3095.29 ms /   317 tokens
+0.19.901.738 I slot print_timing: id  3 | task 233 |    graphs reused =        163
+0.19.901.740 I slot print_timing: id  3 | task 233 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.19.901.792 I slot      release: id  3 | task 233 | stop processing: n_tokens = 352, truncated = 0
+0.19.968.075 I slot       select: id  3 | task -1 | selected slot by LCP similarity, f_sim_best = 0.124 (> 0.100 thold), f_keep = 0.116
+0.19.986.360 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.19.986.624 I slot launch_slot_: id  3 | task 285 | processing task, is_child = 0
+0.20.487.341 I slot print_timing: id  1 | task 260 | prompt eval time =     672.34 ms /   313 tokens (    2.15 ms per token,   465.54 tokens per second)
+0.20.487.349 I slot print_timing: id  1 | task 260 |        eval time =    1672.89 ms /    27 tokens (   64.34 ms per token,    15.54 tokens per second)
+0.20.487.351 I slot print_timing: id  1 | task 260 |       total time =    2345.23 ms /   340 tokens
+0.20.487.352 I slot print_timing: id  1 | task 260 |    graphs reused =        166
+0.20.487.353 I slot print_timing: id  1 | task 260 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.20.487.402 I slot      release: id  1 | task 260 | stop processing: n_tokens = 339, truncated = 0
+0.20.568.067 I slot       select: id  1 | task -1 | selected slot by LCP similarity, f_sim_best = 0.127 (> 0.100 thold), f_keep = 0.121
+0.20.583.210 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.20.583.416 I slot launch_slot_: id  1 | task 293 | processing task, is_child = 0
+0.21.067.552 I slot print_timing: id  0 | task 259 | prompt eval time =     532.91 ms /   295 tokens (    1.81 ms per token,   553.56 tokens per second)
+0.21.067.560 I slot print_timing: id  0 | task 259 |        eval time =    2408.69 ms /    35 tokens (   70.84 ms per token,    14.12 tokens per second)
+0.21.067.561 I slot print_timing: id  0 | task 259 |       total time =    2941.60 ms /   330 tokens
+0.21.067.562 I slot print_timing: id  0 | task 259 |    graphs reused =        168
+0.21.067.563 I slot print_timing: id  0 | task 259 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.21.067.620 I slot      release: id  0 | task 259 | stop processing: n_tokens = 365, truncated = 0
+0.21.151.510 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.130 (> 0.100 thold), f_keep = 0.112
+0.21.176.128 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.21.176.777 I slot launch_slot_: id  0 | task 301 | processing task, is_child = 0
+0.22.090.853 I slot print_timing: id  2 | task 274 | prompt eval time =     380.63 ms /   306 tokens (    1.24 ms per token,   803.94 tokens per second)
+0.22.090.860 I slot print_timing: id  2 | task 274 |        eval time =    2438.74 ms /    38 tokens (   65.91 ms per token,    15.17 tokens per second)
+0.22.090.861 I slot print_timing: id  2 | task 274 |       total time =    2819.37 ms /   344 tokens
+0.22.090.863 I slot print_timing: id  2 | task 274 |    graphs reused =        179
+0.22.090.864 I slot print_timing: id  2 | task 274 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.22.090.920 I slot      release: id  2 | task 274 | stop processing: n_tokens = 379, truncated = 0
+0.22.159.881 I slot       select: id  2 | task -1 | selected slot by LCP similarity, f_sim_best = 0.127 (> 0.100 thold), f_keep = 0.108
+0.22.175.519 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.22.175.715 I slot launch_slot_: id  2 | task 318 | processing task, is_child = 0
+0.22.957.691 I slot print_timing: id  3 | task 285 | prompt eval time =     336.01 ms /   295 tokens (    1.14 ms per token,   877.94 tokens per second)
+0.22.957.699 I slot print_timing: id  3 | task 285 |        eval time =    2635.02 ms /    42 tokens (   64.27 ms per token,    15.56 tokens per second)
+0.22.957.700 I slot print_timing: id  3 | task 285 |       total time =    2971.03 ms /   337 tokens
+0.22.957.701 I slot print_timing: id  3 | task 285 |    graphs reused =        188
+0.22.957.702 I slot print_timing: id  3 | task 285 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.22.957.750 I slot      release: id  3 | task 285 | stop processing: n_tokens = 372, truncated = 0
+0.23.064.974 I slot       select: id  3 | task -1 | selected slot by LCP similarity, f_sim_best = 0.118 (> 0.100 thold), f_keep = 0.110
+0.23.079.634 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.23.079.927 I slot launch_slot_: id  3 | task 333 | processing task, is_child = 0
+0.23.740.740 I slot print_timing: id  0 | task 301 | prompt eval time =     264.73 ms /   280 tokens (    0.95 ms per token,  1057.69 tokens per second)
+0.23.740.749 I slot print_timing: id  0 | task 301 |        eval time =    2299.21 ms /    40 tokens (   58.95 ms per token,    16.96 tokens per second)
+0.23.740.750 I slot print_timing: id  0 | task 301 |       total time =    2563.94 ms /   320 tokens
+0.23.740.751 I slot print_timing: id  0 | task 301 |    graphs reused =        196
+0.23.740.752 I slot print_timing: id  0 | task 301 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.23.740.803 I slot      release: id  0 | task 301 | stop processing: n_tokens = 355, truncated = 0
+0.23.741.281 I slot print_timing: id  1 | task 293 | prompt eval time =     312.95 ms /   288 tokens (    1.09 ms per token,   920.28 tokens per second)
+0.23.741.283 I slot print_timing: id  1 | task 293 |        eval time =    2844.90 ms /    47 tokens (   61.85 ms per token,    16.17 tokens per second)
+0.23.741.284 I slot print_timing: id  1 | task 293 |       total time =    3157.85 ms /   335 tokens
+0.23.741.285 I slot print_timing: id  1 | task 293 |    graphs reused =        196
+0.23.741.286 I slot print_timing: id  1 | task 293 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.23.741.315 I slot      release: id  1 | task 293 | stop processing: n_tokens = 370, truncated = 0
+0.23.822.646 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.123 (> 0.100 thold), f_keep = 0.115
+0.23.835.637 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.23.835.784 I slot launch_slot_: id  0 | task 346 | processing task, is_child = 0
+0.23.846.765 I slot       select: id  1 | task -1 | selected slot by LRU, n_tokens = 0, t_last = 23523928
+0.23.847.867 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.23.848.087 I slot launch_slot_: id  1 | task 347 | processing task, is_child = 0
+0.24.710.380 I slot print_timing: id  2 | task 318 | prompt eval time =     229.71 ms /   286 tokens (    0.80 ms per token,  1245.07 tokens per second)
+0.24.710.388 I slot print_timing: id  2 | task 318 |        eval time =    2304.93 ms /    34 tokens (   69.85 ms per token,    14.32 tokens per second)
+0.24.710.389 I slot print_timing: id  2 | task 318 |       total time =    2534.64 ms /   320 tokens
+0.24.710.391 I slot print_timing: id  2 | task 318 |    graphs reused =        200
+0.24.710.392 I slot print_timing: id  2 | task 318 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.24.710.462 I slot      release: id  2 | task 318 | stop processing: n_tokens = 355, truncated = 0
+0.24.797.193 I slot       select: id  2 | task -1 | selected slot by LCP similarity, f_sim_best = 0.117 (> 0.100 thold), f_keep = 0.115
+0.24.810.003 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.24.810.256 I slot launch_slot_: id  2 | task 358 | processing task, is_child = 0
+0.25.645.062 I slot print_timing: id  3 | task 333 | prompt eval time =     278.75 ms /   312 tokens (    0.89 ms per token,  1119.27 tokens per second)
+0.25.645.068 I slot print_timing: id  3 | task 333 |        eval time =    2286.36 ms /    36 tokens (   65.32 ms per token,    15.31 tokens per second)
+0.25.645.069 I slot print_timing: id  3 | task 333 |       total time =    2565.12 ms /   348 tokens
+0.25.645.070 I slot print_timing: id  3 | task 333 |    graphs reused =        211
+0.25.645.072 I slot print_timing: id  3 | task 333 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.25.645.109 I slot      release: id  3 | task 333 | stop processing: n_tokens = 383, truncated = 0
+0.25.701.484 I slot       select: id  3 | task -1 | selected slot by LCP similarity, f_sim_best = 0.131 (> 0.100 thold), f_keep = 0.107
+0.25.715.625 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.25.716.010 I slot launch_slot_: id  3 | task 375 | processing task, is_child = 0
+0.26.253.322 I slot print_timing: id  0 | task 346 | prompt eval time =     498.67 ms /   296 tokens (    1.68 ms per token,   593.58 tokens per second)
+0.26.253.329 I slot print_timing: id  0 | task 346 |        eval time =    1906.54 ms /    38 tokens (   51.53 ms per token,    19.41 tokens per second)
+0.26.253.330 I slot print_timing: id  0 | task 346 |       total time =    2405.21 ms /   334 tokens
+0.26.253.331 I slot print_timing: id  0 | task 346 |    graphs reused =        221
+0.26.253.332 I slot print_timing: id  0 | task 346 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.26.253.381 I slot      release: id  0 | task 346 | stop processing: n_tokens = 369, truncated = 0
+0.26.407.005 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.134 (> 0.100 thold), f_keep = 0.111
+0.26.422.382 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.26.422.543 I slot launch_slot_: id  0 | task 390 | processing task, is_child = 0
+0.26.900.552 I slot print_timing: id  1 | task 347 | prompt eval time =     624.51 ms /   346 tokens (    1.80 ms per token,   554.03 tokens per second)
+0.26.900.558 I slot print_timing: id  1 | task 347 |        eval time =    2411.17 ms /    42 tokens (   58.81 ms per token,    17.00 tokens per second)
+0.26.900.559 I slot print_timing: id  1 | task 347 |       total time =    3035.68 ms /   388 tokens
+0.26.900.560 I slot print_timing: id  1 | task 347 |    graphs reused =        221
+0.26.900.561 I slot print_timing: id  1 | task 347 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.26.900.649 I slot      release: id  1 | task 347 | stop processing: n_tokens = 387, truncated = 0
+0.26.967.353 I slot       select: id  1 | task -1 | selected slot by LCP similarity, f_sim_best = 0.122 (> 0.100 thold), f_keep = 0.106
+0.26.985.667 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.26.986.063 I slot launch_slot_: id  1 | task 396 | processing task, is_child = 0
+0.27.595.270 I slot print_timing: id  2 | task 358 | prompt eval time =     299.10 ms /   313 tokens (    0.96 ms per token,  1046.48 tokens per second)
+0.27.595.275 I slot print_timing: id  2 | task 358 |        eval time =    2485.87 ms /    41 tokens (   62.15 ms per token,    16.09 tokens per second)
+0.27.595.276 I slot print_timing: id  2 | task 358 |       total time =    2784.97 ms /   354 tokens
+0.27.595.277 I slot print_timing: id  2 | task 358 |    graphs reused =        224
+0.27.595.278 I slot print_timing: id  2 | task 358 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.27.595.336 I slot      release: id  2 | task 358 | stop processing: n_tokens = 389, truncated = 0
+0.27.674.164 I slot       select: id  2 | task -1 | selected slot by LCP similarity, f_sim_best = 0.125 (> 0.100 thold), f_keep = 0.105
+0.27.702.418 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.27.702.566 I slot launch_slot_: id  2 | task 405 | processing task, is_child = 0
+0.28.452.378 I slot print_timing: id  3 | task 375 | prompt eval time =     204.72 ms /   276 tokens (    0.74 ms per token,  1348.18 tokens per second)
+0.28.452.386 I slot print_timing: id  3 | task 375 |        eval time =    2531.59 ms /    38 tokens (   68.42 ms per token,    14.62 tokens per second)
+0.28.452.387 I slot print_timing: id  3 | task 375 |       total time =    2736.31 ms /   314 tokens
+0.28.452.387 I slot print_timing: id  3 | task 375 |    graphs reused =        232
+0.28.452.388 I slot print_timing: id  3 | task 375 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.28.452.433 I slot      release: id  3 | task 375 | stop processing: n_tokens = 349, truncated = 0
+0.28.534.296 I slot       select: id  3 | task -1 | selected slot by LCP similarity, f_sim_best = 0.134 (> 0.100 thold), f_keep = 0.117
+0.28.555.192 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.28.555.399 I slot launch_slot_: id  3 | task 419 | processing task, is_child = 0
+0.29.225.140 I slot print_timing: id  1 | task 396 | prompt eval time =     254.15 ms /   300 tokens (    0.85 ms per token,  1180.42 tokens per second)
+0.29.225.145 I slot print_timing: id  1 | task 396 |        eval time =    1984.83 ms /    30 tokens (   68.44 ms per token,    14.61 tokens per second)
+0.29.225.146 I slot print_timing: id  1 | task 396 |       total time =    2238.98 ms /   330 tokens
+0.29.225.148 I slot print_timing: id  1 | task 396 |    graphs reused =        239
+0.29.225.149 I slot print_timing: id  1 | task 396 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.29.225.207 I slot      release: id  1 | task 396 | stop processing: n_tokens = 365, truncated = 0
+0.29.284.663 I slot       select: id  1 | task -1 | selected slot by LCP similarity, f_sim_best = 0.135 (> 0.100 thold), f_keep = 0.112
+0.29.303.226 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.29.303.431 I slot launch_slot_: id  1 | task 431 | processing task, is_child = 0
+0.30.169.757 I slot print_timing: id  0 | task 390 | prompt eval time =     364.91 ms /   269 tokens (    1.36 ms per token,   737.18 tokens per second)
+0.30.169.766 I slot print_timing: id  0 | task 390 |        eval time =    3382.28 ms /    43 tokens (   80.53 ms per token,    12.42 tokens per second)
+0.30.169.767 I slot print_timing: id  0 | task 390 |       total time =    3747.18 ms /   312 tokens
+0.30.169.768 I slot print_timing: id  0 | task 390 |    graphs reused =        242
+0.30.169.769 I slot print_timing: id  0 | task 390 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.30.169.830 I slot      release: id  0 | task 390 | stop processing: n_tokens = 347, truncated = 0
+0.30.243.053 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.123 (> 0.100 thold), f_keep = 0.118
+0.30.265.703 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.30.265.898 I slot launch_slot_: id  0 | task 440 | processing task, is_child = 0
+0.31.431.552 I slot print_timing: id  3 | task 419 | prompt eval time =     293.89 ms /   271 tokens (    1.08 ms per token,   922.13 tokens per second)
+0.31.431.559 I slot print_timing: id  3 | task 419 |        eval time =    2582.24 ms /    35 tokens (   75.95 ms per token,    13.17 tokens per second)
+0.31.431.560 I slot print_timing: id  3 | task 419 |       total time =    2876.13 ms /   306 tokens
+0.31.431.561 I slot print_timing: id  3 | task 419 |    graphs reused =        255
+0.31.431.563 I slot print_timing: id  3 | task 419 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.31.431.634 I slot      release: id  3 | task 419 | stop processing: n_tokens = 341, truncated = 0
+0.31.485.567 I slot       select: id  3 | task -1 | selected slot by LCP similarity, f_sim_best = 0.134 (> 0.100 thold), f_keep = 0.120
+0.31.506.687 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.31.506.959 I slot launch_slot_: id  3 | task 459 | processing task, is_child = 0
+0.31.975.134 I slot print_timing: id  0 | task 440 | prompt eval time =     369.21 ms /   297 tokens (    1.24 ms per token,   804.41 tokens per second)
+0.31.975.138 I slot print_timing: id  0 | task 440 |        eval time =    1339.99 ms /    26 tokens (   53.60 ms per token,    18.66 tokens per second)
+0.31.975.139 I slot print_timing: id  0 | task 440 |       total time =    1709.21 ms /   323 tokens
+0.31.975.140 I slot print_timing: id  0 | task 440 |    graphs reused =        261
+0.31.975.141 I slot print_timing: id  0 | task 440 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.31.975.631 I slot      release: id  0 | task 440 | stop processing: n_tokens = 358, truncated = 0
+0.32.161.392 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.131 (> 0.100 thold), f_keep = 0.115
+0.32.181.228 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.32.181.532 I slot launch_slot_: id  0 | task 470 | processing task, is_child = 0
+0.32.589.603 I slot print_timing: id  1 | task 431 | prompt eval time =     412.82 ms /   268 tokens (    1.54 ms per token,   649.20 tokens per second)
+0.32.589.611 I slot print_timing: id  1 | task 431 |        eval time =    2873.34 ms /    38 tokens (   77.66 ms per token,    12.88 tokens per second)
+0.32.589.611 I slot print_timing: id  1 | task 431 |       total time =    3286.15 ms /   306 tokens
+0.32.589.612 I slot print_timing: id  1 | task 431 |    graphs reused =        261
+0.32.589.613 I slot print_timing: id  1 | task 431 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.32.589.650 I slot      release: id  1 | task 431 | stop processing: n_tokens = 341, truncated = 0
+0.32.651.679 I slot       select: id  1 | task -1 | selected slot by LCP similarity, f_sim_best = 0.123 (> 0.100 thold), f_keep = 0.120
+0.32.675.409 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.32.676.071 I slot launch_slot_: id  1 | task 475 | processing task, is_child = 0
+0.33.103.854 I slot print_timing: id  3 | task 459 | prompt eval time =     261.30 ms /   270 tokens (    0.97 ms per token,  1033.28 tokens per second)
+0.33.103.860 I slot print_timing: id  3 | task 459 |        eval time =    1335.57 ms /    17 tokens (   83.47 ms per token,    11.98 tokens per second)
+0.33.103.861 I slot print_timing: id  3 | task 459 |       total time =    1596.88 ms /   287 tokens
+0.33.103.861 I slot print_timing: id  3 | task 459 |    graphs reused =        261
+0.33.103.862 I slot print_timing: id  3 | task 459 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.33.104.028 I slot      release: id  3 | task 459 | stop processing: n_tokens = 322, truncated = 0
+0.33.181.048 I slot       select: id  3 | task -1 | selected slot by LCP similarity, f_sim_best = 0.121 (> 0.100 thold), f_keep = 0.127
+0.33.203.966 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.33.204.211 I slot launch_slot_: id  3 | task 481 | processing task, is_child = 0
+0.34.016.037 I slot print_timing: id  2 | task 405 | prompt eval time =     371.14 ms /   292 tokens (    1.27 ms per token,   786.76 tokens per second)
+0.34.016.043 I slot print_timing: id  2 | task 405 |        eval time =    5942.31 ms /    85 tokens (   70.74 ms per token,    14.14 tokens per second)
+0.34.016.044 I slot print_timing: id  2 | task 405 |       total time =    6313.45 ms /   377 tokens
+0.34.016.045 I slot print_timing: id  2 | task 405 |    graphs reused =        275
+0.34.016.046 I slot print_timing: id  2 | task 405 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.34.016.081 I slot      release: id  2 | task 405 | stop processing: n_tokens = 412, truncated = 0
+0.34.121.653 I slot       select: id  2 | task -1 | selected slot by LCP similarity, f_sim_best = 0.131 (> 0.100 thold), f_keep = 0.100
+0.34.147.671 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.34.148.065 I slot launch_slot_: id  2 | task 500 | processing task, is_child = 0
+0.34.869.290 I slot print_timing: id  0 | task 470 | prompt eval time =     341.64 ms /   276 tokens (    1.24 ms per token,   807.87 tokens per second)
+0.34.869.303 I slot print_timing: id  0 | task 470 |        eval time =    2346.09 ms /    40 tokens (   60.16 ms per token,    16.62 tokens per second)
+0.34.869.305 I slot print_timing: id  0 | task 470 |       total time =    2687.73 ms /   316 tokens
+0.34.869.306 I slot print_timing: id  0 | task 470 |    graphs reused =        285
+0.34.869.307 I slot print_timing: id  0 | task 470 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.34.869.361 I slot      release: id  0 | task 470 | stop processing: n_tokens = 351, truncated = 0
+0.34.959.073 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.135 (> 0.100 thold), f_keep = 0.117
+0.34.977.501 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.34.977.870 I slot launch_slot_: id  0 | task 515 | processing task, is_child = 0
+0.35.457.211 I slot print_timing: id  1 | task 475 | prompt eval time =     293.41 ms /   297 tokens (    0.99 ms per token,  1012.23 tokens per second)
+0.35.457.219 I slot print_timing: id  1 | task 475 |        eval time =    2487.56 ms /    40 tokens (   63.78 ms per token,    15.68 tokens per second)
+0.35.457.220 I slot print_timing: id  1 | task 475 |       total time =    2780.97 ms /   337 tokens
+0.35.457.222 I slot print_timing: id  1 | task 475 |    graphs reused =        285
+0.35.457.223 I slot print_timing: id  1 | task 475 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.35.457.268 I slot      release: id  1 | task 475 | stop processing: n_tokens = 372, truncated = 0
+0.35.497.158 I slot       select: id  1 | task -1 | selected slot by LCP similarity, f_sim_best = 0.130 (> 0.100 thold), f_keep = 0.110
+0.35.524.022 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.35.524.415 I slot launch_slot_: id  1 | task 520 | processing task, is_child = 0
+0.35.682.253 I slot print_timing: id  3 | task 481 | prompt eval time =     284.34 ms /   303 tokens (    0.94 ms per token,  1065.61 tokens per second)
+0.35.682.262 I slot print_timing: id  3 | task 481 |        eval time =    2193.67 ms /    36 tokens (   62.68 ms per token,    15.95 tokens per second)
+0.35.682.263 I slot print_timing: id  3 | task 481 |       total time =    2478.02 ms /   339 tokens
+0.35.682.264 I slot print_timing: id  3 | task 481 |    graphs reused =        285
+0.35.682.265 I slot print_timing: id  3 | task 481 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.35.682.308 I slot      release: id  3 | task 481 | stop processing: n_tokens = 374, truncated = 0
+0.35.815.945 I slot       select: id  3 | task -1 | selected slot by LCP similarity, f_sim_best = 0.127 (> 0.100 thold), f_keep = 0.110
+0.35.840.074 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.35.840.426 I slot launch_slot_: id  3 | task 523 | processing task, is_child = 0
+0.36.590.180 I slot print_timing: id  2 | task 500 | prompt eval time =     302.18 ms /   276 tokens (    1.09 ms per token,   913.37 tokens per second)
+0.36.590.190 I slot print_timing: id  2 | task 500 |        eval time =    2139.91 ms /    29 tokens (   76.43 ms per token,    13.08 tokens per second)
+0.36.590.191 I slot print_timing: id  2 | task 500 |       total time =    2442.09 ms /   305 tokens
+0.36.590.192 I slot print_timing: id  2 | task 500 |    graphs reused =        292
+0.36.590.193 I slot print_timing: id  2 | task 500 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.36.590.247 I slot      release: id  2 | task 500 | stop processing: n_tokens = 340, truncated = 0
+0.36.668.961 I slot       select: id  2 | task -1 | selected slot by LCP similarity, f_sim_best = 0.134 (> 0.100 thold), f_keep = 0.121
+0.36.698.014 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.36.698.645 I slot launch_slot_: id  2 | task 535 | processing task, is_child = 0
+0.37.756.611 I slot print_timing: id  0 | task 515 | prompt eval time =     381.45 ms /   268 tokens (    1.42 ms per token,   702.59 tokens per second)
+0.37.756.617 I slot print_timing: id  0 | task 515 |        eval time =    2397.27 ms /    37 tokens (   66.59 ms per token,    15.02 tokens per second)
+0.37.756.618 I slot print_timing: id  0 | task 515 |       total time =    2778.72 ms /   305 tokens
+0.37.756.619 I slot print_timing: id  0 | task 515 |    graphs reused =        309
+0.37.756.620 I slot print_timing: id  0 | task 515 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.37.756.697 I slot      release: id  0 | task 515 | stop processing: n_tokens = 340, truncated = 0
+0.37.836.767 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.127 (> 0.100 thold), f_keep = 0.121
+0.37.862.767 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.37.863.146 I slot launch_slot_: id  0 | task 557 | processing task, is_child = 0
+0.38.257.786 I slot print_timing: id  1 | task 520 | prompt eval time =     291.04 ms /   279 tokens (    1.04 ms per token,   958.62 tokens per second)
+0.38.257.793 I slot print_timing: id  1 | task 520 |        eval time =    2442.30 ms /    35 tokens (   71.83 ms per token,    13.92 tokens per second)
+0.38.257.795 I slot print_timing: id  1 | task 520 |       total time =    2733.34 ms /   314 tokens
+0.38.257.796 I slot print_timing: id  1 | task 520 |    graphs reused =        309
+0.38.257.798 I slot print_timing: id  1 | task 520 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.38.257.908 I slot      release: id  1 | task 520 | stop processing: n_tokens = 349, truncated = 0
+0.38.258.765 I slot print_timing: id  3 | task 523 | prompt eval time =     365.41 ms /   288 tokens (    1.27 ms per token,   788.15 tokens per second)
+0.38.258.768 I slot print_timing: id  3 | task 523 |        eval time =    2052.91 ms /    33 tokens (   64.15 ms per token,    15.59 tokens per second)
+0.38.258.769 I slot print_timing: id  3 | task 523 |       total time =    2418.32 ms /   321 tokens
+0.38.258.769 I slot print_timing: id  3 | task 523 |    graphs reused =        309
+0.38.258.770 I slot print_timing: id  3 | task 523 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.38.259.743 I slot      release: id  3 | task 523 | stop processing: n_tokens = 356, truncated = 0
+0.38.308.581 I slot       select: id  1 | task -1 | selected slot by LCP similarity, f_sim_best = 0.124 (> 0.100 thold), f_keep = 0.117
+0.38.331.633 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.38.331.955 I slot launch_slot_: id  1 | task 561 | processing task, is_child = 0
+0.38.352.746 I slot       select: id  3 | task -1 | selected slot by LRU, n_tokens = 0, t_last = 38042356
+0.38.353.647 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.38.353.891 I slot launch_slot_: id  3 | task 562 | processing task, is_child = 0
+0.39.290.762 I slot print_timing: id  2 | task 535 | prompt eval time =     306.18 ms /   269 tokens (    1.14 ms per token,   878.56 tokens per second)
+0.39.290.768 I slot print_timing: id  2 | task 535 |        eval time =    2285.87 ms /    33 tokens (   71.43 ms per token,    14.00 tokens per second)
+0.39.290.769 I slot print_timing: id  2 | task 535 |       total time =    2592.05 ms /   302 tokens
+0.39.290.770 I slot print_timing: id  2 | task 535 |    graphs reused =        315
+0.39.290.776 I slot print_timing: id  2 | task 535 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.39.290.836 I slot      release: id  2 | task 535 | stop processing: n_tokens = 337, truncated = 0
+0.39.368.863 I slot       select: id  2 | task -1 | selected slot by LCP similarity, f_sim_best = 0.134 (> 0.100 thold), f_keep = 0.122
+0.39.368.926 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.760 MiB)
+0.39.390.584 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.39.390.962 I slot launch_slot_: id  2 | task 574 | processing task, is_child = 0
+0.40.274.690 I slot print_timing: id  0 | task 557 | prompt eval time =     394.21 ms /   287 tokens (    1.37 ms per token,   728.03 tokens per second)
+0.40.274.694 I slot print_timing: id  0 | task 557 |        eval time =    2017.30 ms /    27 tokens (   77.59 ms per token,    12.89 tokens per second)
+0.40.274.695 I slot print_timing: id  0 | task 557 |       total time =    2411.51 ms /   314 tokens
+0.40.274.696 I slot print_timing: id  0 | task 557 |    graphs reused =        325
+0.40.274.697 I slot print_timing: id  0 | task 557 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.40.274.892 I slot      release: id  0 | task 557 | stop processing: n_tokens = 349, truncated = 0
+0.40.308.354 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.134 (> 0.100 thold), f_keep = 0.117
+0.40.308.432 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.635 MiB)
+0.40.329.171 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.40.329.477 I slot launch_slot_: id  0 | task 590 | processing task, is_child = 0
+0.40.942.371 I slot print_timing: id  3 | task 562 | prompt eval time =     687.26 ms /   306 tokens (    2.25 ms per token,   445.25 tokens per second)
+0.40.942.376 I slot print_timing: id  3 | task 562 |        eval time =    1876.01 ms /    34 tokens (   56.85 ms per token,    17.59 tokens per second)
+0.40.942.378 I slot print_timing: id  3 | task 562 |       total time =    2563.27 ms /   340 tokens
+0.40.942.379 I slot print_timing: id  3 | task 562 |    graphs reused =        331
+0.40.942.380 I slot print_timing: id  3 | task 562 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.40.942.423 I slot      release: id  3 | task 562 | stop processing: n_tokens = 339, truncated = 0
+0.40.998.900 I slot       select: id  3 | task -1 | selected slot by LCP similarity, f_sim_best = 0.123 (> 0.100 thold), f_keep = 0.121
+0.40.998.950 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.447 MiB)
+0.41.019.325 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.41.019.599 I slot launch_slot_: id  3 | task 602 | processing task, is_child = 0
+0.41.388.749 I slot print_timing: id  2 | task 574 | prompt eval time =     300.11 ms /   270 tokens (    1.11 ms per token,   899.67 tokens per second)
+0.41.388.758 I slot print_timing: id  2 | task 574 |        eval time =    1697.65 ms /    28 tokens (   62.88 ms per token,    15.90 tokens per second)
+0.41.388.759 I slot print_timing: id  2 | task 574 |       total time =    1997.76 ms /   298 tokens
+0.41.388.760 I slot print_timing: id  2 | task 574 |    graphs reused =        331
+0.41.388.762 I slot print_timing: id  2 | task 574 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.41.388.828 I slot      release: id  2 | task 574 | stop processing: n_tokens = 333, truncated = 0
+0.41.521.937 I slot       select: id  2 | task -1 | selected slot by LCP similarity, f_sim_best = 0.130 (> 0.100 thold), f_keep = 0.123
+0.41.522.006 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 162.229 MiB)
+0.41.540.167 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.41.540.591 I slot launch_slot_: id  2 | task 607 | processing task, is_child = 0
+0.41.914.903 I slot print_timing: id  0 | task 590 | prompt eval time =     307.07 ms /   269 tokens (    1.14 ms per token,   876.01 tokens per second)
+0.41.914.909 I slot print_timing: id  0 | task 590 |        eval time =    1278.33 ms /    17 tokens (   79.90 ms per token,    12.52 tokens per second)
+0.41.914.910 I slot print_timing: id  0 | task 590 |       total time =    1585.40 ms /   286 tokens
+0.41.914.911 I slot print_timing: id  0 | task 590 |    graphs reused =        331
+0.41.914.912 I slot print_timing: id  0 | task 590 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.41.914.969 I slot      release: id  0 | task 590 | stop processing: n_tokens = 321, truncated = 0
+0.41.915.519 I slot print_timing: id  1 | task 561 | prompt eval time =     526.98 ms /   294 tokens (    1.79 ms per token,   557.90 tokens per second)
+0.41.915.521 I slot print_timing: id  1 | task 561 |        eval time =    3034.64 ms /    43 tokens (   72.25 ms per token,    13.84 tokens per second)
+0.41.915.522 I slot print_timing: id  1 | task 561 |       total time =    3561.61 ms /   337 tokens
+0.41.915.523 I slot print_timing: id  1 | task 561 |    graphs reused =        331
+0.41.915.524 I slot print_timing: id  1 | task 561 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.41.915.555 I slot      release: id  1 | task 561 | stop processing: n_tokens = 372, truncated = 0
+0.41.989.656 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.131 (> 0.100 thold), f_keep = 0.128
+0.41.989.728 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 160.978 MiB)
+0.42.011.627 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.42.011.812 I slot launch_slot_: id  0 | task 612 | processing task, is_child = 0
+0.42.011.863 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.916 MiB)
+0.42.029.579 I slot       select: id  1 | task -1 | selected slot by LRU, n_tokens = 0, t_last = 41698168
+0.42.031.004 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.42.031.273 I slot launch_slot_: id  1 | task 613 | processing task, is_child = 0
+0.43.140.759 I slot print_timing: id  3 | task 602 | prompt eval time =     257.52 ms /   297 tokens (    0.87 ms per token,  1153.29 tokens per second)
+0.43.140.766 I slot print_timing: id  3 | task 602 |        eval time =    1863.62 ms /    22 tokens (   88.74 ms per token,    11.27 tokens per second)
+0.43.140.767 I slot print_timing: id  3 | task 602 |       total time =    2121.14 ms /   319 tokens
+0.43.140.768 I slot print_timing: id  3 | task 602 |    graphs reused =        341
+0.43.140.769 I slot print_timing: id  3 | task 602 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.43.140.805 I slot      release: id  3 | task 602 | stop processing: n_tokens = 354, truncated = 0
+0.43.218.856 I slot       select: id  3 | task -1 | selected slot by LCP similarity, f_sim_best = 0.123 (> 0.100 thold), f_keep = 0.116
+0.43.218.907 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.666 MiB)
+0.43.238.763 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.43.238.961 I slot launch_slot_: id  3 | task 630 | processing task, is_child = 0
+0.43.919.678 I slot print_timing: id  2 | task 607 | prompt eval time =     318.62 ms /   279 tokens (    1.14 ms per token,   875.65 tokens per second)
+0.43.919.684 I slot print_timing: id  2 | task 607 |        eval time =    2060.44 ms /    32 tokens (   66.47 ms per token,    15.05 tokens per second)
+0.43.919.685 I slot print_timing: id  2 | task 607 |       total time =    2379.06 ms /   311 tokens
+0.43.919.686 I slot print_timing: id  2 | task 607 |    graphs reused =        351
+0.43.919.687 I slot print_timing: id  2 | task 607 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.43.919.737 I slot      release: id  2 | task 607 | stop processing: n_tokens = 346, truncated = 0
+0.44.077.015 I slot       select: id  2 | task -1 | selected slot by LCP similarity, f_sim_best = 0.118 (> 0.100 thold), f_keep = 0.118
+0.44.077.090 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.729 MiB)
+0.44.103.728 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.44.103.958 I slot launch_slot_: id  2 | task 645 | processing task, is_child = 0
+0.44.539.605 I slot print_timing: id  1 | task 613 | prompt eval time =     566.35 ms /   335 tokens (    1.69 ms per token,   591.51 tokens per second)
+0.44.539.611 I slot print_timing: id  1 | task 613 |        eval time =    1929.01 ms /    35 tokens (   56.74 ms per token,    17.63 tokens per second)
+0.44.539.612 I slot print_timing: id  1 | task 613 |       total time =    2495.36 ms /   370 tokens
+0.44.539.612 I slot print_timing: id  1 | task 613 |    graphs reused =        354
+0.44.539.613 I slot print_timing: id  1 | task 613 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.44.539.646 I slot      release: id  1 | task 613 | stop processing: n_tokens = 369, truncated = 0
+0.44.626.146 I slot       select: id  1 | task -1 | selected slot by LCP similarity, f_sim_best = 0.130 (> 0.100 thold), f_keep = 0.111
+0.44.626.228 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.416 MiB)
+0.44.649.322 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.44.649.726 I slot launch_slot_: id  1 | task 654 | processing task, is_child = 0
+0.45.023.228 I slot print_timing: id  0 | task 612 | prompt eval time =     453.47 ms /   278 tokens (    1.63 ms per token,   613.05 tokens per second)
+0.45.023.235 I slot print_timing: id  0 | task 612 |        eval time =    2538.47 ms /    40 tokens (   65.09 ms per token,    15.36 tokens per second)
+0.45.023.236 I slot print_timing: id  0 | task 612 |       total time =    2991.94 ms /   318 tokens
+0.45.023.237 I slot print_timing: id  0 | task 612 |    graphs reused =        354
+0.45.023.238 I slot print_timing: id  0 | task 612 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.45.023.284 I slot      release: id  0 | task 612 | stop processing: n_tokens = 353, truncated = 0
+0.45.076.636 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.127 (> 0.100 thold), f_keep = 0.116
+0.45.076.768 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.572 MiB)
+0.45.101.687 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.45.102.055 I slot launch_slot_: id  0 | task 659 | processing task, is_child = 0
+0.45.698.335 I slot print_timing: id  3 | task 630 | prompt eval time =     338.29 ms /   298 tokens (    1.14 ms per token,   880.89 tokens per second)
+0.45.698.342 I slot print_timing: id  3 | task 630 |        eval time =    2121.06 ms /    33 tokens (   66.28 ms per token,    15.09 tokens per second)
+0.45.698.342 I slot print_timing: id  3 | task 630 |       total time =    2459.35 ms /   331 tokens
+0.45.698.343 I slot print_timing: id  3 | task 630 |    graphs reused =        358
+0.45.698.344 I slot print_timing: id  3 | task 630 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.45.698.381 I slot      release: id  3 | task 630 | stop processing: n_tokens = 366, truncated = 0
+0.45.767.468 I slot       select: id  3 | task -1 | selected slot by LCP similarity, f_sim_best = 0.131 (> 0.100 thold), f_keep = 0.112
+0.45.767.531 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.291 MiB)
+0.45.785.240 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.45.785.551 I slot launch_slot_: id  3 | task 669 | processing task, is_child = 0
+0.46.591.466 I slot print_timing: id  2 | task 645 | prompt eval time =     214.30 ms /   312 tokens (    0.69 ms per token,  1455.90 tokens per second)
+0.46.591.473 I slot print_timing: id  2 | task 645 |        eval time =    2273.18 ms /    33 tokens (   71.04 ms per token,    14.08 tokens per second)
+0.46.591.474 I slot print_timing: id  2 | task 645 |       total time =    2487.48 ms /   345 tokens
+0.46.591.475 I slot print_timing: id  2 | task 645 |    graphs reused =        368
+0.46.591.477 I slot print_timing: id  2 | task 645 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.46.591.534 I slot      release: id  2 | task 645 | stop processing: n_tokens = 380, truncated = 0
+0.46.730.060 I slot       select: id  2 | task -1 | selected slot by LCP similarity, f_sim_best = 0.121 (> 0.100 thold), f_keep = 0.108
+0.46.730.135 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 162.385 MiB)
+0.46.748.630 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.46.749.472 I slot launch_slot_: id  2 | task 684 | processing task, is_child = 0
+0.47.552.037 I slot print_timing: id  1 | task 654 | prompt eval time =     305.49 ms /   279 tokens (    1.09 ms per token,   913.30 tokens per second)
+0.47.552.044 I slot print_timing: id  1 | task 654 |        eval time =    2596.79 ms /    38 tokens (   70.18 ms per token,    14.25 tokens per second)
+0.47.552.045 I slot print_timing: id  1 | task 654 |       total time =    2902.28 ms /   317 tokens
+0.47.552.046 I slot print_timing: id  1 | task 654 |    graphs reused =        376
+0.47.552.047 I slot print_timing: id  1 | task 654 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.47.552.088 I slot      release: id  1 | task 654 | stop processing: n_tokens = 352, truncated = 0
+0.47.631.795 I slot print_timing: id  0 | task 659 | prompt eval time =     351.79 ms /   287 tokens (    1.23 ms per token,   815.83 tokens per second)
+0.47.631.801 I slot print_timing: id  0 | task 659 |        eval time =    2177.93 ms /    35 tokens (   64.06 ms per token,    15.61 tokens per second)
+0.47.631.802 I slot print_timing: id  0 | task 659 |       total time =    2529.72 ms /   322 tokens
+0.47.631.805 I slot print_timing: id  0 | task 659 |    graphs reused =        376
+0.47.631.805 I slot print_timing: id  0 | task 659 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.47.631.845 I slot      release: id  0 | task 659 | stop processing: n_tokens = 357, truncated = 0
+0.47.632.517 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.134 (> 0.100 thold), f_keep = 0.115
+0.47.632.585 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 162.323 MiB)
+0.47.652.962 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.47.653.224 I slot launch_slot_: id  0 | task 698 | processing task, is_child = 0
+0.47.653.268 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.353 MiB)
+0.47.673.618 I slot       select: id  1 | task -1 | selected slot by LRU, n_tokens = 0, t_last = 47334701
+0.47.674.960 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.47.675.283 I slot launch_slot_: id  1 | task 699 | processing task, is_child = 0
+0.48.746.267 I slot print_timing: id  3 | task 669 | prompt eval time =     366.80 ms /   278 tokens (    1.32 ms per token,   757.90 tokens per second)
+0.48.746.278 I slot print_timing: id  3 | task 669 |        eval time =    2593.89 ms /    37 tokens (   72.05 ms per token,    13.88 tokens per second)
+0.48.746.279 I slot print_timing: id  3 | task 669 |       total time =    2960.69 ms /   315 tokens
+0.48.746.280 I slot print_timing: id  3 | task 669 |    graphs reused =        382
+0.48.746.281 I slot print_timing: id  3 | task 669 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.48.752.778 I slot      release: id  3 | task 669 | stop processing: n_tokens = 350, truncated = 0
+0.48.754.987 I slot       select: id  3 | task -1 | selected slot by LCP similarity, f_sim_best = 0.128 (> 0.100 thold), f_keep = 0.117
+0.48.760.969 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.885 MiB)
+0.48.803.504 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.48.803.844 I slot launch_slot_: id  3 | task 711 | processing task, is_child = 0
+0.50.020.812 I slot print_timing: id  0 | task 698 | prompt eval time =     594.93 ms /   269 tokens (    2.21 ms per token,   452.15 tokens per second)
+0.50.020.817 I slot print_timing: id  0 | task 698 |        eval time =    1750.57 ms /    35 tokens (   51.49 ms per token,    19.42 tokens per second)
+0.50.020.818 I slot print_timing: id  0 | task 698 |       total time =    2345.51 ms /   304 tokens
+0.50.020.819 I slot print_timing: id  0 | task 698 |    graphs reused =        404
+0.50.020.819 I slot print_timing: id  0 | task 698 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.50.020.856 I slot      release: id  0 | task 698 | stop processing: n_tokens = 339, truncated = 0
+0.50.125.095 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.134 (> 0.100 thold), f_keep = 0.121
+0.50.125.162 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.948 MiB)
+0.50.142.134 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.50.142.283 I slot launch_slot_: id  0 | task 738 | processing task, is_child = 0
+0.50.835.064 I slot print_timing: id  1 | task 699 | prompt eval time =     738.48 ms /   322 tokens (    2.29 ms per token,   436.03 tokens per second)
+0.50.835.070 I slot print_timing: id  1 | task 699 |        eval time =    2395.47 ms /    40 tokens (   61.42 ms per token,    16.28 tokens per second)
+0.50.835.071 I slot print_timing: id  1 | task 699 |       total time =    3133.95 ms /   362 tokens
+0.50.835.074 I slot print_timing: id  1 | task 699 |    graphs reused =        405
+0.50.835.075 I slot print_timing: id  1 | task 699 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.50.835.119 I slot      release: id  1 | task 699 | stop processing: n_tokens = 361, truncated = 0
+0.50.925.453 I slot       select: id  1 | task -1 | selected slot by LCP similarity, f_sim_best = 0.134 (> 0.100 thold), f_keep = 0.114
+0.50.925.521 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.135 MiB)
+0.50.945.035 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.50.945.314 I slot launch_slot_: id  1 | task 745 | processing task, is_child = 0
+0.51.622.793 I slot print_timing: id  3 | task 711 | prompt eval time =     352.18 ms /   285 tokens (    1.24 ms per token,   809.24 tokens per second)
+0.51.623.451 I slot print_timing: id  3 | task 711 |        eval time =    2466.74 ms /    39 tokens (   64.91 ms per token,    15.40 tokens per second)
+0.51.623.524 I slot print_timing: id  3 | task 711 |       total time =    2818.93 ms /   324 tokens
+0.51.623.525 I slot print_timing: id  3 | task 711 |    graphs reused =        409
+0.51.623.527 I slot print_timing: id  3 | task 711 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.51.624.292 I slot      release: id  3 | task 711 | stop processing: n_tokens = 359, truncated = 0
+0.51.733.401 I slot       select: id  3 | task -1 | selected slot by LCP similarity, f_sim_best = 0.134 (> 0.100 thold), f_keep = 0.114
+0.51.733.491 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.854 MiB)
+0.51.753.795 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.51.753.980 I slot launch_slot_: id  3 | task 755 | processing task, is_child = 0
+0.52.234.427 I slot print_timing: id  1 | task 745 | prompt eval time =     345.55 ms /   269 tokens (    1.28 ms per token,   778.48 tokens per second)
+0.52.234.435 I slot print_timing: id  1 | task 745 |        eval time =     943.55 ms /    14 tokens (   72.58 ms per token,    13.78 tokens per second)
+0.52.234.436 I slot print_timing: id  1 | task 745 |       total time =    1289.09 ms /   283 tokens
+0.52.234.436 I slot print_timing: id  1 | task 745 |    graphs reused =        412
+0.52.234.437 I slot print_timing: id  1 | task 745 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.52.234.471 I slot      release: id  1 | task 745 | stop processing: n_tokens = 318, truncated = 0
+0.52.320.401 I slot       select: id  1 | task -1 | selected slot by LCP similarity, f_sim_best = 0.134 (> 0.100 thold), f_keep = 0.129
+0.52.320.455 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.635 MiB)
+0.52.341.428 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.52.341.597 I slot launch_slot_: id  1 | task 763 | processing task, is_child = 0
+0.53.024.291 I slot print_timing: id  2 | task 684 | prompt eval time =     271.08 ms /   303 tokens (    0.89 ms per token,  1117.75 tokens per second)
+0.53.024.297 I slot print_timing: id  2 | task 684 |        eval time =    6003.71 ms /    79 tokens (   76.97 ms per token,    12.99 tokens per second)
+0.53.024.298 I slot print_timing: id  2 | task 684 |       total time =    6274.79 ms /   382 tokens
+0.53.024.299 I slot print_timing: id  2 | task 684 |    graphs reused =        416
+0.53.024.300 I slot print_timing: id  2 | task 684 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.53.024.339 I slot      release: id  2 | task 684 | stop processing: n_tokens = 417, truncated = 0
+0.53.105.750 I slot       select: id  2 | task -1 | selected slot by LCP similarity, f_sim_best = 0.122 (> 0.100 thold), f_keep = 0.098
+0.53.105.818 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 163.668 MiB)
+0.53.126.521 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.53.127.012 I slot launch_slot_: id  2 | task 773 | processing task, is_child = 0
+0.53.825.191 I slot print_timing: id  0 | task 738 | prompt eval time =     412.39 ms /   271 tokens (    1.52 ms per token,   657.14 tokens per second)
+0.53.825.294 I slot print_timing: id  0 | task 738 |        eval time =    3270.49 ms /    38 tokens (   88.39 ms per token,    11.31 tokens per second)
+0.53.825.295 I slot print_timing: id  0 | task 738 |       total time =    3682.88 ms /   309 tokens
+0.53.825.296 I slot print_timing: id  0 | task 738 |    graphs reused =        420
+0.53.825.297 I slot print_timing: id  0 | task 738 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.53.825.354 I slot      release: id  0 | task 738 | stop processing: n_tokens = 344, truncated = 0
+0.53.921.427 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.131 (> 0.100 thold), f_keep = 0.119
+0.53.921.485 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.322 MiB)
+0.53.939.165 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.53.939.358 I slot launch_slot_: id  0 | task 783 | processing task, is_child = 0
+0.54.969.230 I slot print_timing: id  3 | task 755 | prompt eval time =     301.04 ms /   270 tokens (    1.11 ms per token,   896.88 tokens per second)
+0.54.969.236 I slot print_timing: id  3 | task 755 |        eval time =    2914.19 ms /    39 tokens (   76.69 ms per token,    13.04 tokens per second)
+0.54.969.237 I slot print_timing: id  3 | task 755 |       total time =    3215.23 ms /   309 tokens
+0.54.969.237 I slot print_timing: id  3 | task 755 |    graphs reused =        431
+0.54.969.238 I slot print_timing: id  3 | task 755 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.54.969.283 I slot      release: id  3 | task 755 | stop processing: n_tokens = 344, truncated = 0
+0.55.065.778 I slot print_timing: id  1 | task 763 | prompt eval time =     357.17 ms /   269 tokens (    1.33 ms per token,   753.13 tokens per second)
+0.55.065.784 I slot print_timing: id  1 | task 763 |        eval time =    2366.99 ms /    33 tokens (   73.97 ms per token,    13.52 tokens per second)
+0.55.065.785 I slot print_timing: id  1 | task 763 |       total time =    2724.16 ms /   302 tokens
+0.55.065.786 I slot print_timing: id  1 | task 763 |    graphs reused =        431
+0.55.065.786 I slot print_timing: id  1 | task 763 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.55.065.819 I slot      release: id  1 | task 763 | stop processing: n_tokens = 337, truncated = 0
+0.55.066.100 I slot       select: id  1 | task -1 | selected slot by LCP similarity, f_sim_best = 0.134 (> 0.100 thold), f_keep = 0.122
+0.55.066.145 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.416 MiB)
+0.55.084.530 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.55.084.762 I slot launch_slot_: id  1 | task 800 | processing task, is_child = 0
+0.55.084.810 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.604 MiB)
+0.55.106.002 I slot       select: id  3 | task -1 | selected slot by LRU, n_tokens = 0, t_last = 54751895
+0.55.107.566 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.55.107.869 I slot launch_slot_: id  3 | task 801 | processing task, is_child = 0
+0.56.219.930 I slot print_timing: id  2 | task 773 | prompt eval time =     334.38 ms /   299 tokens (    1.12 ms per token,   894.19 tokens per second)
+0.56.219.937 I slot print_timing: id  2 | task 773 |        eval time =    2758.50 ms /    33 tokens (   86.20 ms per token,    11.60 tokens per second)
+0.56.219.938 I slot print_timing: id  2 | task 773 |       total time =    3092.88 ms /   332 tokens
+0.56.219.939 I slot print_timing: id  2 | task 773 |    graphs reused =        436
+0.56.219.940 I slot print_timing: id  2 | task 773 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.56.220.028 I slot      release: id  2 | task 773 | stop processing: n_tokens = 367, truncated = 0
+0.56.323.319 I slot print_timing: id  0 | task 783 | prompt eval time =     367.33 ms /   278 tokens (    1.32 ms per token,   756.82 tokens per second)
+0.56.323.326 I slot print_timing: id  0 | task 783 |        eval time =    2016.61 ms /    25 tokens (   84.03 ms per token,    11.90 tokens per second)
+0.56.323.327 I slot print_timing: id  0 | task 783 |       total time =    2383.93 ms /   303 tokens
+0.56.323.328 I slot print_timing: id  0 | task 783 |    graphs reused =        436
+0.56.323.329 I slot print_timing: id  0 | task 783 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.56.323.434 I slot      release: id  0 | task 783 | stop processing: n_tokens = 338, truncated = 0
+0.56.325.245 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.135 (> 0.100 thold), f_keep = 0.121
+0.56.325.323 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.760 MiB)
+0.56.353.040 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.56.353.890 I slot launch_slot_: id  0 | task 812 | processing task, is_child = 0
+0.56.353.953 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.353 MiB)
+0.56.376.192 I slot       select: id  2 | task -1 | selected slot by LRU, n_tokens = 0, t_last = 56002641
+0.56.379.082 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.56.379.458 I slot launch_slot_: id  2 | task 813 | processing task, is_child = 0
+0.57.855.825 I slot print_timing: id  1 | task 800 | prompt eval time =     652.08 ms /   270 tokens (    2.42 ms per token,   414.06 tokens per second)
+0.57.855.830 I slot print_timing: id  1 | task 800 |        eval time =    2095.86 ms /    26 tokens (   83.83 ms per token,    11.93 tokens per second)
+0.57.855.830 I slot print_timing: id  1 | task 800 |       total time =    2747.94 ms /   296 tokens
+0.57.855.832 I slot print_timing: id  1 | task 800 |    graphs reused =        448
+0.57.855.832 I slot print_timing: id  1 | task 800 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.57.855.867 I slot      release: id  1 | task 800 | stop processing: n_tokens = 331, truncated = 0
+0.57.957.535 I slot       select: id  1 | task -1 | selected slot by LCP similarity, f_sim_best = 0.125 (> 0.100 thold), f_keep = 0.124
+0.57.957.585 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 162.167 MiB)
+0.57.976.513 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.57.976.823 I slot launch_slot_: id  1 | task 832 | processing task, is_child = 0
+0.58.620.856 I slot print_timing: id  3 | task 801 | prompt eval time =     823.03 ms /   332 tokens (    2.48 ms per token,   403.39 tokens per second)
+0.58.620.862 I slot print_timing: id  3 | task 801 |        eval time =    2675.16 ms /    34 tokens (   81.07 ms per token,    12.34 tokens per second)
+0.58.620.863 I slot print_timing: id  3 | task 801 |       total time =    3498.19 ms /   366 tokens
+0.58.620.864 I slot print_timing: id  3 | task 801 |    graphs reused =        452
+0.58.620.865 I slot print_timing: id  3 | task 801 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.58.620.901 I slot      release: id  3 | task 801 | stop processing: n_tokens = 365, truncated = 0
+0.58.736.069 I slot       select: id  3 | task -1 | selected slot by LCP similarity, f_sim_best = 0.134 (> 0.100 thold), f_keep = 0.112
+0.58.736.122 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 162.604 MiB)
+0.58.754.295 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.58.754.641 I slot launch_slot_: id  3 | task 842 | processing task, is_child = 0
+0.59.320.249 I slot print_timing: id  0 | task 812 | prompt eval time =     603.10 ms /   267 tokens (    2.26 ms per token,   442.72 tokens per second)
+0.59.320.256 I slot print_timing: id  0 | task 812 |        eval time =    2337.67 ms /    34 tokens (   70.84 ms per token,    14.12 tokens per second)
+0.59.320.258 I slot print_timing: id  0 | task 812 |       total time =    2940.76 ms /   301 tokens
+0.59.320.259 I slot print_timing: id  0 | task 812 |    graphs reused =        457
+0.59.320.260 I slot print_timing: id  0 | task 812 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.59.320.315 I slot      release: id  0 | task 812 | stop processing: n_tokens = 336, truncated = 0
+0.59.411.476 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.121 (> 0.100 thold), f_keep = 0.122
+0.59.411.551 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 162.385 MiB)
+0.59.431.643 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+0.59.431.859 I slot launch_slot_: id  0 | task 852 | processing task, is_child = 0
+1.00.050.291 I slot print_timing: id  2 | task 813 | prompt eval time =     760.89 ms /   324 tokens (    2.35 ms per token,   425.82 tokens per second)
+1.00.050.298 I slot print_timing: id  2 | task 813 |        eval time =    2888.82 ms /    42 tokens (   70.46 ms per token,    14.19 tokens per second)
+1.00.050.299 I slot print_timing: id  2 | task 813 |       total time =    3649.71 ms /   366 tokens
+1.00.050.300 I slot print_timing: id  2 | task 813 |    graphs reused =        461
+1.00.050.301 I slot print_timing: id  2 | task 813 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.00.050.363 I slot      release: id  2 | task 813 | stop processing: n_tokens = 365, truncated = 0
+1.00.097.469 I slot       select: id  2 | task -1 | selected slot by LCP similarity, f_sim_best = 0.134 (> 0.100 thold), f_keep = 0.112
+1.00.097.542 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.854 MiB)
+1.00.120.296 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+1.00.120.511 I slot launch_slot_: id  2 | task 862 | processing task, is_child = 0
+1.00.287.092 I slot print_timing: id  1 | task 832 | prompt eval time =     322.95 ms /   293 tokens (    1.10 ms per token,   907.25 tokens per second)
+1.00.287.173 I slot print_timing: id  1 | task 832 |        eval time =    1987.29 ms /    27 tokens (   76.43 ms per token,    13.08 tokens per second)
+1.00.287.175 I slot print_timing: id  1 | task 832 |       total time =    2310.24 ms /   320 tokens
+1.00.287.184 I slot print_timing: id  1 | task 832 |    graphs reused =        461
+1.00.287.185 I slot print_timing: id  1 | task 832 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.00.287.779 I slot      release: id  1 | task 832 | stop processing: n_tokens = 355, truncated = 0
+1.00.431.448 I slot       select: id  1 | task -1 | selected slot by LCP similarity, f_sim_best = 0.134 (> 0.100 thold), f_keep = 0.115
+1.00.431.518 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 162.323 MiB)
+1.00.453.616 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+1.00.453.918 I slot launch_slot_: id  1 | task 865 | processing task, is_child = 0
+1.01.136.236 I slot print_timing: id  3 | task 842 | prompt eval time =     338.50 ms /   270 tokens (    1.25 ms per token,   797.63 tokens per second)
+1.01.136.243 I slot print_timing: id  3 | task 842 |        eval time =    2043.08 ms /    31 tokens (   68.10 ms per token,    14.68 tokens per second)
+1.01.136.245 I slot print_timing: id  3 | task 842 |       total time =    2381.58 ms /   301 tokens
+1.01.136.246 I slot print_timing: id  3 | task 842 |    graphs reused =        469
+1.01.136.246 I slot print_timing: id  3 | task 842 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.01.136.301 I slot      release: id  3 | task 842 | stop processing: n_tokens = 336, truncated = 0
+1.01.217.097 I slot       select: id  3 | task -1 | selected slot by LCP similarity, f_sim_best = 0.123 (> 0.100 thold), f_keep = 0.122
+1.01.217.167 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.854 MiB)
+1.01.243.219 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+1.01.243.563 I slot launch_slot_: id  3 | task 879 | processing task, is_child = 0
+1.01.969.631 I slot print_timing: id  0 | task 852 | prompt eval time =     356.92 ms /   302 tokens (    1.18 ms per token,   846.14 tokens per second)
+1.01.969.637 I slot print_timing: id  0 | task 852 |        eval time =    2180.84 ms /    35 tokens (   64.14 ms per token,    15.59 tokens per second)
+1.01.969.638 I slot print_timing: id  0 | task 852 |       total time =    2537.75 ms /   337 tokens
+1.01.969.639 I slot print_timing: id  0 | task 852 |    graphs reused =        478
+1.01.969.639 I slot print_timing: id  0 | task 852 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.01.969.677 I slot      release: id  0 | task 852 | stop processing: n_tokens = 372, truncated = 0
+1.02.025.021 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.134 (> 0.100 thold), f_keep = 0.110
+1.02.025.092 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 162.729 MiB)
+1.02.047.875 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+1.02.048.117 I slot launch_slot_: id  0 | task 893 | processing task, is_child = 0
+1.02.568.279 I slot print_timing: id  2 | task 862 | prompt eval time =     310.39 ms /   269 tokens (    1.15 ms per token,   866.64 tokens per second)
+1.02.568.283 I slot print_timing: id  2 | task 862 |        eval time =    2137.35 ms /    35 tokens (   62.86 ms per token,    15.91 tokens per second)
+1.02.568.285 I slot print_timing: id  2 | task 862 |       total time =    2447.75 ms /   304 tokens
+1.02.568.285 I slot print_timing: id  2 | task 862 |    graphs reused =        482
+1.02.568.286 I slot print_timing: id  2 | task 862 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.02.568.329 I slot      release: id  2 | task 862 | stop processing: n_tokens = 339, truncated = 0
+1.02.684.592 I slot       select: id  2 | task -1 | selected slot by LCP similarity, f_sim_best = 0.131 (> 0.100 thold), f_keep = 0.121
+1.02.684.644 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 162.292 MiB)
+1.02.703.011 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+1.02.703.214 I slot launch_slot_: id  2 | task 903 | processing task, is_child = 0
+1.03.003.321 I slot print_timing: id  1 | task 865 | prompt eval time =     276.75 ms /   271 tokens (    1.02 ms per token,   979.23 tokens per second)
+1.03.003.329 I slot print_timing: id  1 | task 865 |        eval time =    2272.63 ms /    37 tokens (   63.13 ms per token,    15.84 tokens per second)
+1.03.003.330 I slot print_timing: id  1 | task 865 |       total time =    2549.38 ms /   308 tokens
+1.03.003.331 I slot print_timing: id  1 | task 865 |    graphs reused =        482
+1.03.003.332 I slot print_timing: id  1 | task 865 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.03.003.376 I slot      release: id  1 | task 865 | stop processing: n_tokens = 343, truncated = 0
+1.03.086.693 I slot       select: id  1 | task -1 | selected slot by LCP similarity, f_sim_best = 0.117 (> 0.100 thold), f_keep = 0.120
+1.03.086.798 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 162.855 MiB)
+1.03.109.532 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+1.03.109.723 I slot launch_slot_: id  1 | task 908 | processing task, is_child = 0
+1.03.466.250 I slot print_timing: id  0 | task 893 | prompt eval time =     269.72 ms /   269 tokens (    1.00 ms per token,   997.34 tokens per second)
+1.03.466.257 I slot print_timing: id  0 | task 893 |        eval time =    1148.39 ms /    17 tokens (   71.77 ms per token,    13.93 tokens per second)
+1.03.466.258 I slot print_timing: id  0 | task 893 |       total time =    1418.11 ms /   286 tokens
+1.03.466.259 I slot print_timing: id  0 | task 893 |    graphs reused =        483
+1.03.466.260 I slot print_timing: id  0 | task 893 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.03.466.311 I slot      release: id  0 | task 893 | stop processing: n_tokens = 321, truncated = 0
+1.03.522.184 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.122 (> 0.100 thold), f_keep = 0.128
+1.03.522.257 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 162.917 MiB)
+1.03.548.645 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+1.03.548.819 I slot launch_slot_: id  0 | task 914 | processing task, is_child = 0
+1.03.924.370 I slot print_timing: id  3 | task 879 | prompt eval time =     345.08 ms /   296 tokens (    1.17 ms per token,   857.77 tokens per second)
+1.03.924.383 I slot print_timing: id  3 | task 879 |        eval time =    2335.70 ms /    32 tokens (   75.35 ms per token,    13.27 tokens per second)
+1.03.924.384 I slot print_timing: id  3 | task 879 |       total time =    2680.78 ms /   328 tokens
+1.03.924.385 I slot print_timing: id  3 | task 879 |    graphs reused =        483
+1.03.924.386 I slot print_timing: id  3 | task 879 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.03.924.434 I slot      release: id  3 | task 879 | stop processing: n_tokens = 363, truncated = 0
+1.04.022.572 I slot       select: id  3 | task -1 | selected slot by LCP similarity, f_sim_best = 0.130 (> 0.100 thold), f_keep = 0.113
+1.04.022.644 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.666 MiB)
+1.04.046.071 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+1.04.046.292 I slot launch_slot_: id  3 | task 918 | processing task, is_child = 0
+1.05.224.187 I slot print_timing: id  2 | task 903 | prompt eval time =     247.59 ms /   276 tokens (    0.90 ms per token,  1114.76 tokens per second)
+1.05.224.195 I slot print_timing: id  2 | task 903 |        eval time =    2273.36 ms /    37 tokens (   63.15 ms per token,    15.84 tokens per second)
+1.05.224.197 I slot print_timing: id  2 | task 903 |       total time =    2520.95 ms /   313 tokens
+1.05.224.198 I slot print_timing: id  2 | task 903 |    graphs reused =        506
+1.05.224.199 I slot print_timing: id  2 | task 903 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.05.224.247 I slot      release: id  2 | task 903 | stop processing: n_tokens = 348, truncated = 0
+1.05.292.368 I slot       select: id  2 | task -1 | selected slot by LCP similarity, f_sim_best = 0.123 (> 0.100 thold), f_keep = 0.118
+1.05.292.442 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 162.167 MiB)
+1.05.319.009 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+1.05.319.209 I slot launch_slot_: id  2 | task 946 | processing task, is_child = 0
+1.05.750.086 I slot print_timing: id  3 | task 918 | prompt eval time =     323.55 ms /   279 tokens (    1.16 ms per token,   862.31 tokens per second)
+1.05.750.092 I slot print_timing: id  3 | task 918 |        eval time =    1380.22 ms /    31 tokens (   46.01 ms per token,    21.74 tokens per second)
+1.05.750.093 I slot print_timing: id  3 | task 918 |       total time =    1703.77 ms /   310 tokens
+1.05.750.094 I slot print_timing: id  3 | task 918 |    graphs reused =        507
+1.05.750.094 I slot print_timing: id  3 | task 918 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.05.750.141 I slot      release: id  3 | task 918 | stop processing: n_tokens = 345, truncated = 0
+1.05.866.598 I slot       select: id  3 | task -1 | selected slot by LCP similarity, f_sim_best = 0.129 (> 0.100 thold), f_keep = 0.119
+1.05.866.676 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.604 MiB)
+1.05.891.204 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+1.05.891.409 I slot launch_slot_: id  3 | task 953 | processing task, is_child = 0
+1.06.050.944 I slot print_timing: id  0 | task 914 | prompt eval time =     374.26 ms /   301 tokens (    1.24 ms per token,   804.25 tokens per second)
+1.06.050.952 I slot print_timing: id  0 | task 914 |        eval time =    2127.84 ms /    36 tokens (   60.80 ms per token,    16.45 tokens per second)
+1.06.050.953 I slot print_timing: id  0 | task 914 |       total time =    2502.10 ms /   337 tokens
+1.06.050.954 I slot print_timing: id  0 | task 914 |    graphs reused =        507
+1.06.050.955 I slot print_timing: id  0 | task 914 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.06.051.005 I slot      release: id  0 | task 914 | stop processing: n_tokens = 372, truncated = 0
+1.06.230.730 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 0.120 (> 0.100 thold), f_keep = 0.110
+1.06.230.810 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.416 MiB)
+1.06.258.192 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+1.06.258.340 I slot launch_slot_: id  0 | task 956 | processing task, is_child = 0
+1.06.450.750 I slot print_timing: id  1 | task 908 | prompt eval time =     230.96 ms /   314 tokens (    0.74 ms per token,  1359.57 tokens per second)
+1.06.450.759 I slot print_timing: id  1 | task 908 |        eval time =    3110.05 ms /    43 tokens (   74.05 ms per token,    13.50 tokens per second)
+1.06.450.760 I slot print_timing: id  1 | task 908 |       total time =    3341.00 ms /   357 tokens
+1.06.450.761 I slot print_timing: id  1 | task 908 |    graphs reused =        507
+1.06.450.762 I slot print_timing: id  1 | task 908 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.06.450.817 I slot      release: id  1 | task 908 | stop processing: n_tokens = 392, truncated = 0
+1.06.497.813 I slot       select: id  1 | task -1 | selected slot by LCP similarity, f_sim_best = 0.131 (> 0.100 thold), f_keep = 0.105
+1.06.498.078 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.948 MiB)
+1.06.527.553 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+1.06.528.157 I slot launch_slot_: id  1 | task 958 | processing task, is_child = 0
+1.07.559.087 I slot print_timing: id  2 | task 946 | prompt eval time =     241.67 ms /   297 tokens (    0.81 ms per token,  1228.93 tokens per second)
+1.07.559.092 I slot print_timing: id  2 | task 946 |        eval time =    1998.18 ms /    28 tokens (   74.01 ms per token,    13.51 tokens per second)
+1.07.559.093 I slot print_timing: id  2 | task 946 |       total time =    2239.85 ms /   325 tokens
+1.07.559.094 I slot print_timing: id  2 | task 946 |    graphs reused =        523
+1.07.559.095 I slot print_timing: id  2 | task 946 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.07.559.136 I slot      release: id  2 | task 946 | stop processing: n_tokens = 360, truncated = 0
+1.07.591.482 I slot       select: id  2 | task -1 | selected slot by LCP similarity, f_sim_best = 0.124 (> 0.100 thold), f_keep = 0.114
+1.07.592.181 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 161.416 MiB)
+1.07.623.441 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+1.07.623.693 I slot launch_slot_: id  2 | task 980 | processing task, is_child = 0
+1.07.791.534 I slot print_timing: id  3 | task 953 | prompt eval time =     339.29 ms /   283 tokens (    1.20 ms per token,   834.10 tokens per second)
+1.07.791.541 I slot print_timing: id  3 | task 953 |        eval time =    1560.82 ms /    24 tokens (   67.86 ms per token,    14.74 tokens per second)
+1.07.791.542 I slot print_timing: id  3 | task 953 |       total time =    1900.11 ms /   307 tokens
+1.07.791.543 I slot print_timing: id  3 | task 953 |    graphs reused =        523
+1.07.791.544 I slot print_timing: id  3 | task 953 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.07.800.820 I slot      release: id  3 | task 953 | stop processing: n_tokens = 342, truncated = 0
+1.07.887.822 I slot       select: id  3 | task -1 | selected slot by LCP similarity, f_sim_best = 0.123 (> 0.100 thold), f_keep = 0.120
+1.07.887.888 W srv         alloc:  - making room for prompt cache entry, removing oldest entry (size = 160.822 MiB)
+1.07.920.380 W common_sampler_init: backend sampling is not compatible with grammar, disabling
+1.07.920.571 I slot launch_slot_: id  3 | task 983 | processing task, is_child = 0
+1.08.513.164 I slot print_timing: id  1 | task 958 | prompt eval time =     356.11 ms /   278 tokens (    1.28 ms per token,   780.66 tokens per second)
+1.08.513.173 I slot print_timing: id  1 | task 958 |        eval time =    1617.92 ms /    31 tokens (   53.93 ms per token,    18.54 tokens per second)
+1.08.513.175 I slot print_timing: id  1 | task 958 |       total time =    1974.03 ms /   309 tokens
+1.08.513.177 I slot print_timing: id  1 | task 958 |    graphs reused =        529
+1.08.513.178 I slot print_timing: id  1 | task 958 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.08.513.287 I slot      release: id  1 | task 958 | stop processing: n_tokens = 344, truncated = 0
+1.08.610.173 I slot print_timing: id  0 | task 956 | prompt eval time =     496.93 ms /   305 tokens (    1.63 ms per token,   613.77 tokens per second)
+1.08.610.181 I slot print_timing: id  0 | task 956 |        eval time =    1854.88 ms /    33 tokens (   57.96 ms per token,    17.25 tokens per second)
+1.08.610.183 I slot print_timing: id  0 | task 956 |       total time =    2351.81 ms /   338 tokens
+1.08.610.185 I slot print_timing: id  0 | task 956 |    graphs reused =        529
+1.08.610.186 I slot print_timing: id  0 | task 956 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.08.610.267 I slot      release: id  0 | task 956 | stop processing: n_tokens = 373, truncated = 0
+1.08.910.720 I slot print_timing: id  2 | task 980 | prompt eval time =     264.10 ms /   295 tokens (    0.90 ms per token,  1117.02 tokens per second)
+1.08.910.725 I slot print_timing: id  2 | task 980 |        eval time =    1022.90 ms /    22 tokens (   48.71 ms per token,    20.53 tokens per second)
+1.08.910.726 I slot print_timing: id  2 | task 980 |       total time =    1287.00 ms /   317 tokens
+1.08.910.727 I slot print_timing: id  2 | task 980 |    graphs reused =        539
+1.08.910.729 I slot print_timing: id  2 | task 980 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.08.910.775 I slot      release: id  2 | task 980 | stop processing: n_tokens = 352, truncated = 0
+1.09.405.906 I slot print_timing: id  3 | task 983 | prompt eval time =     383.32 ms /   298 tokens (    1.29 ms per token,   777.42 tokens per second)
+1.09.405.916 I slot print_timing: id  3 | task 983 |        eval time =    1101.98 ms /    33 tokens (   34.44 ms per token,    29.04 tokens per second)
+1.09.405.917 I slot print_timing: id  3 | task 983 |       total time =    1485.30 ms /   331 tokens
+1.09.405.918 I slot print_timing: id  3 | task 983 |    graphs reused =        551
+1.09.405.921 I slot print_timing: id  3 | task 983 |   graph reallocs =          0    /     0        (same size) / (changed size)
+1.09.405.969 I slot      release: id  3 | task 983 | stop processing: n_tokens = 366, truncated = 0

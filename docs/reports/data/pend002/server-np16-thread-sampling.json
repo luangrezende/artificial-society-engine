@@ -1,0 +1,70 @@
+{
+ "samples_per_thread": 5638,
+ "threads": [
+  {
+   "tid": 30144,
+   "cpu_share": 0.9,
+   "modules": {
+    "nvcuda64.dll": 0.613,
+    "llama.dll": 0.157,
+    "ntdll.dll": 0.109,
+    "win32u.dll": 0.073,
+    "llama-common.dll": 0.016,
+    "ggml-cuda.dll": 0.012,
+    "ggml-base.dll": 0.007,
+    "VCRUNTIME140.dll": 0.005
+   },
+   "hot_256B_blocks": {
+    "nvcuda64.dll+0x4cf500": 0.24,
+    "nvcuda64.dll+0x3fa400": 0.082,
+    "win32u.dll+0x5e00": 0.055,
+    "nvcuda64.dll+0x3f9b00": 0.055,
+    "llama.dll+0x189900": 0.053,
+    "nvcuda64.dll+0x3f9d00": 0.052,
+    "ntdll.dll+0x78c00": 0.044,
+    "nvcuda64.dll+0x3f9c00": 0.04
+   }
+  },
+  {
+   "tid": 46980,
+   "cpu_share": 0.13,
+   "modules": {
+    "ntdll.dll": 0.916,
+    "libomp.dll": 0.082,
+    "KERNELBASE.dll": 0.001,
+    "KERNEL32.DLL": 0.001,
+    "ggml-base.dll": 0.0
+   },
+   "hot_256B_blocks": {
+    "ntdll.dll+0x161a00": 0.692,
+    "ntdll.dll+0x162000": 0.221,
+    "libomp.dll+0x49e00": 0.064,
+    "libomp.dll+0x20700": 0.008,
+    "libomp.dll+0x49f00": 0.007,
+    "libomp.dll+0x49d00": 0.003,
+    "ntdll.dll+0xd1000": 0.003,
+    "KERNELBASE.dll+0x47900": 0.001
+   }
+  },
+  {
+   "tid": 31516,
+   "cpu_share": 0.13,
+   "modules": {
+    "ntdll.dll": 0.93,
+    "libomp.dll": 0.069,
+    "KERNELBASE.dll": 0.001,
+    "KERNEL32.DLL": 0.0
+   },
+   "hot_256B_blocks": {
+    "ntdll.dll+0x161a00": 0.692,
+    "ntdll.dll+0x162000": 0.236,
+    "libomp.dll+0x49e00": 0.049,
+    "libomp.dll+0x49f00": 0.007,
+    "libomp.dll+0x20700": 0.006,
+    "libomp.dll+0x49d00": 0.005,
+    "ntdll.dll+0xd1000": 0.002,
+    "KERNELBASE.dll+0x47900": 0.001
+   }
+  }
+ ]
+}

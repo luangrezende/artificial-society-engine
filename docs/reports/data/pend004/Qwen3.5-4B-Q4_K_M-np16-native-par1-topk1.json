@@ -1,0 +1,22 @@
+{
+ "backend": "native",
+ "requests": 96,
+ "wall_s": 25.18,
+ "decisions_per_s": 3.81,
+ "aggregate_gen_tok_s": 122.7,
+ "aggregate_prompt_tok_s": 1225.0,
+ "avg_gen_tokens": 32.2,
+ "valid_rate": 1.0,
+ "sample": [
+  "{\n \"action\": \"move_to\",\n \"place\": \"berry_bushes\",\n \"reason\": \"Check for berries based on yesterday's memory and current hunger.\"\n}",
+  "{\n \"action\": \"drink\",\n \"reason\": \"Hunger is critical (97) and water was just shared; drinking first helps sustain,\"\n}",
+  "{\n \"action\": \"drink\",\n \"reason\": \"thirst is high (73) and recent memory suggests water availability was shared by \"\n}"
+ ],
+ "slots": 16,
+ "parallel_sampling": true,
+ "grammar_on_top_k": true,
+ "steps": 241,
+ "decode_ms": 11790.2,
+ "sample_ms": 13323.2,
+ "label": "native parallel_sampling=1 grammar_on_top_k=1"
+}

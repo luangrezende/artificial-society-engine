@@ -1,0 +1,47 @@
+{
+  "backend": "llama-server",
+  "model": "Qwen3.5-0.8B-Q4_K_M",
+  "schema": "dynamic",
+  "requests": 96,
+  "concurrency": 4,
+  "errors": 0,
+  "wall_s": 54.95,
+  "decisions_per_s": 1.75,
+  "latency_ms": {
+    "p50": 2215,
+    "p95": 3155,
+    "p99": 3870
+  },
+  "aggregate_gen_tok_s": 73.4,
+  "aggregate_prompt_tok_s": 561.0,
+  "per_seq_gen_tok_s": 22.9,
+  "avg_prompt_tokens": 321,
+  "avg_gen_tokens": 42.0,
+  "valid_rate": 1.0,
+  "validation": {
+    "ok": 96
+  },
+  "actions": {
+    "gather": 21,
+    "move_to": 19,
+    "eat": 18,
+    "share_info": 13,
+    "give": 10,
+    "idle": 7,
+    "form_group": 2,
+    "propose_trade": 2,
+    "leave_group": 2,
+    "accept_trade": 1,
+    "talk": 1
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.145,
+    "infeasible_rate": 0.039
+  },
+  "sample": [
+    "{\n  \"action\": \"eat\",\n  \"reason\": \"Hunger is at 81% (critical), so you must consume food to restore energy and meet\"\n}",
+    "{\n  \"action\": \"idle\",\n  \"reason\": \"Waiting for Bruno to share water, as hunger is low and food is available, making\"\n    }",
+    "{\n  \"action\": \"share_info\",\n  \"target\": 460,\n  \"reason\": \"Bruno shares the water gift from day 3 with his friend, Ana.\"\n}"
+  ]
+}

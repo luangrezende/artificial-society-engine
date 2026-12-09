@@ -1,0 +1,25 @@
+{
+  "name": "16g-commerce",
+  "description": "Modern village of 120 people on a 96-tile map, 60 days; bakery, restaurant and shop may be opened (modern.commerce on).",
+  "seed": 42,
+  "population": 120,
+  "world": {
+    "size": 96,
+    "initial_resources": "normal",
+    "scenario": "modern_village"
+  },
+  "personality": "diverse",
+  "communication": {
+    "mode": "free"
+  },
+  "cognition": {
+    "mode": "baseline"
+  },
+  "modern": {
+    "commerce": true
+  },
+  "simulation": {
+    "duration_days": 60,
+    "autosave_every_days": 0
+  }
+}

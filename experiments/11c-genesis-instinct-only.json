@@ -1,0 +1,26 @@
+{
+  "name": "11c-genesis-instinct-only",
+  "description": "Control: no individual network, instincts and strategy averages only.",
+  "seed": 42,
+  "population": 10,
+  "world": {
+    "size": 64,
+    "initial_resources": "normal",
+    "scenario": "genesis"
+  },
+  "personality": "diverse",
+  "communication": {
+    "mode": "free"
+  },
+  "cognition": {
+    "mode": "baseline",
+    "persistent_memory": true
+  },
+  "brain": {
+    "enabled": false
+  },
+  "simulation": {
+    "duration_days": 20,
+    "autosave_every_days": 5
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "backend": "llama-server",
+  "model": "gemma-4-E2B-it-Q4_K_M",
+  "schema": "none",
+  "requests": 96,
+  "concurrency": 4,
+  "errors": 0,
+  "wall_s": 67.87,
+  "decisions_per_s": 1.41,
+  "latency_ms": {
+    "p50": 2718,
+    "p95": 3593,
+    "p99": 4300
+  },
+  "aggregate_gen_tok_s": 95.4,
+  "aggregate_prompt_tok_s": 455.4,
+  "per_seq_gen_tok_s": 30.2,
+  "avg_prompt_tokens": 322,
+  "avg_gen_tokens": 67.4,
+  "valid_rate": 0.0,
+  "validation": {
+    "json": 96
+  },
+  "actions": {
+    "<unparseable>": 96
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.0,
+    "infeasible_rate": 0.0
+  },
+  "sample": [
+    "```json\n{\n  \"action\": \"gather\",\n  \"target\": \"#82 Carla\",\n  \"place\": \"berry_bushes\",\n  \"resource\": \"food\",\n  \"amount\": 1,\n  \"reason\": \"Need food.\"\n}\n```",
+    "```json\n{\n  \"action\": \"gather\",\n  \"target\": \"#226 Gina\",\n  \"place\": \"berry_bushes\",\n  \"resource\": \"food\",\n  \"amount\": 1,\n  \"reason\": \"Need food.\"\n}\n```",
+    "```json\n{\n  \"action\": \"move_to\",\n  \"target\": 755,\n  \"place\": \"home\",\n  \"resource\": null,\n  \"amount\": null,\n  \"reason\": \"Loneliness is high, moving home might help.\"\n}\n```"
+  ]
+}

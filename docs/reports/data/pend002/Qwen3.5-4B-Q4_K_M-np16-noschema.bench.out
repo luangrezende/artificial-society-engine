@@ -1,0 +1,46 @@
+{
+  "backend": "llama-server",
+  "model": "Qwen3.5-4B-Q4_K_M",
+  "schema": "none",
+  "requests": 96,
+  "concurrency": 16,
+  "errors": 0,
+  "wall_s": 58.15,
+  "decisions_per_s": 1.65,
+  "latency_ms": {
+    "p50": 9115,
+    "p95": 12866,
+    "p99": 13469
+  },
+  "aggregate_gen_tok_s": 90.3,
+  "aggregate_prompt_tok_s": 530.2,
+  "per_seq_gen_tok_s": 7.5,
+  "avg_prompt_tokens": 321,
+  "avg_gen_tokens": 54.7,
+  "valid_rate": 0.979,
+  "validation": {
+    "ok": 94,
+    "target": 1,
+    "place": 1
+  },
+  "actions": {
+    "drink": 47,
+    "rest": 13,
+    "move_to": 12,
+    "gather": 10,
+    "accept_trade": 6,
+    "talk": 5,
+    "eat": 2,
+    "propose_trade": 1
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.447,
+    "infeasible_rate": 0.145
+  },
+  "sample": [
+    "{\"action\": \"rest\", \"reason\": \"Fatigue is critically high (95) and needs immediate attention.\"}",
+    "{\"action\": \"drink\", \"target\": null, \"place\": null, \"resource\": \"water\", \"amount\": 1, \"reason\": \"Thirst is high\"}",
+    "{\"action\": \"drink\", \"target\": \"\", \"place\": \"\", \"resource\": \"water\", \"amount\": 0, \"reason\": \"No water available in inventory, need to find source\"}"
+  ]
+}

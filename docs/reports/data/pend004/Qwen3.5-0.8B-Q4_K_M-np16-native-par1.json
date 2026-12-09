@@ -1,0 +1,21 @@
+{
+ "backend": "native",
+ "requests": 96,
+ "wall_s": 34.39,
+ "decisions_per_s": 2.79,
+ "aggregate_gen_tok_s": 110.2,
+ "aggregate_prompt_tok_s": 897.1,
+ "avg_gen_tokens": 39.5,
+ "valid_rate": 1.0,
+ "sample": [
+  "{\n \"action\": \"eat\",\n \"reason\": \"Need food (27/100) to maintain energy (64/100) and health (20/100), as hunger is\"\n}",
+  "{\n \"action\": \"idle\",\n \"reason\": \"Inventory shows 0 water; need 100 fine, currently 97; hunger is close to the 100\"\n}",
+  "{\n \"action\": \"gather\",\n \"resource\": \"food\",\n \"reason\": \"hunger 46, need 100\"\n}"
+ ],
+ "slots": 16,
+ "parallel_sampling": true,
+ "steps": 268,
+ "decode_ms": 10786.7,
+ "sample_ms": 23521.2,
+ "label": "native parallel_sampling=1"
+}

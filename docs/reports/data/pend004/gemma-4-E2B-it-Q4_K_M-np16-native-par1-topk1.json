@@ -1,0 +1,22 @@
+{
+ "backend": "native",
+ "requests": 96,
+ "wall_s": 12.52,
+ "decisions_per_s": 7.67,
+ "aggregate_gen_tok_s": 212.9,
+ "aggregate_prompt_tok_s": 2463.3,
+ "avg_gen_tokens": 27.8,
+ "valid_rate": 1.0,
+ "sample": [
+  "{\n\"action\": \"explore\",\n\"reason\": \"looking for food or water\"\n}",
+  "{\n\"action\": \"move_to\",\n\"place\": \"home\",\n\"reason\": \"going back to my house\"\n}",
+  "{\n\"action\": \"gather\",\n\"resource\": \"wood\",\n\"reason\": \"need wood for building\"\n}"
+ ],
+ "slots": 16,
+ "parallel_sampling": true,
+ "grammar_on_top_k": true,
+ "steps": 224,
+ "decode_ms": 3964.4,
+ "sample_ms": 8456.09,
+ "label": "native parallel_sampling=1 grammar_on_top_k=1"
+}

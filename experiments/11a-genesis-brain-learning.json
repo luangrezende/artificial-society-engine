@@ -1,0 +1,27 @@
+{
+  "name": "11a-genesis-brain-learning",
+  "description": "GENESIS, 10 founders, no institutions: each agent's own network learns on top of its instincts.",
+  "seed": 42,
+  "population": 10,
+  "world": {
+    "size": 64,
+    "initial_resources": "normal",
+    "scenario": "genesis"
+  },
+  "personality": "diverse",
+  "communication": {
+    "mode": "free"
+  },
+  "cognition": {
+    "mode": "baseline",
+    "persistent_memory": true
+  },
+  "brain": {
+    "enabled": true,
+    "learning": true
+  },
+  "simulation": {
+    "duration_days": 20,
+    "autosave_every_days": 5
+  }
+}

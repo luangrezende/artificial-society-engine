@@ -1,0 +1,45 @@
+﻿{
+    "backend":  "llama-server",
+    "model":  "Qwen3.5-2B-Q4_K_M",
+    "schema":  "dynamic",
+    "requests":  96,
+    "concurrency":  8,
+    "errors":  0,
+    "wall_s":  37.75,
+    "decisions_per_s":  2.54,
+    "latency_ms":  {
+                       "p50":  3097,
+                       "p95":  3958,
+                       "p99":  4126
+                   },
+    "aggregate_gen_tok_s":  110.1,
+    "aggregate_prompt_tok_s":  816.5,
+    "per_seq_gen_tok_s":  15.7,
+    "avg_prompt_tokens":  321,
+    "avg_gen_tokens":  43.3,
+    "valid_rate":  1.0,
+    "validation":  {
+                       "ok":  96
+                   },
+    "actions":  {
+                    "gather":  68,
+                    "eat":  13,
+                    "talk":  8,
+                    "share_info":  4,
+                    "move_to":  2,
+                    "drink":  1
+                },
+    "pressing_need":  {
+                          "judged":  76,
+                          "coherent_rate":  0.237,
+                          "infeasible_rate":  0.053
+                      },
+    "sample":  [
+                   "{\n  \"action\": \"eat\",\n  \"reason\": \"Hunger is critically low at 97, so consuming available food is priority. No food\"\n}",
+                   "{\n  \"action\": \"gather\",\n  \"resource\": \"water\",\n  \"reason\": \"thirst 73 critical, need water from river nearby.\"\n}",
+                   "{\n  \"action\": \"gather\",\n  \"resource\": \"wood\",\n  \"reason\": \"Woodstock for the fire to warm up and prepare for a meal later.\"\n}"
+               ],
+    "device_vram_used_mb_before_load":  5427,
+    "device_vram_used_mb_after_load":  7414,
+    "server_build":  "version: 1.1.1-dev (build 12977, commit 1579b0254)"
+}

@@ -1,0 +1,41 @@
+{
+  "seed": 42,
+  "population": 10,
+  "world": {
+    "size": 64,
+    "initial_resources": "scarce",
+    "scenario": "genesis"
+  },
+  "personality": "diverse",
+  "communication": {
+    "mode": "free"
+  },
+  "cognition": {
+    "mode": "baseline",
+    "persistent_memory": true
+  },
+  "brain": {
+    "enabled": true,
+    "learning": true
+  },
+  "simulation": {
+    "duration_days": 15,
+    "autosave_every_days": 5
+  },
+  "name": "14f-adversity-E0",
+  "description": "Belief revision under adversity: E0 in a scarce world, stop when half are in aversive states.",
+  "psyche": {
+    "enabled": true,
+    "world_model": true,
+    "curiosity": true,
+    "metacognition": true,
+    "self_model": true,
+    "theory_of_mind": true,
+    "hypotheses": true,
+    "imagination": true,
+    "goals": true,
+    "workspace": true,
+    "reflection": false,
+    "aversive_stop_fraction": 0.5
+  }
+}

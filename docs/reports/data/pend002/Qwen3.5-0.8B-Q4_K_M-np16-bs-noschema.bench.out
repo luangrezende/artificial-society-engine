@@ -1,0 +1,53 @@
+{
+  "backend": "llama-server",
+  "model": "Qwen3.5-0.8B-Q4_K_M",
+  "schema": "none",
+  "requests": 96,
+  "concurrency": 16,
+  "errors": 0,
+  "wall_s": 53.22,
+  "decisions_per_s": 1.8,
+  "latency_ms": {
+    "p50": 8200,
+    "p95": 11493,
+    "p99": 14309
+  },
+  "aggregate_gen_tok_s": 110.0,
+  "aggregate_prompt_tok_s": 579.2,
+  "per_seq_gen_tok_s": 9.5,
+  "avg_prompt_tokens": 321,
+  "avg_gen_tokens": 61.0,
+  "valid_rate": 0.615,
+  "validation": {
+    "target": 17,
+    "ok": 59,
+    "action": 3,
+    "json": 16,
+    "place": 1
+  },
+  "actions": {
+    "gather": 22,
+    "move_to": 17,
+    "<unparseable>": 16,
+    "eat": 10,
+    "share_info": 10,
+    "idle": 7,
+    "give": 6,
+    "offer_trade": 2,
+    "drink": 2,
+    "invite": 1,
+    "rest": 1,
+    "leave_group": 1,
+    "talk": 1
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.224,
+    "infeasible_rate": 0.026
+  },
+  "sample": [
+    "{\n  \"action\": \"give\",\n  \"target\": \"Ana\",\n  \"place\": \"home\",\n  \"resource\": \"water\",\n  \"amount\": \"1\",\n  \"reason\": \"Needed to drink for fatigue\"\n}",
+    "{\n  \"action\": \"eat\",\n  \"target\": \"you\",\n  \"place\": \"home\",\n  \"resource\": \"food\",\n  \"amount\": 0,\n  \"reason\": \"Need to survive hunger\"\n}",
+    "{\n  \"action\": \"eat\",\n  \"target\": \"food\",\n  \"place\": \"home\",\n  \"resource\": \"food\",\n  \"amount\": 3,\n  \"reason\": \"Need food for day's tasks\"\n}"
+  ]
+}

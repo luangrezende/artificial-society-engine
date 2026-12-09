@@ -1,0 +1,26 @@
+build/
+runs/
+models/*.gguf
+third_party/llama.cpp/
+third_party/_dl/
+benchmarks/results/*.tmp
+*.snap
+*.snap.bak
+*.snap.tmp
+*.db
+*.db-wal
+*.db-shm
+__pycache__/
+runs-*.log
+
+# ai-engine-tools
+.claude/session/
+.claude/settings.local.json
+.claude/.ai-engine/
+CLAUDE.local.md
+
+# Asset download cache stays local
+tools/kenney-dl/
+
+# Saída de rodada solta na raiz
+/5/

@@ -1,0 +1,46 @@
+{
+  "backend": "llama-server",
+  "model": "Qwen3.5-4B-Q4_K_M",
+  "schema": "dynamic",
+  "requests": 96,
+  "concurrency": 16,
+  "errors": 0,
+  "wall_s": 59.92,
+  "decisions_per_s": 1.6,
+  "latency_ms": {
+    "p50": 9457,
+    "p95": 13108,
+    "p99": 22318
+  },
+  "aggregate_gen_tok_s": 57.2,
+  "aggregate_prompt_tok_s": 514.5,
+  "per_seq_gen_tok_s": 4.8,
+  "avg_prompt_tokens": 321,
+  "avg_gen_tokens": 35.7,
+  "valid_rate": 1.0,
+  "validation": {
+    "ok": 96
+  },
+  "actions": {
+    "drink": 39,
+    "gather": 15,
+    "move_to": 13,
+    "rest": 11,
+    "accept_trade": 9,
+    "propose_trade": 3,
+    "explore": 2,
+    "talk": 2,
+    "eat": 1,
+    "idle": 1
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.408,
+    "infeasible_rate": 0.105
+  },
+  "sample": [
+    "{\"action\": \"rest\", \"reason\": \"fatigue is 95\"}",
+    "{\"action\": \"drink\", \"reason\": \"thirst 29\"}",
+    "{\"action\": \"drink\", \"reason\": \"thirst is high (76) and I have water available\"}"
+  ]
+}

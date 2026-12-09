@@ -1,0 +1,15 @@
+{
+  "question": "PEND-012 fix: expected-SARSA target, time discount, rewards centred on the agent's own rate, and death valued as the forfeited rate over the horizon. Effect of learning on survival by influence and half-life.",
+  "base": "experiments/11a-genesis-brain-learning.json",
+  "days": 40,
+  "seeds": [1, 60],
+  "reference": "frozen",
+  "variants": {
+    "frozen": {"brain.learning": false},
+    "hl24_inf05": {},
+    "hl24_inf025": {"brain.influence": 0.25},
+    "hl72_inf05": {"brain.half_life_hours": 72.0},
+    "hl72_inf025": {"brain.half_life_hours": 72.0, "brain.influence": 0.25},
+    "hl6_inf05": {"brain.half_life_hours": 6.0}
+  }
+}

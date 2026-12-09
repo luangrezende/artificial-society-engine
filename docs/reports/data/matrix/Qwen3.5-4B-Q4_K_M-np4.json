@@ -1,0 +1,42 @@
+﻿{
+    "backend":  "llama-server",
+    "model":  "Qwen3.5-4B-Q4_K_M",
+    "schema":  "dynamic",
+    "requests":  96,
+    "concurrency":  4,
+    "errors":  0,
+    "wall_s":  32.2,
+    "decisions_per_s":  2.98,
+    "latency_ms":  {
+                       "p50":  1296,
+                       "p95":  1970,
+                       "p99":  2959
+                   },
+    "aggregate_gen_tok_s":  103.8,
+    "aggregate_prompt_tok_s":  957.3,
+    "per_seq_gen_tok_s":  33.0,
+    "avg_prompt_tokens":  321,
+    "avg_gen_tokens":  34.8,
+    "valid_rate":  1.0,
+    "validation":  {
+                       "ok":  96
+                   },
+    "actions":  {
+                    "drink":  48,
+                    "rest":  13,
+                    "gather":  10,
+                    "move_to":  9,
+                    "accept_trade":  8,
+                    "talk":  3,
+                    "propose_trade":  3,
+                    "eat":  2
+                },
+    "sample":  [
+                   "{\"action\": \"drink\", \"reason\": \"thirsty\"}",
+                   "{\"action\": \"drink\", \"reason\": \"Thirst is low (14) but hunger is critical (81); drinking helps maintain health.\"}",
+                   "{\n  \"action\": \"move_to\",\n  \"place\": \"storehouse\",\n  \"reason\": \"Hungry and need to find food\"\n}"
+               ],
+    "device_vram_used_mb_before_load":  4964,
+    "device_vram_used_mb_after_load":  8425,
+    "server_build":  "version: 1.1.1-dev (build 12977, commit 1579b0254)"
+}

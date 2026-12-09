@@ -1,0 +1,92 @@
+﻿[
+    {
+        "pair":  1,
+        "arm":  "on",
+        "seed":  1,
+        "ase_exe_running_before":  15,
+        "cpu_pct_before":  100,
+        "exit":  0,
+        "time":  "2026-12-06T17:16:53"
+    },
+    {
+        "pair":  1,
+        "arm":  "off",
+        "seed":  1,
+        "ase_exe_running_before":  15,
+        "cpu_pct_before":  100,
+        "exit":  0,
+        "time":  "2026-12-06T17:17:18"
+    },
+    {
+        "pair":  2,
+        "arm":  "off",
+        "seed":  2,
+        "ase_exe_running_before":  15,
+        "cpu_pct_before":  100,
+        "exit":  0,
+        "time":  "2026-12-06T17:17:47"
+    },
+    {
+        "pair":  2,
+        "arm":  "on",
+        "seed":  2,
+        "ase_exe_running_before":  15,
+        "cpu_pct_before":  100,
+        "exit":  0,
+        "time":  "2026-12-06T17:18:21"
+    },
+    {
+        "pair":  3,
+        "arm":  "on",
+        "seed":  3,
+        "ase_exe_running_before":  15,
+        "cpu_pct_before":  100,
+        "exit":  0,
+        "time":  "2026-12-06T17:18:52"
+    },
+    {
+        "pair":  3,
+        "arm":  "off",
+        "seed":  3,
+        "ase_exe_running_before":  15,
+        "cpu_pct_before":  100,
+        "exit":  0,
+        "time":  "2026-12-06T17:19:16"
+    },
+    {
+        "pair":  4,
+        "arm":  "off",
+        "seed":  4,
+        "ase_exe_running_before":  15,
+        "cpu_pct_before":  100,
+        "exit":  0,
+        "time":  "2026-12-06T17:19:46"
+    },
+    {
+        "pair":  4,
+        "arm":  "on",
+        "seed":  4,
+        "ase_exe_running_before":  15,
+        "cpu_pct_before":  100,
+        "exit":  0,
+        "time":  "2026-12-06T17:20:13"
+    },
+    {
+        "pair":  5,
+        "arm":  "on",
+        "seed":  5,
+        "ase_exe_running_before":  15,
+        "cpu_pct_before":  100,
+        "exit":  0,
+        "time":  "2026-12-06T17:20:42"
+    },
+    {
+        "pair":  5,
+        "arm":  "off",
+        "seed":  5,
+        "ase_exe_running_before":  15,
+        "cpu_pct_before":  100,
+        "exit":  0,
+        "time":  "2026-12-06T17:21:05"
+    }
+]

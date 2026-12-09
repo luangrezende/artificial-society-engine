@@ -1,0 +1,28 @@
+{
+  "name": "11e-genesis-brain-no-homeostatic",
+  "description": "Ablation: learning networks whose reward ignores how hunger and thirst change between decisions (only explicit outcomes pay).",
+  "seed": 42,
+  "population": 10,
+  "world": {
+    "size": 64,
+    "initial_resources": "normal",
+    "scenario": "genesis"
+  },
+  "personality": "diverse",
+  "communication": {
+    "mode": "free"
+  },
+  "cognition": {
+    "mode": "baseline",
+    "persistent_memory": true
+  },
+  "brain": {
+    "enabled": true,
+    "learning": true,
+    "homeostatic": 0.0
+  },
+  "simulation": {
+    "duration_days": 20,
+    "autosave_every_days": 5
+  }
+}

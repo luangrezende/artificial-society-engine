@@ -1,0 +1,398 @@
+{
+  "arms": "off = psyche disabled; cost = psyche on, bias_scale 0 (no score shift, psyche cost only); full = configured psyche",
+  "config": "benchmarks/psyche-scale.json",
+  "days": 15,
+  "git": "unknown",
+  "kind": "psyche",
+  "overhead": "agent_us (tick time per living agent) relative to off; noisy across runs",
+  "psyche_share": "time inside the psyche (busy_ms) over the run's tick time, measured within the same run",
+  "reps": 3,
+  "rows": [
+    {
+      "agent_us": 7.7986879301868255,
+      "agent_us_reps": [
+        7.4259587020649,
+        7.851210668633236,
+        7.7986879301868255
+      ],
+      "agents": 10,
+      "alive": 18,
+      "arm": "off",
+      "conservation_ok": true,
+      "decisions": 6109,
+      "max_goals": 0,
+      "max_hypotheses": 0,
+      "max_questions": 0,
+      "overhead_vs_off": 0.0,
+      "p99_tick_ms": 0.3813,
+      "psyche_busy_ms": null,
+      "psyche_bytes_max": 0,
+      "psyche_bytes_per_person": 0.0,
+      "psyche_mb": 0.0,
+      "psyche_share": 0.0,
+      "psyche_share_reps": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "snapshot_bytes": 319129,
+      "snapshot_load_ms": 1.2235,
+      "snapshot_ms": 8.1264,
+      "tick_ms": 0.1175002314814815,
+      "tick_ms_reps": [
+        0.1118844444444445,
+        0.11829157407407408,
+        0.1175002314814815
+      ],
+      "total": 20
+    },
+    {
+      "agent_us": 7.504451721678222,
+      "agent_us_reps": [
+        8.810767784190402,
+        7.209739964982829,
+        7.504451721678222
+      ],
+      "agents": 10,
+      "alive": 18,
+      "arm": "cost",
+      "conservation_ok": true,
+      "decisions": 5796,
+      "max_goals": 10,
+      "max_hypotheses": 7,
+      "max_questions": 7,
+      "overhead_vs_off": -0.03772893737287359,
+      "p99_tick_ms": 0.3481,
+      "psyche_busy_ms": {
+        "before_decision": 10.188399999999827,
+        "daily": 0.39840000000000003,
+        "decision_applied": 1.7894999999998846,
+        "event": 3.9941000000001385,
+        "total": 16.37039999999953
+      },
+      "psyche_bytes_max": 25728,
+      "psyche_bytes_per_person": 18041.263157894737,
+      "psyche_mb": 0.326904296875,
+      "psyche_share": 0.05997520871471067,
+      "psyche_share_reps": [
+        0.060242502346896,
+        0.05884257618629999,
+        0.05997520871471067
+      ],
+      "snapshot_bytes": 699073,
+      "snapshot_load_ms": 9.1626,
+      "snapshot_ms": 14.6272,
+      "tick_ms": 0.10715384259259245,
+      "tick_ms_reps": [
+        0.12580634259259277,
+        0.10294574074074092,
+        0.10715384259259245
+      ],
+      "total": 19
+    },
+    {
+      "agent_us": 7.581017984138192,
+      "agent_us_reps": [
+        7.581017984138192,
+        8.472997728711313,
+        7.002632460810958
+      ],
+      "agents": 10,
+      "alive": 11,
+      "arm": "full",
+      "conservation_ok": true,
+      "decisions": 5601,
+      "max_goals": 3,
+      "max_hypotheses": 6,
+      "max_questions": 6,
+      "overhead_vs_off": -0.027911098379265267,
+      "p99_tick_ms": 0.315,
+      "psyche_busy_ms": {
+        "before_decision": 7.6437999999999136,
+        "daily": 0.2677,
+        "decision_applied": 1.339799999999912,
+        "event": 2.603100000000089,
+        "total": 11.854399999999494
+      },
+      "psyche_bytes_max": 23852,
+      "psyche_bytes_per_person": 18465.866666666665,
+      "psyche_mb": 0.2641563415527344,
+      "psyche_share": 0.05822299627609129,
+      "psyche_share_reps": [
+        0.05822299627609129,
+        0.05787634256213615,
+        0.05997350982109245
+      ],
+      "snapshot_bytes": 564629,
+      "snapshot_load_ms": 5.9518,
+      "snapshot_ms": 10.4569,
+      "tick_ms": 0.09426083333333309,
+      "tick_ms_reps": [
+        0.09426083333333309,
+        0.10535152777777765,
+        0.0870693055555555
+      ],
+      "total": 15
+    },
+    {
+      "agent_us": 8.234777837007307,
+      "agent_us_reps": [
+        9.350393527954605,
+        8.093254702401499,
+        8.234777837007307
+      ],
+      "agents": 100,
+      "alive": 64,
+      "arm": "off",
+      "conservation_ok": true,
+      "decisions": 50477,
+      "max_goals": 0,
+      "max_hypotheses": 0,
+      "max_questions": 0,
+      "overhead_vs_off": 0.0,
+      "p99_tick_ms": 1.7664,
+      "psyche_busy_ms": null,
+      "psyche_bytes_max": 0,
+      "psyche_bytes_per_person": 0.0,
+      "psyche_mb": 0.0,
+      "psyche_share": 0.0,
+      "psyche_share_reps": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "snapshot_bytes": 1850804,
+      "snapshot_load_ms": 6.4003,
+      "snapshot_ms": 12.9315,
+      "tick_ms": 0.8510681018518519,
+      "tick_ms_reps": [
+        0.966367500000001,
+        0.8364416203703718,
+        0.8510681018518519
+      ],
+      "total": 133
+    },
+    {
+      "agent_us": 9.332729094225359,
+      "agent_us_reps": [
+        10.137244489968282,
+        9.121387368931765,
+        9.332729094225359
+      ],
+      "agents": 100,
+      "alive": 69,
+      "arm": "cost",
+      "conservation_ok": true,
+      "decisions": 51835,
+      "max_goals": 8,
+      "max_hypotheses": 10,
+      "max_questions": 49,
+      "overhead_vs_off": 0.13333101134602923,
+      "p99_tick_ms": 1.9347,
+      "psyche_busy_ms": {
+        "before_decision": 106.75019999999996,
+        "daily": 3.6424,
+        "decision_applied": 19.821099999991223,
+        "event": 37.99679999998797,
+        "total": 168.21050000011954
+      },
+      "psyche_bytes_max": 35936,
+      "psyche_bytes_per_person": 24378.761904761905,
+      "psyche_mb": 2.929424285888672,
+      "psyche_share": 0.0746419574283129,
+      "psyche_share_reps": [
+        0.07454520733934607,
+        0.0746419574283129,
+        0.07551255542063186
+      ],
+      "snapshot_bytes": 5172078,
+      "snapshot_load_ms": 81.6339,
+      "snapshot_ms": 63.4168,
+      "tick_ms": 0.9617636574074071,
+      "tick_ms_reps": [
+        1.0446712037037036,
+        0.9399843055555543,
+        0.9617636574074071
+      ],
+      "total": 126
+    },
+    {
+      "agent_us": 11.0112348199529,
+      "agent_us_reps": [
+        9.318994238662247,
+        11.79912671138781,
+        11.0112348199529
+      ],
+      "agents": 100,
+      "alive": 80,
+      "arm": "full",
+      "conservation_ok": true,
+      "decisions": 53960,
+      "max_goals": 4,
+      "max_hypotheses": 13,
+      "max_questions": 35,
+      "overhead_vs_off": 0.33716234219071733,
+      "p99_tick_ms": 2.4488,
+      "psyche_busy_ms": {
+        "before_decision": 102.60999999999677,
+        "daily": 3.5452,
+        "decision_applied": 19.571399999993073,
+        "event": 35.712199999990396,
+        "total": 161.43880000009347
+      },
+      "psyche_bytes_max": 31408,
+      "psyche_bytes_per_person": 23290.225563909775,
+      "psyche_mb": 2.9541015625,
+      "psyche_share": 0.07435905398877365,
+      "psyche_share_reps": [
+        0.07322617635732788,
+        0.0761246857314285,
+        0.07435905398877365
+      ],
+      "snapshot_bytes": 5278142,
+      "snapshot_load_ms": 88.9294,
+      "snapshot_ms": 58.6477,
+      "tick_ms": 1.2060207870370356,
+      "tick_ms_reps": [
+        1.0206757870370362,
+        1.292315740740738,
+        1.2060207870370356
+      ],
+      "total": 133
+    },
+    {
+      "agent_us": 12.755367530293034,
+      "agent_us_reps": [
+        12.768972523331158,
+        12.755367530293034,
+        11.362538477693013
+      ],
+      "agents": 1000,
+      "alive": 242,
+      "arm": "off",
+      "conservation_ok": true,
+      "decisions": 343496,
+      "max_goals": 0,
+      "max_hypotheses": 0,
+      "max_questions": 0,
+      "overhead_vs_off": 0.0,
+      "p99_tick_ms": 18.3524,
+      "psyche_busy_ms": null,
+      "psyche_bytes_max": 0,
+      "psyche_bytes_per_person": 0.0,
+      "psyche_mb": 0.0,
+      "psyche_share": 0.0,
+      "psyche_share_reps": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "snapshot_bytes": 14631285,
+      "snapshot_load_ms": 55.4348,
+      "snapshot_ms": 47.2349,
+      "tick_ms": 8.210771805555519,
+      "tick_ms_reps": [
+        8.219529490740747,
+        8.210771805555519,
+        7.314192268518522
+      ],
+      "total": 1020
+    },
+    {
+      "agent_us": 14.75252493927796,
+      "agent_us_reps": [
+        14.75252493927796,
+        15.048700822894213,
+        13.70464806540397
+      ],
+      "agents": 1000,
+      "alive": 258,
+      "arm": "cost",
+      "conservation_ok": true,
+      "decisions": 350802,
+      "max_goals": 12,
+      "max_hypotheses": 11,
+      "max_questions": 64,
+      "overhead_vs_off": 0.15657388187692967,
+      "p99_tick_ms": 23.8531,
+      "psyche_busy_ms": {
+        "before_decision": 1063.9111000006365,
+        "daily": 30.957399999999996,
+        "decision_applied": 235.894599999984,
+        "event": 513.276600000053,
+        "total": 1844.0397000009787
+      },
+      "psyche_bytes_max": 46404,
+      "psyche_bytes_per_person": 27254.494071146244,
+      "psyche_mb": 26.303813934326172,
+      "psyche_share": 0.08667074061067323,
+      "psyche_share_reps": [
+        0.08789978663839516,
+        0.08667074061067323,
+        0.08514797686133707
+      ],
+      "snapshot_bytes": 43159437,
+      "snapshot_load_ms": 813.8606,
+      "snapshot_ms": 546.685,
+      "tick_ms": 9.712447731481472,
+      "tick_ms_reps": [
+        9.712447731481472,
+        9.907437592592597,
+        9.022569259259251
+      ],
+      "total": 1012
+    },
+    {
+      "agent_us": 12.294780387557044,
+      "agent_us_reps": [
+        12.294780387557044,
+        12.011558301817042,
+        12.730863452118987
+      ],
+      "agents": 1000,
+      "alive": 268,
+      "arm": "full",
+      "conservation_ok": true,
+      "decisions": 355130,
+      "max_goals": 11,
+      "max_hypotheses": 12,
+      "max_questions": 64,
+      "overhead_vs_off": -0.036109280398399404,
+      "p99_tick_ms": 18.3114,
+      "psyche_busy_ms": {
+        "before_decision": 876.3945000004724,
+        "daily": 26.1053,
+        "decision_applied": 189.8474000007591,
+        "event": 394.3120000001882,
+        "total": 1486.6591999973823
+      },
+      "psyche_bytes_max": 48572,
+      "psyche_bytes_per_person": 26815.8903036239,
+      "psyche_mb": 26.110671997070313,
+      "psyche_share": 0.08326412942185733,
+      "psyche_share_reps": [
+        0.08372506394354891,
+        0.08284322159804765,
+        0.08326412942185733
+      ],
+      "snapshot_bytes": 43036287,
+      "snapshot_load_ms": 660.0329,
+      "snapshot_ms": 496.0099,
+      "tick_ms": 8.2205747685185,
+      "tick_ms_reps": [
+        8.2205747685185,
+        8.031205925925935,
+        8.512149999999998
+      ],
+      "total": 1021
+    }
+  ],
+  "system": {
+    "cpu": "AMD Ryzen 7 7800X3D 8-Core Processor",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "logical_cores": 16,
+    "os": "Windows",
+    "ram_gb": 31.15833282470703,
+    "vram_total_mb": 24564.0
+  }
+}

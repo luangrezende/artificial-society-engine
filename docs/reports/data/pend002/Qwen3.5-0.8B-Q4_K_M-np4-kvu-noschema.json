@@ -1,0 +1,54 @@
+{
+  "backend": "llama-server",
+  "model": "Qwen3.5-0.8B-Q4_K_M",
+  "schema": "none",
+  "requests": 96,
+  "concurrency": 4,
+  "errors": 0,
+  "wall_s": 39.24,
+  "decisions_per_s": 2.45,
+  "latency_ms": {
+    "p50": 1512,
+    "p95": 2475,
+    "p99": 2884
+  },
+  "aggregate_gen_tok_s": 151.6,
+  "aggregate_prompt_tok_s": 785.5,
+  "per_seq_gen_tok_s": 49.7,
+  "avg_prompt_tokens": 321,
+  "avg_gen_tokens": 62.0,
+  "valid_rate": 0.51,
+  "validation": {
+    "ok": 49,
+    "action": 5,
+    "json": 23,
+    "target": 15,
+    "place": 4
+  },
+  "actions": {
+    "<unparseable>": 23,
+    "eat": 19,
+    "move_to": 17,
+    "gather": 9,
+    "share_info": 8,
+    "give": 6,
+    "drink": 4,
+    "idle": 3,
+    "offer_trade": 2,
+    "collect": 1,
+    "talk": 1,
+    "collect_food": 1,
+    "gathering": 1,
+    "accept_trade": 1
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.092,
+    "infeasible_rate": 0.066
+  },
+  "sample": [
+    "{\n  \"action\": \"eat\",\n  \"target\": \"water\",\n  \"place\": \"river\",\n  \"resource\": \"water\",\n  \"amount\": 0,\n  \"reason\": \"Need water for thirst\"\n}",
+    "{\n  \"action\": \"drink\",\n  \"target\": \"you\",\n  \"place\": \"river\",\n  \"resource\": \"water\",\n  \"amount\": \"1\",\n  \"reason\": \"Need water for the day.\"\n}",
+    "{\n  \"action\": \"eat\",\n  \"target\": \"you\",\n  \"place\": \"berry_bushes\",\n  \"resource\": \"food\",\n  \"amount\": 1,\n  \"reason\": \"Need food for hunger (81)\"\n}"
+  ]
+}

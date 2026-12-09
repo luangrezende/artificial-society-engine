@@ -1,0 +1,10 @@
+{
+  "question": "PEND-030: with 'simulated' removed from the decision system prompt, do Pure LLM decisions keep their validity and shape? Same config and seeds as variant plain of pend009-social-prompt (old text); exe build/nosim.",
+  "base": "experiments/05a-mode-pure-llm.json",
+  "days": 0,
+  "seeds": [1, 5],
+  "reference": "nosim",
+  "variants": {
+    "nosim": {"cognition.prompt_inner": false}
+  }
+}

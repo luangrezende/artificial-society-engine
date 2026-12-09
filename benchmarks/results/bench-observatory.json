@@ -1,0 +1,90 @@
+{
+  "git": "unknown",
+  "kind": "observatory",
+  "method": "best of 3 per call after initialise + a few baseline ticks; first_frame_ms = the one frame that builds the shared map layers, frame_ms = later frames that reuse unchanged layers; query = name contains 'a', sorted by age desc",
+  "rows": [
+    {
+      "agent_detail_ms": 0.0786,
+      "agents": 1000,
+      "census_incremental_ms": 0.0656,
+      "census_mb": 0.091552734375,
+      "census_ms": 0.0722,
+      "first_frame_ms": 0.4601,
+      "frame_ms": 0.1294,
+      "init_ms": 11.2591,
+      "query_matches": 966,
+      "query_ms": 0.0767,
+      "society_ms": 0.1948,
+      "tick_ms": 6.053249999999999,
+      "timeline_ms": 0.0096
+    },
+    {
+      "agent_detail_ms": 0.0904,
+      "agents": 10000,
+      "census_incremental_ms": 0.5374,
+      "census_mb": 0.91552734375,
+      "census_ms": 1.1901,
+      "first_frame_ms": 6.8109,
+      "frame_ms": 1.7335,
+      "init_ms": 105.1458,
+      "query_matches": 9573,
+      "query_ms": 0.8961,
+      "society_ms": 1.0165,
+      "tick_ms": 72.5812,
+      "timeline_ms": 0.0124
+    },
+    {
+      "agent_detail_ms": 0.5815,
+      "agents": 100000,
+      "census_incremental_ms": 17.6103,
+      "census_mb": 9.1552734375,
+      "census_ms": 27.3994,
+      "first_frame_ms": 51.6873,
+      "frame_ms": 19.3672,
+      "init_ms": 1166.106,
+      "query_matches": 95541,
+      "query_ms": 16.8636,
+      "society_ms": 23.671,
+      "tick_ms": 939.9921333333333,
+      "timeline_ms": 0.024
+    },
+    {
+      "agent_detail_ms": 1.6096,
+      "agents": 200000,
+      "census_incremental_ms": 32.4812,
+      "census_mb": 18.310546875,
+      "census_ms": 34.3374,
+      "first_frame_ms": 72.803,
+      "frame_ms": 33.8398,
+      "init_ms": 2612.4648,
+      "query_matches": 191125,
+      "query_ms": 24.6161,
+      "society_ms": 32.6209,
+      "tick_ms": 1762.8161166666666,
+      "timeline_ms": 0.0323
+    },
+    {
+      "agent_detail_ms": 7.1812,
+      "agents": 1000000,
+      "census_incremental_ms": 137.7131,
+      "census_mb": 91.552734375,
+      "census_ms": 179.7222,
+      "first_frame_ms": 201.941,
+      "frame_ms": 82.0194,
+      "init_ms": 13442.7224,
+      "query_matches": 956139,
+      "query_ms": 118.5726,
+      "society_ms": 183.1422,
+      "tick_ms": 27578.7218,
+      "timeline_ms": 0.0141
+    }
+  ],
+  "system": {
+    "cpu": "AMD Ryzen 7 7800X3D 8-Core Processor",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "logical_cores": 16,
+    "os": "Windows",
+    "ram_gb": 31.15833282470703,
+    "vram_total_mb": 24564.0
+  }
+}

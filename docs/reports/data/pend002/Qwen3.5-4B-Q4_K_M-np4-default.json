@@ -1,0 +1,44 @@
+{
+  "backend": "llama-server",
+  "model": "Qwen3.5-4B-Q4_K_M",
+  "schema": "dynamic",
+  "requests": 96,
+  "concurrency": 4,
+  "errors": 0,
+  "wall_s": 63.25,
+  "decisions_per_s": 1.52,
+  "latency_ms": {
+    "p50": 2575,
+    "p95": 4542,
+    "p99": 6065
+  },
+  "aggregate_gen_tok_s": 49.6,
+  "aggregate_prompt_tok_s": 487.4,
+  "per_seq_gen_tok_s": 16.5,
+  "avg_prompt_tokens": 321,
+  "avg_gen_tokens": 32.7,
+  "valid_rate": 1.0,
+  "validation": {
+    "ok": 96
+  },
+  "actions": {
+    "drink": 49,
+    "rest": 13,
+    "gather": 13,
+    "move_to": 11,
+    "propose_trade": 4,
+    "accept_trade": 3,
+    "talk": 2,
+    "eat": 1
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.395,
+    "infeasible_rate": 0.145
+  },
+  "sample": [
+    "{\"action\": \"drink\", \"reason\": \"thirst 43, no water inventory\"}",
+    "{\"action\": \"rest\", \"reason\": \"High fatigue and loneliness, need to recover energy.\"}",
+    "{\n  \"action\": \"drink\",\n  \"reason\": \"thirsty\"\n}"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "16h-commerce-control",
+  "description": "Control of 16g: same village and seeds, commerce off (no bakery, restaurant or shop can be opened).",
+  "seed": 42,
+  "population": 120,
+  "world": {
+    "size": 96,
+    "initial_resources": "normal",
+    "scenario": "modern_village"
+  },
+  "personality": "diverse",
+  "communication": {
+    "mode": "free"
+  },
+  "cognition": {
+    "mode": "baseline"
+  },
+  "modern": {
+    "commerce": false
+  },
+  "simulation": {
+    "duration_days": 60,
+    "autosave_every_days": 0
+  }
+}

@@ -1,0 +1,145 @@
+{
+ "kind": "scale",
+ "question": "PEND-008: does cutting the two hottest paths (A* path search and the nearby-people scan in observe) lower the cost per agent without changing the simulation?",
+ "command": "ase bench-scale --config config/default.json --sizes 100000 (three alternated pairs) and --sizes 1000000 (one pair)",
+ "changes": [
+  "find_path: one record per cell for cost/parent/stamp, heap storage reused between searches, same heap operations (same tie order)",
+  "World::step_cost inline in the header",
+  "observe: keeps the closest max_agents people while scanning instead of collecting everyone in sight (437 on average at 100k) and partial-sorting"
+ ],
+ "profile_before_100k": {
+  "find_path_share_of_tick": 0.49,
+  "observe_share_of_tick": 0.3,
+  "mean_people_in_sight_per_observation": 437.6,
+  "source": "instrumented scratch build, not committed"
+ },
+ "state_hash_unchanged": {
+  "05c-mode-baseline seed 2, 2 days": "158c2eb7744c4202",
+  "11a-genesis-brain-learning seed 3, 3 days": "8a02c713be65b4ea"
+ },
+ "rows_100k": [
+  {
+   "before_tick_ms": 1386.7721666666666,
+   "after_tick_ms": 771.0992833333333,
+   "before_subsystem_ms": {
+    "actions": 717.4418833333333,
+    "cognition": 586.7544999999999,
+    "economy": 1.0873583333333332,
+    "memory": 0.0,
+    "needs": 3.587741666666666,
+    "perception": 75.97075000000001,
+    "persistence": 0.0
+   },
+   "after_subsystem_ms": {
+    "actions": 382.96905833333335,
+    "cognition": 331.0991166666667,
+    "economy": 0.8564583333333333,
+    "memory": 0.0,
+    "needs": 2.9575666666666667,
+    "perception": 51.52133333333333,
+    "persistence": 0.0
+   }
+  },
+  {
+   "before_tick_ms": 1447.3962666666666,
+   "after_tick_ms": 1199.278275,
+   "before_subsystem_ms": {
+    "actions": 795.4868916666666,
+    "cognition": 574.1952083333334,
+    "economy": 1.1791166666666666,
+    "memory": 0.0,
+    "needs": 4.041466666666667,
+    "perception": 70.52354166666667,
+    "persistence": 0.0
+   },
+   "after_subsystem_ms": {
+    "actions": 563.17755,
+    "cognition": 550.3394583333334,
+    "economy": 1.1002666666666665,
+    "memory": 0.0,
+    "needs": 3.5686166666666668,
+    "perception": 78.3795,
+    "persistence": 0.0
+   }
+  },
+  {
+   "before_tick_ms": 1337.9140333333332,
+   "after_tick_ms": 1093.002875,
+   "before_subsystem_ms": {
+    "actions": 768.36315,
+    "cognition": 490.70618333333346,
+    "economy": 0.7675000000000001,
+    "memory": 0.0,
+    "needs": 3.256983333333334,
+    "perception": 72.79651666666666,
+    "persistence": 0.0
+   },
+   "after_subsystem_ms": {
+    "actions": 510.7718583333333,
+    "cognition": 511.2136499999999,
+    "economy": 1.3056833333333333,
+    "memory": 0.0,
+    "needs": 3.631766666666667,
+    "perception": 64.11708333333334,
+    "persistence": 0.0
+   }
+  }
+ ],
+ "mean_100k": {
+  "before_tick_ms": 1390.6941555555554,
+  "after_tick_ms": 1021.126811111111
+ },
+ "rows_1m": {
+  "before": {
+   "agents": 1000000,
+   "conservation_ok": true,
+   "decisions_per_tick": 218847.0,
+   "init_ms": 16658.5458,
+   "per_agent_us": 17.848314666666667,
+   "rss_delta_mb": 2599.02734375,
+   "sim_days_per_hour": 1.400692472476953,
+   "subsystem_ms": {
+    "actions": 8784.8243,
+    "cognition": 8361.558216666668,
+    "economy": 13.809716666666667,
+    "memory": 0.0,
+    "needs": 41.28716666666667,
+    "perception": 629.7218666666668,
+    "persistence": 0.0
+   },
+   "tick_ms": 17848.31466666667,
+   "ticks": 6,
+   "world": 4096
+  },
+  "after": {
+   "agents": 1000000,
+   "conservation_ok": true,
+   "decisions_per_tick": 218847.0,
+   "init_ms": 13047.6729,
+   "per_agent_us": 12.5201392,
+   "rss_delta_mb": 2599.75390625,
+   "sim_days_per_hour": 1.9967829111676332,
+   "subsystem_ms": {
+    "actions": 5110.882683333333,
+    "cognition": 6854.73845,
+    "economy": 4.7485333333333335,
+    "memory": 0.0,
+    "needs": 33.1343,
+    "perception": 500.3657,
+    "persistence": 0.0
+   },
+   "tick_ms": 12520.1392,
+   "ticks": 6,
+   "world": 4096
+  }
+ },
+ "system": {
+  "cpu": "AMD Ryzen 7 7800X3D 8-Core Processor",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "logical_cores": 16,
+  "os": "Windows",
+  "ram_gb": 31.15833282470703,
+  "vram_total_mb": 24564.0
+ },
+ "note": "Machine shared with other GPU/CPU work (SNES Gym training, three LLM runs), so absolute times are higher than the quiet 2026-12-04 numbers; before and after were alternated under the same load."
+}

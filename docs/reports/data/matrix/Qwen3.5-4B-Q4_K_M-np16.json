@@ -1,0 +1,43 @@
+﻿{
+    "backend":  "llama-server",
+    "model":  "Qwen3.5-4B-Q4_K_M",
+    "schema":  "dynamic",
+    "requests":  96,
+    "concurrency":  16,
+    "errors":  0,
+    "wall_s":  25.78,
+    "decisions_per_s":  3.72,
+    "latency_ms":  {
+                       "p50":  3826,
+                       "p95":  5882,
+                       "p99":  11371
+                   },
+    "aggregate_gen_tok_s":  133.4,
+    "aggregate_prompt_tok_s":  1195.6,
+    "per_seq_gen_tok_s":  10.9,
+    "avg_prompt_tokens":  321,
+    "avg_gen_tokens":  35.8,
+    "valid_rate":  1.0,
+    "validation":  {
+                       "ok":  96
+                   },
+    "actions":  {
+                    "drink":  44,
+                    "rest":  16,
+                    "gather":  11,
+                    "move_to":  9,
+                    "accept_trade":  6,
+                    "propose_trade":  5,
+                    "eat":  3,
+                    "talk":  1,
+                    "explore":  1
+                },
+    "sample":  [
+                   "{\"action\": \"rest\", \"reason\": \"high fatigue\"}",
+                   "{\"action\": \"rest\", \"reason\": \"High fatigue and thirst, need to recover.\"}",
+                   "{\"action\": \"move_to\", \"place\": \"storehouse\", \"reason\": \"Check for food and water\"}"
+               ],
+    "device_vram_used_mb_before_load":  4829,
+    "device_vram_used_mb_after_load":  9726,
+    "server_build":  "version: 1.1.1-dev (build 12977, commit 1579b0254)"
+}

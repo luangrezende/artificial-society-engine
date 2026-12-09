@@ -1,0 +1,17 @@
+{
+ "backend": "llama-server",
+ "requests": 96,
+ "wall_s": 40.6,
+ "decisions_per_s": 2.36,
+ "aggregate_gen_tok_s": 74.7,
+ "aggregate_prompt_tok_s": 759.8,
+ "avg_gen_tokens": 31.6,
+ "valid_rate": 1.0,
+ "sample": [
+  "{\n \"action\": \"drink\",\n \"reason\": \"Thirst is high (29) and I have only 1 water unit left.\"\n}",
+  "{\n \"action\": \"move_to\",\n \"place\": \"berry_bushes\",\n \"reason\": \"Falling into low hunger and need for food\"\n}",
+  "{\n \"action\": \"drink\",\n \"reason\": \"Thirst is high (73) and I remember Bruno shared water yesterday.\"\n}"
+ ],
+ "slots": 16,
+ "label": "server kv-unified"
+}

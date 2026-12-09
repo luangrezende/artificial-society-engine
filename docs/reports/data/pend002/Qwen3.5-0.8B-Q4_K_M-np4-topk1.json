@@ -1,0 +1,42 @@
+{
+  "backend": "llama-server",
+  "model": "Qwen3.5-0.8B-Q4_K_M",
+  "schema": "dynamic",
+  "requests": 96,
+  "concurrency": 4,
+  "errors": 0,
+  "wall_s": 53.73,
+  "decisions_per_s": 1.79,
+  "latency_ms": {
+    "p50": 2104,
+    "p95": 3269,
+    "p99": 3791
+  },
+  "aggregate_gen_tok_s": 75.7,
+  "aggregate_prompt_tok_s": 573.8,
+  "per_seq_gen_tok_s": 24.2,
+  "avg_prompt_tokens": 321,
+  "avg_gen_tokens": 42.3,
+  "valid_rate": 1.0,
+  "validation": {
+    "ok": 96
+  },
+  "actions": {
+    "move_to": 37,
+    "gather": 29,
+    "give": 13,
+    "eat": 10,
+    "share_info": 4,
+    "idle": 3
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.25,
+    "infeasible_rate": 0.013
+  },
+  "sample": [
+    "{\n  \"action\": \"move_to\",\n  \"place\": \"home\",\n  \"reason\": \"Need food and water for the day.\"\n}",
+    "{\n  \"action\": \"move_to\",\n  \"place\": \"home\",\n  \"reason\": \"Need food and water for the day.\"\n}",
+    "{\n  \"action\": \"eat\",\n  \"reason\": \"Hunger is at 97%, critical threshold reached. Need food to survive the night.\"\n}"
+  ]
+}

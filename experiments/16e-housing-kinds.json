@@ -1,0 +1,25 @@
+{
+  "name": "16e-housing-kinds",
+  "description": "Modern village, 60 days with births, arrivals and departures at their defaults; home kinds (house_small, house, townhouse, apartments with leases) on.",
+  "seed": 42,
+  "population": 10,
+  "world": {
+    "size": 64,
+    "initial_resources": "normal",
+    "scenario": "modern_village"
+  },
+  "personality": "diverse",
+  "communication": {
+    "mode": "free"
+  },
+  "cognition": {
+    "mode": "baseline"
+  },
+  "modern": {
+    "housing": true
+  },
+  "simulation": {
+    "duration_days": 60,
+    "autosave_every_days": 0
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "backend": "llama-server",
+  "model": "Qwen3.5-4B-Q4_K_M",
+  "schema": "dynamic",
+  "requests": 96,
+  "concurrency": 4,
+  "errors": 0,
+  "wall_s": 72.78,
+  "decisions_per_s": 1.32,
+  "latency_ms": {
+    "p50": 2985,
+    "p95": 3790,
+    "p99": 4296
+  },
+  "aggregate_gen_tok_s": 49.0,
+  "aggregate_prompt_tok_s": 423.6,
+  "per_seq_gen_tok_s": 15.4,
+  "avg_prompt_tokens": 321,
+  "avg_gen_tokens": 37.1,
+  "valid_rate": 1.0,
+  "validation": {
+    "ok": 96
+  },
+  "actions": {
+    "drink": 60,
+    "rest": 16,
+    "accept_trade": 12,
+    "gather": 6,
+    "move_to": 2
+  },
+  "pressing_need": {
+    "judged": 76,
+    "coherent_rate": 0.421,
+    "infeasible_rate": 0.184
+  },
+  "sample": [
+    "{\n  \"action\": \"drink\",\n  \"reason\": \"Thirst is low but hunger is critical; drinking water is a priority before eating\"\n}",
+    "{\n  \"action\": \"drink\",\n  \"reason\": \"Thirst is critical (73) and water was just shared by Bruno.\"\n}",
+    "{\n  \"action\": \"move_to\",\n  \"place\": \"berry_bushes\",\n  \"reason\": \"Remembered food source from yesterday\"\n}"
+  ]
+}
