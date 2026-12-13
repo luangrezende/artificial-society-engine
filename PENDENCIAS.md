@@ -529,3 +529,11 @@
 - Evidência: `src/genesis/lab.cpp` (`settle_structures`), `docs/reports/genesis-first-ten.md` §4 e §7.
 - Como fechar: a leitura de sobrecarga desconta o vão (ou vira evidência do modelo de estabilidade, não da crença
   da matéria); rerodar o experimento. Aceite: equívocos de madeira caem sem piorar o abrigo, com IC pareado.
+
+**PEND-153 · P3 · Testes deixam uma pasta `ase-test-*` no %TEMP% a cada execução (2026-12-13)**
+- O quê: `ase::test::temp_dir` cria `%TEMP%\ase-test-<nome>-<n>` e nada apaga; o %TEMP% acumulou ~100 mil pastas
+  (96 mil só de `ase-test-run-*`, de `small_config`), o que deixa a limpeza do disco lenta por horas.
+- Por que ficou: achado na limpeza de disco; `tests/` é compartilhado com outras sessões.
+- Evidência: `tests/test_support.hpp:13-18` (sem `remove_all`).
+- Como fechar: registrar cada caminho criado e apagá-lo com `remove_all(p, ec)` ao fim do processo (ou guarda RAII
+  por teste). Aceite: depois de `scripts\build.ps1 -Test`, nenhuma pasta `ase-test-*` nova no %TEMP%.
